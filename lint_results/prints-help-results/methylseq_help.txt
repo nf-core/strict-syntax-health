@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [focused_wescoff] revision: f830945a38
+Launching `./main.nf` [condescending_mirzakhani] revision: f830945a38
 
 
 ------------------------------------------------------

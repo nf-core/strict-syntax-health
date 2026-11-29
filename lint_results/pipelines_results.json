@@ -2,7 +2,7 @@
   "abotyper": {
     "full_name": "nf-core/abotyper",
     "html_url": "https://github.com/nf-core/abotyper",
-    "commit": "655cd185d1e0e2fc2535cef34d90da86dcfc6c58",
+    "commit": "de9352032c5c6991f1b2645a62759d96ffe5b436",
     "errors": 0,
     "warnings": 19,
     "parse_error": false,
@@ -446,14 +446,14 @@
   "eager": {
     "full_name": "nf-core/eager",
     "html_url": "https://github.com/nf-core/eager",
-    "commit": "a25f2721f90c3db03586e741f298eea4a40c85b5",
+    "commit": "adb04d14806a4494943f72c72be7c55af867f06e",
     "errors": 0,
-    "warnings": 488,
+    "warnings": 487,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": false,
     "publishdir": true,
-    "publishdir_count": 117
+    "publishdir_count": 115
   },
   "epigenomesegmentation": {
     "full_name": "nf-core/epigenomesegmentation",
@@ -902,7 +902,7 @@
   "methylseq": {
     "full_name": "nf-core/methylseq",
     "html_url": "https://github.com/nf-core/methylseq",
-    "commit": "979532009f2e9a31eadfbd9004086c7bc9f0d75c",
+    "commit": "a2fa65d4c2fa1df20ae047061fcbfcf3f204fd41",
     "errors": 0,
     "warnings": 75,
     "parse_error": false,
@@ -1478,7 +1478,7 @@
   "scdownstream": {
     "full_name": "nf-core/scdownstream",
     "html_url": "https://github.com/nf-core/scdownstream",
-    "commit": "e161646406cb30a4c5ca8728dd39548f70e00391",
+    "commit": "dc51efc6a6090fef66d8ac71ab08dcdf731f84f1",
     "errors": 0,
     "warnings": 82,
     "parse_error": false,
@@ -1550,9 +1550,9 @@
   "smrnaseq": {
     "full_name": "nf-core/smrnaseq",
     "html_url": "https://github.com/nf-core/smrnaseq",
-    "commit": "a5f502ee2095f81cdbe943057b800fa46863f440",
+    "commit": "624eea55ecad2c9154468dd232ffab47f28991eb",
     "errors": 0,
-    "warnings": 35,
+    "warnings": 37,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": true,
@@ -1634,7 +1634,7 @@
   "taxmarker": {
     "full_name": "nf-core/taxmarker",
     "html_url": "https://github.com/nf-core/taxmarker",
-    "commit": "435e3d6500ee0806418b40b38e71097501273413",
+    "commit": "92d170fd4e286d008b7b3c616918d7ed064fd547",
     "errors": 0,
     "warnings": 56,
     "parse_error": false,

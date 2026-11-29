@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-11-27T00:11:56.999816868Z
+- Generated: 2026-11-29T00:12:46.192883434Z
 - Nextflow version: 26.11.0-edge
 - Summary: 19 warnings
 
@@ -83,7 +83,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/clair3/main.nf:29:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/clair3/main.nf:28:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

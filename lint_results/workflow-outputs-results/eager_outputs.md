@@ -1,6 +1,6 @@
 # Workflow outputs migration: eager
 
-- Generated: 2026-11-21T00:12:51.966063+00:00
+- Generated: 2026-11-29T00:13:21.098668+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -12,7 +12,7 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 ## Legacy `publishDir` references
 
-Found 117 `publishDir` references across 2 files that should be migrated to the workflow `output {}` block:
+Found 115 `publishDir` references across 2 files that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/eager/blob/a25f2721f90c3db03586e741f298eea4a40c85b5/conf/modules.config#L15) — 116 references
-- [`subworkflows/nf-core/fastq_align_bwaaln/nextflow.config`](https://github.com/nf-core/eager/blob/a25f2721f90c3db03586e741f298eea4a40c85b5/subworkflows/nf-core/fastq_align_bwaaln/nextflow.config#L7) — 1 reference
+- [`conf/modules.config`](https://github.com/nf-core/eager/blob/adb04d14806a4494943f72c72be7c55af867f06e/conf/modules.config#L15) — 114 references
+- [`subworkflows/nf-core/fastq_align_bwaaln/nextflow.config`](https://github.com/nf-core/eager/blob/adb04d14806a4494943f72c72be7c55af867f06e/subworkflows/nf-core/fastq_align_bwaaln/nextflow.config#L7) — 1 reference

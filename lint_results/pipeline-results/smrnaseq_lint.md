@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-11-28T00:14:25.812337166Z
+- Generated: 2026-11-29T00:15:10.750314072Z
 - Nextflow version: 26.11.0-edge
-- Summary: 35 warnings
+- Summary: 37 warnings
 
 ## :warning: Warnings
 
@@ -32,6 +32,20 @@
   ```nextflow
       output:
       ^^^^^^
+  ```
+
+- Warning: `modules/nf-core/bedtools/merge/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bedtools/sort/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
   ```
 
 - Warning: `modules/nf-core/bioawk/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
@@ -244,7 +258,7 @@
       ^^^^
   ```
 
-- Warning: `workflows/smrnaseq.nf:42:5`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/smrnaseq.nf:44:5`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       has_fasta              // boolean

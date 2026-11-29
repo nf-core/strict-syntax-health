@@ -3,8 +3,19 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [boring_euler] revision: 5755daa5d7
+Downloading plugin nf-co2footprint@1.4.1
+nf-co2footprint plugin  ~  version 1.4.1
+Downloading plugin nf-core-utils@0.7.0
+Downloading plugin nf-prov@1.8.0
+Launching `./main.nf` [suspicious_ride] revision: e3f307dd56
 
+[37mINFO - [nf-co2footprint] 🔕 Repeated task-specific messages (🔁) are only logged once in the console. Further occurrences are logged at DEBUG level, appearing only in the `.nextflow.log` file.[0;39m
+[33mWARN - [nf-co2footprint] Target zone null not found. Attempting to retrieve carbon intensity for fallback zone GLOBAL.[0;39m
+[37mINFO - [nf-co2footprint] Electricity Maps API key is not set. To retrieve real-time carbon intensity values, please provide a key with the parameter `emApiKey`.
+	💡 You can obtain a key for ElectricityMaps at https://portal.electricitymaps.com/auth/login.[0;39m
+[37mINFO - [nf-co2footprint] Using fallback carbon intensity from GLOBAL from CI table: 480.0 gCO₂eq/kWh.[0;39m
+[33mWARN - [nf-co2footprint] Executor 'null' not mapped.[0;39m
+[33mWARN - [nf-co2footprint] Fallback to: `machineType = null`, `pue = 1.0`. To eliminate this warning you can set `machineType` in the config to one of [local, compute cluster, cloud].[0;39m
 
 ------------------------------------------------------
                                         ,--./,-.
@@ -12,7 +23,7 @@ Launching `./main.nf` [boring_euler] revision: 5755daa5d7
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/smrnaseq 2.5.0dev
+  nf-core/smrnaseq 2.5.0
 ------------------------------------------------------
 Typical pipeline command:
 
@@ -22,85 +33,94 @@ help message of that parameter will be printed.
 or `--helpFull`.  
 
 Input/output options
-  --input                       [string]  Path to comma-separated file containing information about the samples in the experiment. 
-  --outdir                      [string]  The output directory where the results will be saved. You have to use absolute paths to storage on 
+  --input                              [string]  Path to comma-separated file containing information about the samples in the experiment. 
+  --outdir                             [string]  The output directory where the results will be saved. You have to use absolute paths to storage on 
 Cloud infrastructure.  
-  --email                       [string]  Email address for completion summary. 
-  --multiqc_title               [string]  MultiQC report title. Printed as page header, used for filename if not otherwise specified. 
-  --save_intermediates          [boolean] Save all intermediate files (e.g. fastq, bams) of all steps of the pipeline  to output directory 
+  --email                              [string]  Email address for completion summary. 
+  --multiqc_title                      [string]  MultiQC report title. Printed as page header, used for filename if not otherwise specified. 
+  --save_intermediates                 [boolean] Save all intermediate files (e.g. fastq, bams) of all steps of the pipeline  to output directory 
  
 
 UMI options
-  --with_umi                    [boolean] Enable UMI-based read deduplication. 
-  --umitools_extract_method     [string]  UMI pattern to use. Can be either 'string' (default) or 'regex'.  (accepted: string, regex) 
+  --with_umi                           [boolean] Enable UMI-based read deduplication. 
+  --umitools_extract_method            [string]  UMI pattern to use. Can be either 'string' (default) or 'regex'.  (accepted: string, regex) 
 [default: string]  
-  --umitools_method             [string]  UMICollapse deduplication algorithm: dir (directional), adj (adjacency) or cc (connected 
+  --umitools_method                    [string]  UMICollapse deduplication algorithm: dir (directional), adj (adjacency) or cc (connected 
 components).  (accepted: dir, adj, cc) [default: dir]  
-  --umitools_bc_pattern         [string]  The UMI barcode pattern for UMI-tools extract, e.g. 'NNNNNN' for a 6 nt UMI at the start of the 
+  --umitools_bc_pattern                [string]  The UMI barcode pattern for UMI-tools extract, e.g. 'NNNNNN' for a 6 nt UMI at the start of the 
 read. Set by -profile qiaseq.  
-  --save_umi_intermeds          [boolean] Save the reads after UMI extraction and after UMI deduplication to the results directory. 
+  --save_umi_intermeds                 [boolean] Save the reads after UMI extraction and after UMI deduplication to the results directory. 
 
 Reference genome options
-  --genome                      [string]  Name of iGenomes reference. 
-  --mirgenedb                   [boolean] Boolean whether MirGeneDB should be used instead of miRBase 
-  --mirtrace_species            [string]  Species for miRTrace. 
-  --mirgenedb_species           [string]  Species of MirGeneDB. 
-  --fasta                       [string]  Path to FASTA genome file. 
-  --mirna_gtf                   [string]  GFF/GTF file with coordinates positions of precursor and miRNAs. 
-  --mirgenedb_gff               [string]  GFF/GTF file with coordinates positions of precursor and miRNAs. 
-  --mature                      [string]  Path to FASTA file with mature miRNAs. [default: 
+  --genome                             [string]  Name of iGenomes reference. 
+  --mirgenedb                          [boolean] Boolean whether MirGeneDB should be used instead of miRBase 
+  --mirtrace_species                   [string]  Species for miRTrace. 
+  --mirgenedb_species                  [string]  Species of MirGeneDB. One species, a comma-separated list of species (e.g. `Hsa,Mmu`) or `all`. 
+ 
+  --mirna_species                      [string]  miRBase species used to filter the mature and hairpin references: one species, a comma-separated 
+list (e.g. `dre,fru,tni`) or `all`. Defaults to `--mirtrace_species`.  
+  --fasta                              [string]  Path to FASTA genome file. 
+  --mirna_gtf                          [string]  GFF/GTF file with coordinates positions of precursor and miRNAs. 
+  --mirgenedb_gff                      [string]  GFF/GTF file with coordinates positions of precursor and miRNAs. 
+  --mature                             [string]  Path to FASTA file with mature miRNAs. [default: 
 https://github.com/nf-core/test-datasets/raw/smrnaseq/miRBase/mature.fa]  
-  --mirgenedb_mature            [string]  Path to FASTA file with MirGeneDB mature miRNAs. 
-  --mirgenedb_star              [string]  Optional path to FASTA file with MirGeneDB star miRNAs, added to `--mirgenedb_mature`. 
-  --hairpin                     [string]  Path to FASTA file with miRNAs precursors. [default: 
+  --mirgenedb_mature                   [string]  Path to FASTA file with MirGeneDB mature miRNAs. 
+  --mirgenedb_star                     [string]  Optional path to FASTA file with MirGeneDB star miRNAs, added to `--mirgenedb_mature`. 
+  --hairpin                            [string]  Path to FASTA file with miRNAs precursors. [default: 
 https://github.com/nf-core/test-datasets/raw/smrnaseq/miRBase/hairpin.fa]  
-  --mirgenedb_hairpin           [string]  Path to FASTA file with miRNAs precursors. 
-  --bowtie_index                [string]  Path to a Bowtie 1 index directory 
-  --bowtie_align_args           [string]  Additional arguments to pass to Bowtie alignment. 
-  --mirna_forward_only          [boolean] Align reads only to the forward strand of mature and hairpin miRNA references. 
-  --save_reference              [boolean] Save generated reference genome files to results. 
-  --igenomes_base               [string]  Directory / URL base for iGenomes references. [default: s3://ngi-igenomes/igenomes/] 
+  --mirgenedb_hairpin                  [string]  Path to FASTA file with miRNAs precursors. 
+  --bowtie_index                       [string]  Path to a Bowtie 1 index directory 
+  --bowtie_align_args                  [string]  Additional arguments to pass to Bowtie alignment. 
+  --mirna_forward_only                 [boolean] Align reads only to the forward strand of mature and hairpin miRNA references. 
+  --save_reference                     [boolean] Save generated reference genome files to results. 
+  --igenomes_base                      [string]  Directory / URL base for iGenomes references. [default: s3://ngi-igenomes/igenomes/] 
 
 Trimming options
-  --clip_r1                     [integer] The number of basepairs to remove from the 5' end of read 1. 
-  --three_prime_clip_r1         [integer] The number of basepairs to remove from the 3' end of read 1 AFTER adapter/quality trimming has been 
+  --clip_r1                            [integer] The number of basepairs to remove from the 5' end of read 1. 
+  --three_prime_clip_r1                [integer] The number of basepairs to remove from the 3' end of read 1 AFTER adapter/quality trimming has been 
 performed.  
-  --three_prime_adapter         [string]  Sequencing adapter sequence to use for trimming. [default: AGATCGGAAGAGCACACGTCTGAACTCCAGTCA] 
+  --three_prime_adapter                [string]  Sequencing adapter sequence to use for trimming. [default: AGATCGGAAGAGCACACGTCTGAACTCCAGTCA] 
  
-  --trim_fastq                  [boolean] Trim FastQ files [default: true] 
-  --fastp_min_length            [integer] Minimum filter length for raw reads. [default: 17] 
-  --fastp_max_length            [integer] Maximum filter length for raw reads. [default: 100] 
-  --save_trimmed_fail           [boolean] Save reads failing trimming 
-  --fastp_known_mirna_adapters  [string]  Fasta with known miRNA adapter sequences for adapter trimming [default: 
+  --trim_fastq                         [boolean] Trim FastQ files [default: true] 
+  --fastp_min_length                   [integer] Minimum filter length for raw reads. [default: 17] 
+  --fastp_max_length                   [integer] Maximum filter length for raw reads. [default: 100] 
+  --save_trimmed_fail                  [boolean] Save reads failing trimming 
+  --fastp_known_mirna_adapters         [string]  Fasta with known miRNA adapter sequences for adapter trimming [default: 
 ${projectDir}/assets/known_adapters.fa]  
-  --min_trimmed_reads           [integer] Minimum number of reads required in input file to use it [default: 10] 
-  --save_merged                 [boolean] Save merged reads. 
-  --phred_offset                [integer] The PHRED quality offset to be used for any input fastq files. Default is 33, standard Illumina 1.8+ 
+  --min_trimmed_reads                  [integer] Minimum number of reads required in input file to use it [default: 10] 
+  --save_merged                        [boolean] Save merged reads. 
+  --phred_offset                       [integer] The PHRED quality offset to be used for any input fastq files. Default is 33, standard Illumina 1.8+ 
 format. [default: 33]  
 
 Contamination filter options
-  --filter_contamination        [boolean] Enables the contamination filtering. 
-  --rrna                        [string]  Path to the rRNA fasta file to be used as contamination database. 
-  --trna                        [string]  Path to the tRNA fasta file to be used as contamination database. 
-  --cdna                        [string]  Path to the cDNA fasta file to be used as contamination database. 
-  --ncrna                       [string]  Path to the ncRNA fasta file to be used as contamination database. 
-  --pirna                       [string]  Path to the piRNA fasta file to be used as contamination database. 
-  --other_contamination         [string]  Path to an additional fasta file to be used as contamination database. 
+  --filter_contamination               [boolean] Enables the contamination filtering. 
+  --rrna                               [string]  Path to the rRNA fasta file to be used as contamination database. 
+  --trna                               [string]  Path to the tRNA fasta file to be used as contamination database. 
+  --cdna                               [string]  Path to the cDNA fasta file to be used as contamination database. 
+  --ncrna                              [string]  Path to the ncRNA fasta file to be used as contamination database. 
+  --pirna                              [string]  Path to the piRNA fasta file to be used as contamination database. 
+  --other_contamination                [string]  Path to an additional fasta file to be used as contamination database. 
 
 Skipping pipeline steps
-  --skip_fastqc                 [boolean] Skip FastQC 
-  --skip_mirdeep                [boolean] Skip miRDeep 
-  --skip_mirtop                 [boolean] Skip the mirtop isomiR annotation. 
-  --skip_multiqc                [boolean] Skip MultiQC 
-  --skip_fastp                  [boolean] Skip FastP 
+  --skip_fastqc                        [boolean] Skip FastQC 
+  --skip_mirdeep                       [boolean] Skip miRDeep 
+  --skip_mirtop                        [boolean] Skip the mirtop isomiR annotation. 
+  --skip_multiqc                       [boolean] Skip MultiQC 
+  --skip_fastp                         [boolean] Skip FastP 
+
+miRDeep2 options
+  --mirdeep2_consensus_min_samples     [integer] Write a cross-sample consensus (BED and TSV) of the miRDeep2 miRNAs found in at least this many 
+samples. 0 disables it. [default: 0]  
+  --mirdeep2_consensus_min_probability [integer] Only use miRDeep2 miRNAs with an estimated true-positive probability of at least this many percent 
+for the consensus files. 0 disables the filter. [default: 0]  
 
 Generic options
-  --multiqc_methods_description [string]          Custom MultiQC yaml file containing HTML including a methods description. 
-  --help                        [boolean, string] Display the help message. 
-  --help_full                   [boolean]         Display the full detailed help message. 
-  --show_hidden                 [boolean]         Display hidden parameters in the help message (only works when --help or --help_full are provided). 
+  --multiqc_methods_description        [string]          Custom MultiQC yaml file containing HTML including a methods description. 
+  --help                               [boolean, string] Display the help message. 
+  --help_full                          [boolean]         Display the full detailed help message. 
+  --show_hidden                        [boolean]         Display hidden parameters in the help message (only works when --help or --help_full are provided). 
  
- !! Hiding 20 param(s), use the `--showHidden` parameter to show them !!
+ !! Hiding 21 param(s), use the `--showHidden` parameter to show them !!
 ------------------------------------------------------
 
 * The pipeline
