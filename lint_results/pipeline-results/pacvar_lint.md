@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-11-27T00:13:20.350316719Z
+- Generated: 2026-11-30T00:13:28.489304021Z
 - Nextflow version: 26.11.0-edge
-- Summary: 50 warnings
+- Summary: 49 warnings
 
 ## :warning: Warnings
 
@@ -305,13 +305,6 @@
   ```nextflow
               meta, bam, pbi, fail ->
                          ^^^
-  ```
-
-- Warning: `subworkflows/local/utils_nfcore_pacvar_pipeline/main.nf:156:9`: Variable was declared but not used
-
-  ```nextflow
-      def multiqc_reports = multiqc_report.toList()
-          ^^^^^^^^^^^^^^^
   ```
 
 - Warning: `workflows/pacvar.nf:97:59`: Parameter was not used -- prefix with `_` to suppress warning

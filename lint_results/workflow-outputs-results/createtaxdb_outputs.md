@@ -1,6 +1,6 @@
 # Workflow outputs migration: createtaxdb
 
-- Generated: 2026-11-22T00:12:46.821580+00:00
+- Generated: 2026-11-30T00:12:57.715912+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -14,6 +14,6 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 Found 17 `publishDir` references across 3 files that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/createtaxdb/blob/e85b491ef7c035e07fccb7a619df11f74310c271/conf/modules.config#L15) — 15 references
-- [`subworkflows/local/sourmash_create/tests/dna.config`](https://github.com/nf-core/createtaxdb/blob/e85b491ef7c035e07fccb7a619df11f74310c271/subworkflows/local/sourmash_create/tests/dna.config#L4) — 1 reference
-- [`subworkflows/local/sourmash_create/tests/protein.config`](https://github.com/nf-core/createtaxdb/blob/e85b491ef7c035e07fccb7a619df11f74310c271/subworkflows/local/sourmash_create/tests/protein.config#L4) — 1 reference
+- [`conf/modules.config`](https://github.com/nf-core/createtaxdb/blob/61b58ae28473a3cc8c6acc713e40523384c0c3d7/conf/modules.config#L15) — 15 references
+- [`subworkflows/local/sourmash_create/tests/dna.config`](https://github.com/nf-core/createtaxdb/blob/61b58ae28473a3cc8c6acc713e40523384c0c3d7/subworkflows/local/sourmash_create/tests/dna.config#L4) — 1 reference
+- [`subworkflows/local/sourmash_create/tests/protein.config`](https://github.com/nf-core/createtaxdb/blob/61b58ae28473a3cc8c6acc713e40523384c0c3d7/subworkflows/local/sourmash_create/tests/protein.config#L4) — 1 reference

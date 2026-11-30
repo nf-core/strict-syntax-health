@@ -230,7 +230,7 @@
   "createtaxdb": {
     "full_name": "nf-core/createtaxdb",
     "html_url": "https://github.com/nf-core/createtaxdb",
-    "commit": "e85b491ef7c035e07fccb7a619df11f74310c271",
+    "commit": "61b58ae28473a3cc8c6acc713e40523384c0c3d7",
     "errors": 0,
     "warnings": 28,
     "parse_error": false,
@@ -1082,9 +1082,9 @@
   "pacvar": {
     "full_name": "nf-core/pacvar",
     "html_url": "https://github.com/nf-core/pacvar",
-    "commit": "44cc8b5b530627ee474ce07bccfb88fab6b39446",
+    "commit": "27eee2293f79e867a9efec98667e4293a9f7c213",
     "errors": 0,
-    "warnings": 50,
+    "warnings": 49,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": false,
@@ -1478,7 +1478,7 @@
   "scdownstream": {
     "full_name": "nf-core/scdownstream",
     "html_url": "https://github.com/nf-core/scdownstream",
-    "commit": "dc51efc6a6090fef66d8ac71ab08dcdf731f84f1",
+    "commit": "11dbec768573ed8241038f5cf4fa609a68b800c6",
     "errors": 0,
     "warnings": 82,
     "parse_error": false,

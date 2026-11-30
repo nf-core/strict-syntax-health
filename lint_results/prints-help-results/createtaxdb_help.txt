@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-schema@2.7.3
-Launching `./main.nf` [backstabbing_fourier] revision: 94881d840d
+Launching `./main.nf` [voluminous_leibniz] revision: 94881d840d
 
 
 ------------------------------------------------------
@@ -13,7 +13,7 @@ Launching `./main.nf` [backstabbing_fourier] revision: 94881d840d
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/createtaxdb 3.2.0
+  nf-core/createtaxdb 3.2.1dev
 ------------------------------------------------------
 Typical pipeline command:
 
