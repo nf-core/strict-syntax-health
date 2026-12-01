@@ -1,6 +1,6 @@
 # Workflow outputs migration: circdna
 
-- Generated: 2026-06-30T00:39:32.278736+00:00
+- Generated: 2026-12-01T00:17:20.384963+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -14,4 +14,4 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 Found 35 `publishDir` references across 1 file that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/circdna/blob/b0f57cde33898641d71d30c7ed949f546ba690a1/conf/modules.config#L16) — 35 references
+- [`conf/modules.config`](https://github.com/nf-core/circdna/blob/b6bec0716a0f4149b62faa64517d69562a55a630/conf/modules.config#L16) — 35 references

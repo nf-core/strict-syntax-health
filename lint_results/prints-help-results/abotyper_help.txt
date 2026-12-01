@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-schema@2.7.3
-Launching `./main.nf` [distraught_shockley] revision: 6f2a31e47b
+Launching `./main.nf` [desperate_gates] revision: 6f2a31e47b
 
 
 ------------------------------------------------------
@@ -13,7 +13,7 @@ Launching `./main.nf` [distraught_shockley] revision: 6f2a31e47b
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/abotyper 1.0.0
+  nf-core/abotyper 1.1.0dev
 ------------------------------------------------------
 Typical pipeline command:
 
@@ -48,6 +48,9 @@ Generic options
   --multiqc_methods_description [string] Custom MultiQC yaml file containing HTML including a methods description. 
  !! Hiding 20 param(s), use the `--showHidden` parameter to show them !!
 ------------------------------------------------------
+
+* The pipeline
+    https://doi.org/10.5281/zenodo.24683685
 
 * The nf-core framework
     https://doi.org/10.1038/s41587-020-0439-x

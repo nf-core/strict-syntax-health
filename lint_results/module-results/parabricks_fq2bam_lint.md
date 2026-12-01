@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-11-30T00:15:04.418909+00:00
+- Generated: 2026-12-01T00:21:22.748733+00:00
 - Nextflow version: 26.11.0-edge
 - Summary: 1 warning
 

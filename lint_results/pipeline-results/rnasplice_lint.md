@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-11-27T00:14:09.186383434Z
+- Generated: 2026-12-01T00:18:43.095093050Z
 - Nextflow version: 26.11.0-edge
 - Summary: 79 warnings
 
@@ -62,7 +62,7 @@
       ^^^^
   ```
 
-- Warning: `modules/local/createbamlist/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/local/createbamlist/main.nf:19:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

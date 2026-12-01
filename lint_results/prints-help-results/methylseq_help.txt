@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [condescending_mirzakhani] revision: f830945a38
+Launching `./main.nf` [boring_gutenberg] revision: 84a6ef805e
 
 
 ------------------------------------------------------
@@ -77,26 +77,26 @@ Adapter Trimming
   --skip_trimming_presets       [boolean] Skip presetting trimming parameters entirely 
 
 Bismark options
-  --non_directional             [boolean] Run alignment against all four possible strands. 
-  --cytosine_report             [boolean] Output stranded cytosine report, following Bismark's bismark_methylation_extractor step. 
-  --relax_mismatches            [boolean] Turn on to relax stringency for alignment (set allowed penalty with --num_mismatches). 
-  --num_mismatches              [number]  0.6 will allow a penalty of bp * -0.6 - for 100bp reads (bismark default is 0.2) [default: 0.6] 
+  --non_directional             [boolean]       Run alignment against all four possible strands. 
+  --cytosine_report             [boolean]       Output stranded cytosine report, following Bismark's bismark_methylation_extractor step. 
+  --relax_mismatches            [boolean]       Turn on to relax stringency for alignment (set allowed penalty with --num_mismatches). 
+  --num_mismatches              [number]        0.6 will allow a penalty of bp * -0.6 - for 100bp reads (bismark default is 0.2) [default: 0.6] 
  
-  --meth_cutoff                 [integer] Specify a minimum read coverage to report a methylation call 
-  --no_overlap                  [boolean] Ignore read 2 methylation when it overlaps read 1 [default: true] 
-  --ignore_r1                   [integer] Ignore methylation in first n bases of 5' end of R1 [default: 0] 
-  --ignore_r2                   [integer] Ignore methylation in first n bases of 5' end of R2 
-  --ignore_3prime_r1            [integer] Ignore methylation in last n bases of 3' end of R1 [default: 0] 
-  --ignore_3prime_r2            [integer] Ignore methylation in last n bases of 3' end of R2 
-  --known_splices               [string]  Supply a .gtf file containing known splice sites (bismark_hisat only). 
-  --local_alignment             [boolean] Allow soft-clipping of reads (potentially useful for single-cell experiments). 
-  --combined_index              [boolean] Align against a single combined (CT+GA) Bismark index instead of the classic per-strand model. 
- 
-  --minins                      [integer] The minimum insert size for valid paired-end alignments. 
-  --maxins                      [integer] The maximum insert size for valid paired-end alignments. 
-  --nomeseq                     [boolean] Sample is NOMe-seq or NMT-seq. Runs coverage2cytosine. 
-  --comprehensive               [boolean] Merges methylation calls for every strand into a single, context dependent file. 
-  --five_base_baseq             [integer] Minimum base quality (Phred) for a methylation call in Bismark's 5-Base/TAPS mode; 0 is off. 
+  --meth_cutoff                 [integer]       Specify a minimum read coverage to report a methylation call 
+  --no_overlap                  [boolean]       Ignore read 2 methylation when it overlaps read 1 [default: true] 
+  --ignore_r1                   [integer]       Ignore methylation in first n bases of 5' end of R1 [default: 0] 
+  --ignore_r2                   [integer]       Ignore methylation in first n bases of 5' end of R2 
+  --ignore_3prime_r1            [integer]       Ignore methylation in last n bases of 3' end of R1 [default: 0] 
+  --ignore_3prime_r2            [integer]       Ignore methylation in last n bases of 3' end of R2 
+  --known_splices               [string]        Supply a .gtf file containing known splice sites (bismark_hisat only). 
+  --local_alignment             [boolean]       Allow soft-clipping of reads (potentially useful for single-cell experiments). 
+  --combined_index              [boolean, null] Bismark combined-index alignment: auto (default) uses it when the index has a combined CT+GA set; 
+`true` requires it; `false` aligns per strand.  
+  --minins                      [integer]       The minimum insert size for valid paired-end alignments. 
+  --maxins                      [integer]       The maximum insert size for valid paired-end alignments. 
+  --nomeseq                     [boolean]       Sample is NOMe-seq or NMT-seq. Runs coverage2cytosine. 
+  --comprehensive               [boolean]       Merges methylation calls for every strand into a single, context dependent file. 
+  --five_base_baseq             [integer]       Minimum base quality (Phred) for a methylation call in Bismark's 5-Base/TAPS mode; 0 is off. 
 [default: 0]  
 
 MethylDackel options

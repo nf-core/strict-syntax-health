@@ -1,6 +1,6 @@
 # Workflow outputs migration: scrnaseq
 
-- Generated: 2026-11-24T00:13:51.811482+00:00
+- Generated: 2026-12-01T00:19:38.345587+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -14,6 +14,6 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 Found 26 `publishDir` references across 3 files that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/scrnaseq/blob/21d324fd6ed866f41e14aace2db6a64ac888a367/conf/modules.config#L14) — 24 references
-- [`modules/local/parse_cellrangermulti_samplesheet/main.nf`](https://github.com/nf-core/scrnaseq/blob/21d324fd6ed866f41e14aace2db6a64ac888a367/modules/local/parse_cellrangermulti_samplesheet/main.nf#L8) — 1 reference
-- [`modules/nf-core/cellranger/mkref/tests/nextflow.config`](https://github.com/nf-core/scrnaseq/blob/21d324fd6ed866f41e14aace2db6a64ac888a367/modules/nf-core/cellranger/mkref/tests/nextflow.config#L8) — 1 reference
+- [`conf/modules.config`](https://github.com/nf-core/scrnaseq/blob/a99020feb7acc1fccb2f27b143e0c0f371b2b8c4/conf/modules.config#L14) — 24 references
+- [`modules/local/parse_cellrangermulti_samplesheet/main.nf`](https://github.com/nf-core/scrnaseq/blob/a99020feb7acc1fccb2f27b143e0c0f371b2b8c4/modules/local/parse_cellrangermulti_samplesheet/main.nf#L8) — 1 reference
+- [`modules/nf-core/cellranger/mkref/tests/nextflow.config`](https://github.com/nf-core/scrnaseq/blob/a99020feb7acc1fccb2f27b143e0c0f371b2b8c4/modules/nf-core/cellranger/mkref/tests/nextflow.config#L8) — 1 reference
