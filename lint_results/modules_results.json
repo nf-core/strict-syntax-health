@@ -1,5 +1,5 @@
 {
-  "_repo_commit": "5313a8dc69748143f9555754d96f7234424be603",
+  "_repo_commit": "4d57978d16cd683fe03c690daff5b8360e739a92",
   "aardvark_compare": {
     "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/aardvark/compare",
     "errors": 0,
@@ -9042,6 +9042,12 @@
     "warnings": 0,
     "parse_error": false
   },
+  "pmdshodh_filter": {
+    "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/pmdshodh/filter",
+    "errors": 0,
+    "warnings": 1,
+    "parse_error": false
+  },
   "pmdtools_filter": {
     "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/pmdtools/filter",
     "errors": 0,
@@ -11336,6 +11342,12 @@
   },
   "splitubam": {
     "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/splitubam",
+    "errors": 0,
+    "warnings": 0,
+    "parse_error": false
+  },
+  "spoligotyper": {
+    "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/spoligotyper",
     "errors": 0,
     "warnings": 0,
     "parse_error": false

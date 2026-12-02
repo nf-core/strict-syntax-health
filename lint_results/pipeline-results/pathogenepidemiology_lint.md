@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-11-28T00:13:17.864373881Z
+- Generated: 2026-12-02T00:16:58.791197038Z
 - Nextflow version: 26.11.0-edge
 - Summary: 64 warnings
 
@@ -13,7 +13,7 @@
       ^^^^
   ```
 
-- Warning: `modules/local/gatk4/markduplicates_custom/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/local/gatk4/markduplicates_custom/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

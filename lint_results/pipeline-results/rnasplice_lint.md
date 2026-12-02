@@ -1,40 +1,40 @@
 # Nextflow lint results
 
-- Generated: 2026-12-01T00:18:43.095093050Z
+- Generated: 2026-12-02T00:18:37.258784741Z
 - Nextflow version: 26.11.0-edge
-- Summary: 79 warnings
+- Summary: 78 warnings
 
 ## :warning: Warnings
 
-- Warning: `conf/modules.config:387:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:383:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:396:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:392:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:405:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:401:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:414:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:410:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:436:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:432:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
@@ -76,14 +76,7 @@
       ^^^^
   ```
 
-- Warning: `modules/local/drimseq/dmfilter/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
-
-  ```nextflow
-      when:
-      ^^^^
-  ```
-
-- Warning: `modules/local/edger/exon/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/local/drimseq/dmfilter/main.nf:19:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -105,27 +98,6 @@
   ```
 
 - Warning: `modules/local/genomeparamsupgrade/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
-
-  ```nextflow
-      when:
-      ^^^^
-  ```
-
-- Warning: `modules/local/gffread/gtf2gff3/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
-
-  ```nextflow
-      when:
-      ^^^^
-  ```
-
-- Warning: `modules/local/gffread/tx2gene/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
-
-  ```nextflow
-      when:
-      ^^^^
-  ```
-
-- Warning: `modules/local/gtfgenefilter/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -188,13 +160,6 @@
           ^^^^^^
   ```
 
-- Warning: `modules/local/preprocess_transcripts_fasta_gencode/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
-
-  ```nextflow
-      when:
-      ^^^^
-  ```
-
 - Warning: `modules/local/rmats/post/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
@@ -230,25 +195,11 @@
       ^^^^
   ```
 
-- Warning: `modules/local/tximeta/tximport/main.nf:46:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/local/suppatpm/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
       ^^^^
-  ```
-
-- Warning: `modules/local/tximeta/tximport/main.nf:50:9`: Variable was declared but not used
-
-  ```nextflow
-      def prefix            = task.ext.prefix ?: meta.id
-          ^^^^^^
-  ```
-
-- Warning: `modules/local/tximeta/tximport/main.nf:51:9`: Variable was declared but not used
-
-  ```nextflow
-      def ignore_tx_version = task.ext.args ?: 'false'
-          ^^^^^^^^^^^^^^^^^
   ```
 
 - Warning: `modules/nf-core/bedtools/genomecov/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
@@ -265,7 +216,21 @@
       ^^^^
   ```
 
+- Warning: `modules/nf-core/csvtk/join/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
 - Warning: `modules/nf-core/custom/getchromsizes/main.nf:19:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/custom/tx2gene/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -279,14 +244,14 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/dexseq/dtu/main.nf:26:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/dexseq/dtu/main.nf:27:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
       ^^^^
   ```
 
-- Warning: `modules/nf-core/dexseq/exon/main.nf:28:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/dexseq/exon/main.nf:29:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -300,7 +265,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/ea-utils/gtf2bed/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/edger/diffsplice/main.nf:32:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -321,7 +286,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/gffread/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/gffread/main.nf:25:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -468,6 +433,13 @@
       ^^^^
   ```
 
+- Warning: `modules/nf-core/seqkit/replace/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
 - Warning: `modules/nf-core/star/align/main.nf:38:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
@@ -483,6 +455,13 @@
   ```
 
 - Warning: `modules/nf-core/subread/featurecounts/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/summarizedexperiment/summarizedexperiment/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -531,6 +510,13 @@
       ^^^^
   ```
 
+- Warning: `modules/nf-core/tximeta/tximport/main.nf:32:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
 - Warning: `modules/nf-core/ucsc/bedclip/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
@@ -557,4 +543,11 @@
   ```nextflow
       when:
       ^^^^
+  ```
+
+- Warning: `subworkflows/nf-core/quant_tximport_summarizedexperiment/main.nf:68:72`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+              .map { sorted -> [ ['id': 'all_samples'], sorted.collect { it[1] } ] }
+                                                                         ^^
   ```

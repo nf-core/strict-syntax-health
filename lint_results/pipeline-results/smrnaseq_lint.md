@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-11-29T00:15:10.750314072Z
+- Generated: 2026-12-02T00:19:54.889346485Z
 - Nextflow version: 26.11.0-edge
 - Summary: 37 warnings
 
@@ -125,7 +125,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/mirdeep2/mirdeep2/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/mirdeep2/mirdeep2/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

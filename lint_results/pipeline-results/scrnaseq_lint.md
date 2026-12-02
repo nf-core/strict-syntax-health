@@ -1,19 +1,12 @@
 # Nextflow lint results
 
-- Generated: 2026-12-01T00:19:38.198724170Z
+- Generated: 2026-12-02T00:19:33.052099429Z
 - Nextflow version: 26.11.0-edge
 - Summary: 29 warnings
 
 ## :warning: Warnings
 
 - Warning: `modules/local/concat_h5ad/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
-
-  ```nextflow
-      when:
-      ^^^^
-  ```
-
-- Warning: `modules/local/mtx_to_h5ad/main.nf:25:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -112,6 +105,13 @@
   ```
 
 - Warning: `modules/nf-core/custom/gtffilter/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/custom/mtx2h5ad/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

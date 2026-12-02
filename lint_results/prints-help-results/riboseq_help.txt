@@ -1,9 +1,10 @@
 $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 
- N E X T F L O W   ~  version 26.08.0-edge
+ N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [spontaneous_lovelace] revision: 2541bbac9e
+Downloading plugin nf-schema@2.7.2
+Launching `./main.nf` [prickly_kalam] revision: 2541bbac9e
 
 
 ------------------------------------------------------
@@ -67,7 +68,7 @@ BBSplit. You have to also explicitly set `--skip_bbsplit false` if you want to u
   --sortmerna_index                      [string]  Path to directory or tar.gz archive for pre-built sortmerna index. 
   --remove_ribo_rna                      [boolean] Enable the removal of reads derived from ribosomal RNA. [default: true] 
   --ribo_removal_tool                    [string]  Specifies which tool to use for ribosomal RNA removal.  (accepted: sortmerna, bowtie2, 
-ribodetector) [default: sortmerna]  
+bowtie2_two_pass, ribodetector) [default: sortmerna]  
   --ribo_database_manifest               [string]  Text file containing paths to fasta files (one per line) that will be used to create the database 
 for rRNA removal. [default: ${projectDir}/assets/rrna-db-defaults.txt]  
   --ribodetector_chunk_size              [integer] Chunk size for RiboDetector to control memory usage. [default: 100] 

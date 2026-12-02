@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-11-28T00:12:11.786458272Z
+- Generated: 2026-12-02T00:15:05.639218614Z
 - Nextflow version: 26.11.0-edge
-- Summary: 72 warnings
+- Summary: 76 warnings
 
 ## :warning: Warnings
 
@@ -361,6 +361,34 @@
   ```nextflow
           ch_raw_chromsizes = Channel.fromPath(params.chromsizes)
                               ^^^^^^^
+  ```
+
+- Warning: `subworkflows/local/tab_sheetbam_countsbam_custom/main.nf:21:68`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+              def idx = (0..<bams.size()).toList().sort(false) { bams[it].name }
+                                                                     ^^
+  ```
+
+- Warning: `subworkflows/local/tab_sheetbam_countsbam_custom/main.nf:22:38`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+              [ id, idx.collect { metas[it] }, idx.collect { bams[it] }, idx.collect { bais[it] } ]
+                                       ^^
+  ```
+
+- Warning: `subworkflows/local/tab_sheetbam_countsbam_custom/main.nf:22:64`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+              [ id, idx.collect { metas[it] }, idx.collect { bams[it] }, idx.collect { bais[it] } ]
+                                                                 ^^
+  ```
+
+- Warning: `subworkflows/local/tab_sheetbam_countsbam_custom/main.nf:22:90`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+              [ id, idx.collect { metas[it] }, idx.collect { bams[it] }, idx.collect { bais[it] } ]
+                                                                                           ^^
   ```
 
 - Warning: `subworkflows/local/utils_nfcore_epigenomesegmentation_pipeline/main.nf:34:5`: Parameter was not used -- prefix with `_` to suppress warning

@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [condescending_ekeblad] revision: 49c19a441f
+Launching `./main.nf` [voluminous_boltzmann] revision: 8c7ab20c78
 
 
 ------------------------------------------------------
@@ -48,7 +48,8 @@ when --upstream is 'GTDB'.
 Weighted clustering options
   --skip_clustering             [boolean] Skip WEIGHTED_CLUSTERING entirely and run every sequence straight through, unclustered. 
   --sequence_weights            [string]  Path to a two-column table (sequence_id<TAB>weight) used to pick a representative sequence per 
-(cluster, taxon) pair. Sequences absent from the table default to weight 1. Can be gzipped.  
+(cluster, taxon) pair. IDs are matched after the same character replacement as the sequence names. 
+Sequences absent from the table default to weight 1. Can be gzipped.  
   --min_weight                  [number]  Absolute weight cutoff: sequences with a lower weight are excluded before clustering. Sequences 
 without a weight from --sequence_weights or --upstream have weight 1. Unset by default.  
   --cluster_identity            [number]  VSEARCH clustering identity threshold (0-1) applied before representative selection. [default: 
@@ -110,6 +111,8 @@ rooted and grafted. [default: 4]
 Reference export options
   --export_n_per_species        [string, integer] Export reference FASTA files with at most this many sequences per species, e.g. `1,5,all` for one 
 set of files per number, `all` meaning no limit.  
+  --export_species_rank         [integer]         Position of the species in lineages without rank prefixes, for the `addSpecies()` export. Unset uses 
+the depth of the deepest lineage.  
   --run_reference               [boolean]         Build a reference phylogeny and model for phylogenetic placement of new sequences, from one sequence 
 per species.  
   --raxmlng_reference_model     [string]          RAxML-NG model for the tree built by --run_reference, for example GTR+FO+I+R10. Unset uses 
@@ -123,6 +126,9 @@ Generic options
  
  !! Hiding 17 param(s), use the `--showHidden` parameter to show them !!
 ------------------------------------------------------
+
+* The pipeline
+    https://doi.org/10.5281/zenodo.24697299
 
 * The nf-core framework
     https://doi.org/10.1038/s41587-020-0439-x
