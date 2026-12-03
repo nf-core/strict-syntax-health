@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-02T00:19:54.889346485Z
+- Generated: 2026-12-03T00:22:50.277926047Z
 - Nextflow version: 26.11.0-edge
-- Summary: 37 warnings
+- Summary: 43 warnings
 
 ## :warning: Warnings
 
@@ -21,6 +21,13 @@
   ```
 
 - Warning: `modules/local/parse_fasta_mirna/main.nf:17:5`: Typed process should have only one output -- consider combining outputs into a record
+
+  ```nextflow
+      output:
+      ^^^^^^
+  ```
+
+- Warning: `modules/local/umi_dedup_windows/main.nf:29:5`: Typed process should have only one output -- consider combining outputs into a record
 
   ```nextflow
       output:
@@ -97,6 +104,13 @@
       ^^^^
   ```
 
+- Warning: `modules/nf-core/chelae/trim/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
 - Warning: `modules/nf-core/fastp/main.nf:28:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
@@ -105,6 +119,34 @@
   ```
 
 - Warning: `modules/nf-core/fastqc/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/fgumi/copyumi/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/fgumi/dedup/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/fgumi/fastq/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/fgumi/sort/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -258,7 +300,7 @@
       ^^^^
   ```
 
-- Warning: `workflows/smrnaseq.nf:44:5`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/smrnaseq.nf:49:5`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       has_fasta              // boolean

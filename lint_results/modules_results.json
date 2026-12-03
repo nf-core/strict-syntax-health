@@ -1,5 +1,5 @@
 {
-  "_repo_commit": "4d57978d16cd683fe03c690daff5b8360e739a92",
+  "_repo_commit": "d95d1eb885ce47f9a390f081368b8ad94ffe71bf",
   "aardvark_compare": {
     "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/aardvark/compare",
     "errors": 0,
@@ -2252,6 +2252,12 @@
   },
   "comebin_runcomebin": {
     "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/comebin/runcomebin",
+    "errors": 0,
+    "warnings": 1,
+    "parse_error": false
+  },
+  "comebinllmopt_comebinllmopt": {
+    "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/comebinllmopt/comebinllmopt",
     "errors": 0,
     "warnings": 1,
     "parse_error": false

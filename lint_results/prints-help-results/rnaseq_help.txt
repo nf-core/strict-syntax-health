@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-core-utils@0.7.0
-Launching `./main.nf` [tender_bardeen] revision: 013d6c1e11
+Launching `./main.nf` [exotic_lamport] revision: 013d6c1e11
 
 
 ------------------------------------------------------

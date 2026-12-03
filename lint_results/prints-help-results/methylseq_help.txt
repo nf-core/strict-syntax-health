@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [distraught_torvalds] revision: 84a6ef805e
+Launching `./main.nf` [nostalgic_galileo] revision: 84a6ef805e
 
 
 ------------------------------------------------------
@@ -115,12 +115,16 @@ end. Replaces the M-bias estimate.
 R2 end. Replaces the M-bias estimate.  
   --rastair2_mbias_region       [string]  Region used to estimate M-bias trims with rastair version 2 (for example a methylated spike-in 
 contig).  
+  --rastair2_no_ml              [boolean] Call with rastair version 2's hard thresholds only, without its machine learning models. Not for 
+variant calling.  
+  --rastair2_ml_threshold       [number]  Score threshold for rastair version 2's machine learning models: positions scoring above it PASS. 
+ 
 
 methurator options
-  --methurator_minimum_coverage [string]  Minimum CpGs coverage to consider for the saturation analysis. Can be a single integer or a list 
+  --methurator_minimum_coverage [string, integer] Minimum CpGs coverage to consider for the saturation analysis. Can be a single integer or a list 
 (e.g. 1,3,5). [default: 1,10,15]  
-  --methurator_compute_ci       [boolean] Compute confidence intervals using bootstrap replicates. [default: false] 
-  --methurator_t_max            [integer] Maximum extrapolation factor. [default: 10] 
+  --methurator_compute_ci       [boolean]         Compute confidence intervals using bootstrap replicates. [default: false] 
+  --methurator_t_max            [integer]         Maximum extrapolation factor. [default: 10] 
 
 Qualimap Options
   --bamqc_regions_file          [string] A GFF or BED file containing the target regions which will be passed to Qualimap/Bamqc. 

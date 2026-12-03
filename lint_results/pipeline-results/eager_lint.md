@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-11-29T00:13:20.721463143Z
+- Generated: 2026-12-03T00:17:42.086278246Z
 - Nextflow version: 26.11.0-edge
 - Summary: 487 warnings
 
@@ -3030,385 +3030,385 @@
                                                                                     ^^^^^
   ```
 
-- Warning: `workflows/eager.nf:164:73`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:162:73`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(FALCO.out.txt.collect { it[1] }.ifEmpty([]))
                                                                           ^^
   ```
 
-- Warning: `workflows/eager.nf:169:74`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:167:74`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(FASTQC.out.zip.collect { it[1] }.ifEmpty([]))
                                                                            ^^
   ```
 
-- Warning: `workflows/eager.nf:180:81`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:178:81`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(PREPROCESSING.out.mqc.collect { it[1] }.ifEmpty([]))
                                                                                   ^^
   ```
 
-- Warning: `workflows/eager.nf:189:84`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:187:84`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       ch_reference_for_mapping = REFERENCE_INDEXING.out.reference.map { meta, fasta, fai, dict, index ->
                                                                                      ^^^
   ```
 
-- Warning: `workflows/eager.nf:189:89`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:187:89`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       ch_reference_for_mapping = REFERENCE_INDEXING.out.reference.map { meta, fasta, fai, dict, index ->
                                                                                           ^^^^
   ```
 
-- Warning: `workflows/eager.nf:196:67`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:194:67`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       ch_multiqc_files = ch_multiqc_files.mix(MAP.out.mqc.collect { it[1] }.ifEmpty([]))
                                                                     ^^
   ```
 
-- Warning: `workflows/eager.nf:238:78`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:236:78`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(FILTER_BAM.out.mqc.collect { it[1] }.ifEmpty([]))
                                                                                ^^
   ```
 
-- Warning: `workflows/eager.nf:252:96`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:250:96`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       ch_fasta_for_deduplication = REFERENCE_INDEXING.out.reference.multiMap { meta, fasta, fai, dict, index ->
                                                                                                  ^^^^
   ```
 
-- Warning: `workflows/eager.nf:252:102`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:250:102`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       ch_fasta_for_deduplication = REFERENCE_INDEXING.out.reference.multiMap { meta, fasta, fai, dict, index ->
                                                                                                        ^^^^^
   ```
 
-- Warning: `workflows/eager.nf:275:79`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:273:79`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       ch_multiqc_files = ch_multiqc_files.mix(MERGE_LIBRARIES.out.mqc.collect { it[1] }.ifEmpty([]))
                                                                                 ^^
   ```
 
-- Warning: `workflows/eager.nf:283:38`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:281:38`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               addNewMetaFromAttributes(it, "id", "reference", false)
                                        ^^
   ```
 
-- Warning: `workflows/eager.nf:286:31`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:284:31`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .map { meta, bam, bai ->
                                 ^^^
   ```
 
-- Warning: `workflows/eager.nf:290:42`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:288:42`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                   addNewMetaFromAttributes(it, "reference", "reference", false)
                                            ^^
   ```
 
-- Warning: `workflows/eager.nf:296:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:294:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .branch { ignore_meta, meta, bam, meta2, snp_capture_bed ->
                         ^^^^^^^^^^^
   ```
 
-- Warning: `workflows/eager.nf:296:36`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:294:36`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .branch { ignore_meta, meta, bam, meta2, snp_capture_bed ->
                                      ^^^^
   ```
 
-- Warning: `workflows/eager.nf:296:42`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:294:42`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .branch { ignore_meta, meta, bam, meta2, snp_capture_bed ->
                                            ^^^
   ```
 
-- Warning: `workflows/eager.nf:296:47`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:294:47`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .branch { ignore_meta, meta, bam, meta2, snp_capture_bed ->
                                                 ^^^^^
   ```
 
-- Warning: `workflows/eager.nf:300:71`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:298:71`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ch_qualimap_input_with = ch_qualimap_input.withbed.multiMap { ignore_meta, meta, bam, meta2, snp_capture_bed ->
                                                                         ^^^^^^^^^^^
   ```
 
-- Warning: `workflows/eager.nf:300:95`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:298:95`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ch_qualimap_input_with = ch_qualimap_input.withbed.multiMap { ignore_meta, meta, bam, meta2, snp_capture_bed ->
                                                                                                 ^^^^^
   ```
 
-- Warning: `workflows/eager.nf:306:67`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:304:67`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ch_qualimap_input_without = ch_qualimap_input.nobed.map { ignore_meta, meta, bam, meta2, snp_capture_bed ->
                                                                     ^^^^^^^^^^^
   ```
 
-- Warning: `workflows/eager.nf:306:91`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:304:91`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ch_qualimap_input_without = ch_qualimap_input.nobed.map { ignore_meta, meta, bam, meta2, snp_capture_bed ->
                                                                                             ^^^^^
   ```
 
-- Warning: `workflows/eager.nf:306:98`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:304:98`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ch_qualimap_input_without = ch_qualimap_input.nobed.map { ignore_meta, meta, bam, meta2, snp_capture_bed ->
                                                                                                    ^^^^^^^^^^^^^^^
   ```
 
-- Warning: `workflows/eager.nf:311:9`: Variable was declared but not used
+- Warning: `workflows/eager.nf:309:9`: Variable was declared but not used
 
   ```nextflow
           ch_qualimap_output = QUALIMAP_BAMQC_WITHBED.out.results.mix(QUALIMAP_BAMQC_NOBED.out.results)
           ^^^^^^^^^^^^^^^^^^
   ```
 
-- Warning: `workflows/eager.nf:327:42`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:325:42`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                   addNewMetaFromAttributes(it, meta_attributes, meta_attributes, false)
                                            ^^
   ```
 
-- Warning: `workflows/eager.nf:335:46`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:333:46`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                       addNewMetaFromAttributes(it, meta_attributes, meta_attributes, false)
                                                ^^
   ```
 
-- Warning: `workflows/eager.nf:342:20`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:340:20`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .map { meta_join, meta_bam, bam, bai, meta_fastq, fastqs ->
                      ^^^^^^^^^
   ```
 
-- Warning: `workflows/eager.nf:379:38`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:377:38`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               addNewMetaFromAttributes(it, "id", "reference", false)
                                        ^^
   ```
 
-- Warning: `workflows/eager.nf:383:42`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:381:42`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                   addNewMetaFromAttributes(it, "reference", "reference", false)
                                            ^^
   ```
 
-- Warning: `workflows/eager.nf:389:25`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:387:25`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .multiMap { ignore_meta, meta, bam, bai, meta2, mito_header ->
                           ^^^^^^^^^^^
   ```
 
-- Warning: `workflows/eager.nf:389:49`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:387:49`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .multiMap { ignore_meta, meta, bam, bai, meta2, mito_header ->
                                                   ^^^
   ```
 
-- Warning: `workflows/eager.nf:394:77`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:392:77`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           MTNUCRATIO(mtnucratio_input.bam, mtnucratio_input.mito_header.map { it[1] })
                                                                               ^^
   ```
 
-- Warning: `workflows/eager.nf:395:85`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:393:85`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(MTNUCRATIO.out.mtnucratio.collect { it[1] }.ifEmpty([]))
                                                                                       ^^
   ```
 
-- Warning: `workflows/eager.nf:433:73`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:431:73`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       ch_multiqc_files = ch_multiqc_files.mix(ENDORSPY.out.json.collect { it[1] }.ifEmpty([]))
                                                                           ^^
   ```
 
-- Warning: `workflows/eager.nf:440:57`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:438:57`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           PRESEQ_CCURVE(ch_reads_for_deduplication.map { [it[0], it[1]] })
                                                           ^^
   ```
 
-- Warning: `workflows/eager.nf:440:64`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:438:64`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           PRESEQ_CCURVE(ch_reads_for_deduplication.map { [it[0], it[1]] })
                                                                  ^^
   ```
 
-- Warning: `workflows/eager.nf:441:85`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:439:85`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(PRESEQ_CCURVE.out.c_curve.collect { it[1] }.ifEmpty([]))
                                                                                       ^^
   ```
 
-- Warning: `workflows/eager.nf:445:59`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:443:59`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           PRESEQ_LCEXTRAP(ch_reads_for_deduplication.map { [it[0], it[1]] })
                                                             ^^
   ```
 
-- Warning: `workflows/eager.nf:445:66`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:443:66`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           PRESEQ_LCEXTRAP(ch_reads_for_deduplication.map { [it[0], it[1]] })
                                                                    ^^
   ```
 
-- Warning: `workflows/eager.nf:446:89`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:444:89`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(PRESEQ_LCEXTRAP.out.lc_extrap.collect { it[1] }.ifEmpty([]))
                                                                                           ^^
   ```
 
-- Warning: `workflows/eager.nf:457:38`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:455:38`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               addNewMetaFromAttributes(it, "id", "reference", false)
                                        ^^
   ```
 
-- Warning: `workflows/eager.nf:462:42`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:460:42`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                   addNewMetaFromAttributes(it, "reference", "reference", false)
                                            ^^
   ```
 
-- Warning: `workflows/eager.nf:468:20`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:466:20`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .map { ignore_meta, meta, bam, bai, meta2, bedtools_feature ->
                      ^^^^^^^^^^^
   ```
 
-- Warning: `workflows/eager.nf:468:49`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:466:49`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .map { ignore_meta, meta, bam, bai, meta2, bedtools_feature ->
                                                   ^^^^^
   ```
 
-- Warning: `workflows/eager.nf:471:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:469:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .branch { meta, bedtools_feature, bam, bai ->
                         ^^^^
   ```
 
-- Warning: `workflows/eager.nf:471:47`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:469:47`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .branch { meta, bedtools_feature, bam, bai ->
                                                 ^^^
   ```
 
-- Warning: `workflows/eager.nf:471:52`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:469:52`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .branch { meta, bedtools_feature, bam, bai ->
                                                      ^^^
   ```
 
-- Warning: `workflows/eager.nf:498:100`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:496:100`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       ch_fasta_for_damagecalculation = REFERENCE_INDEXING.out.reference.multiMap { meta, fasta, fai, dict, index ->
                                                                                                      ^^^^
   ```
 
-- Warning: `workflows/eager.nf:498:106`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:496:106`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       ch_fasta_for_damagecalculation = REFERENCE_INDEXING.out.reference.multiMap { meta, fasta, fai, dict, index ->
                                                                                                            ^^^^^
   ```
 
-- Warning: `workflows/eager.nf:506:84`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:504:84`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(CALCULATE_DAMAGE.out.mqc.collect { it[1] }.ifEmpty([]))
                                                                                      ^^
   ```
 
-- Warning: `workflows/eager.nf:518:85`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:516:85`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(RUN_SEXDETERRMINE.out.mqc.collect { it[1] }.ifEmpty([]))
                                                                                       ^^
   ```
 
-- Warning: `workflows/eager.nf:530:90`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:528:90`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(ESTIMATE_CONTAMINATION.out.mqc.collect { it[1] }.ifEmpty([]))
                                                                                            ^^
   ```
 
-- Warning: `workflows/eager.nf:539:90`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:537:90`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(MANIPULATE_DAMAGE.out.flagstat.collect { it[1] }.ifEmpty([]))
                                                                                            ^^
   ```
 
-- Warning: `workflows/eager.nf:547:94`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:545:94`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(MERGE_LIBRARIES_GENOTYPING.out.mqc.collect { it[1] }.ifEmpty([]))
                                                                                                ^^
   ```
 
-- Warning: `workflows/eager.nf:558:102`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/eager.nf:556:102`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ch_reference_for_genotyping = REFERENCE_INDEXING.out.reference.map { meta, fasta, fai, dict, mapindex ->
                                                                                                        ^^^^^^^^
   ```
 
-- Warning: `workflows/eager.nf:569:76`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/eager.nf:567:76`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_multiqc_files = ch_multiqc_files.mix(GENOTYPE.out.mqc.collect { it[1] }.ifEmpty([]))

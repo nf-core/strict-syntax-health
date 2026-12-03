@@ -1,6 +1,6 @@
 # Workflow outputs migration: pathogenepidemiology
 
-- Generated: 2026-12-02T00:16:58.962014+00:00
+- Generated: 2026-12-03T00:20:07.455562+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -12,8 +12,7 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 ## Legacy `publishDir` references
 
-Found 26 `publishDir` references across 3 files that should be migrated to the workflow `output {}` block:
+Found 29 `publishDir` references across 2 files that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/pathogenepidemiology/blob/d47d4f3420feb50789e10cf7e9e22330b1b78c76/conf/modules.config#L15) — 24 references
-- [`modules/nf-core/gatk4/variantrecalibrator/tests/AS.config`](https://github.com/nf-core/pathogenepidemiology/blob/d47d4f3420feb50789e10cf7e9e22330b1b78c76/modules/nf-core/gatk4/variantrecalibrator/tests/AS.config#L3) — 1 reference
-- [`modules/nf-core/gatk4/variantrecalibrator/tests/noAS.config`](https://github.com/nf-core/pathogenepidemiology/blob/d47d4f3420feb50789e10cf7e9e22330b1b78c76/modules/nf-core/gatk4/variantrecalibrator/tests/noAS.config#L3) — 1 reference
+- [`conf/modules.config`](https://github.com/nf-core/pathogenepidemiology/blob/aeaf7f39ca839f9a33e1f68da53931ae96c9d73e/conf/modules.config#L15) — 24 references
+- [`tests/nextflow.config`](https://github.com/nf-core/pathogenepidemiology/blob/aeaf7f39ca839f9a33e1f68da53931ae96c9d73e/tests/nextflow.config#L23) — 5 references

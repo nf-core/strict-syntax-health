@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-02T00:20:19.706323454Z
+- Generated: 2026-12-03T00:23:14.131559273Z
 - Nextflow version: 26.11.0-edge
 - Summary: 56 warnings
 
@@ -251,70 +251,70 @@
       ^^^^
   ```
 
-- Warning: `subworkflows/local/ensure_aligned/main.nf:69:65`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/ensure_aligned/main.nf:67:65`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       CHECKALIGNED(ch_sequences.map { [ [ id: 'user-alignment' ], it ] })
                                                                   ^^
   ```
 
-- Warning: `subworkflows/local/ensure_aligned/main.nf:97:37`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/ensure_aligned/main.nf:95:37`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               .map { [ [ id: 'hmm' ], it ] }
                                       ^^
   ```
 
-- Warning: `subworkflows/local/raxtax_prefilter/main.nf:40:78`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/raxtax_prefilter/main.nf:39:78`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       def ch_meta_taxonomy    = ch_taxonomy.map  { [ [ id: 'user-alignment' ], it ] }
                                                                                ^^
   ```
 
-- Warning: `subworkflows/local/raxtax_prefilter/main.nf:41:78`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/raxtax_prefilter/main.nf:40:78`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       def ch_meta_sequences   = ch_sequences.map { [ [ id: 'user-alignment' ], it ] }
                                                                                ^^
   ```
 
-- Warning: `subworkflows/local/sativa/main.nf:79:5`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/sativa/main.nf:56:5`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       ch_ref_tree   // channel: [ val(meta), path(tree.nwk) ]
       ^^^^^^^^^^^
   ```
 
-- Warning: `subworkflows/local/sativa/main.nf:82:5`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/sativa/main.nf:59:5`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       ch_ref_model  // channel: [ val(meta), path(model.txt) ]
       ^^^^^^^^^^^^
   ```
 
-- Warning: `subworkflows/local/sativa/main.nf:88:76`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/sativa/main.nf:63:76`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       def ch_alignment_meta = ch_alignment.map { [ [ id: 'user-alignment' ], it ] }
                                                                              ^^
   ```
 
-- Warning: `subworkflows/local/sativa/main.nf:102:74`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/sativa/main.nf:75:74`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       def ch_taxonomy_meta = ch_taxonomy.map { [ [ id: 'user-alignment' ], it ] }
                                                                            ^^
   ```
 
-- Warning: `subworkflows/local/sativa/main.nf:129:34`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/sativa/main.nf:100:34`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ch_reference_input.map { meta, _alignment, _taxonomy, _taxcode, reftree, _refmodel -> reftree },
                                    ^^^^
   ```
 
-- Warning: `subworkflows/local/sativa/main.nf:130:34`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/sativa/main.nf:101:34`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ch_reference_input.map { meta, _alignment, _taxonomy, _taxcode, _reftree, refmodel -> refmodel }
@@ -384,14 +384,14 @@
                                                                      ^^
   ```
 
-- Warning: `workflows/taxmarker.nf:156:74`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/taxmarker.nf:153:74`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       EMBOSS_SEQRET(ch_sequences_checked.map { [ [ id: 'user-alignment' ], it ] }, 'fasta')
                                                                            ^^
   ```
 
-- Warning: `workflows/taxmarker.nf:182:76`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/taxmarker.nf:179:76`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                   ch_sequences_for_resolve.map { [ [ id: 'user-alignment' ], it ] },

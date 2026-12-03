@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [infallible_carlsson] revision: bbeb74c559
+Launching `./main.nf` [irreverent_pike] revision: bbeb74c559
 
 
 ------------------------------------------------------
@@ -12,7 +12,7 @@ Launching `./main.nf` [infallible_carlsson] revision: bbeb74c559
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/ribomsqc 1.1.0
+  nf-core/ribomsqc 1.2.0dev
 ------------------------------------------------------
 Typical pipeline command:
 

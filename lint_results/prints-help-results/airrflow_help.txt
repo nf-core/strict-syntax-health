@@ -3,7 +3,8 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [golden_kimura] revision: a687306d13
+Downloading plugin nf-schema@2.7.3
+Launching `./main.nf` [voluminous_spence] revision: 93f896440f
 
 
 ------------------------------------------------------
@@ -114,12 +115,8 @@ VDJ annotation options
  
   --productive_only               [boolean] Subset to productive  sequences. [default: true] 
   --save_germlines                [boolean] Save germline database to reuse the cache in future runs. [default: true] 
-  --reference_fasta               [string]  Path to the germline reference fasta. [default: 
-https://raw.githubusercontent.com/nf-core/test-datasets/airrflow/database-cache/imgtdb_base.zip] 
- 
-  --reference_igblast             [string]  Path to the cached igblast database. [default: 
-https://raw.githubusercontent.com/nf-core/test-datasets/airrflow/database-cache/igblast_base.zip] 
- 
+  --reference_fasta               [string]  Path to the germline reference fasta. 
+  --reference_igblast             [string]  Path to the cached igblast database. 
   --fetch_germlines               [string]  Fetch the selected germline reference bundle at runtime instead of using cached reference inputs. 
  (accepted: none, imgt, airrc-imgt) [default: none]  
 

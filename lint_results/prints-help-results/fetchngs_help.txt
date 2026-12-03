@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-core-utils@0.5.0
-Launching `./main.nf` [wise_wright] revision: 98e63361b3
+Launching `./main.nf` [adoring_payne] revision: 67f2ef1bd5
 
 
 ------------------------------------------------------
@@ -31,6 +31,8 @@ associated metadata and data files.
 MultiQC. [default: 
 experiment_accession,run_accession,sample_accession,experiment_alias,run_alias,sample_alias,experiment_title,sample_title,sample_description] 
  
+  --sample_names                [string]  CSV/TSV with the columns 'accession', 'name' and optionally 'sample', used to name the downloaded 
+FastQ files and the samplesheet samples.  
   --nf_core_pipeline            [string]  Name of supported nf-core pipeline e.g. 'rnaseq'. A samplesheet for direct use with the pipeline 
 will be created with the appropriate columns.  (accepted: ampliseq, atacseq, mag, metatdenovo, 
 rnaseq, sarek, taxprofiler, viralrecon)  

@@ -6,7 +6,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 Downloading plugin nf-co2footprint@1.4.1
 nf-co2footprint plugin  ~  version 1.4.1
 Downloading plugin nf-prov@1.8.0
-Launching `./main.nf` [compassionate_cuvier] revision: e3f307dd56
+Launching `./main.nf` [nauseous_pasteur] revision: 970dec36c7
 
 [37mINFO - [nf-co2footprint] 🔕 Repeated task-specific messages (🔁) are only logged once in the console. Further occurrences are logged at DEBUG level, appearing only in the `.nextflow.log` file.[0;39m
 [33mWARN - [nf-co2footprint] Target zone null not found. Attempting to retrieve carbon intensity for fallback zone GLOBAL.[0;39m
@@ -46,6 +46,14 @@ UMI options
 [default: string]  
   --umitools_method                    [string]  UMICollapse deduplication algorithm: dir (directional), adj (adjacency) or cc (connected 
 components).  (accepted: dir, adj, cc) [default: dir]  
+  --umi_dedup_method                   [string]  UMI deduplication method: 'umicollapse' (default, on UMI + insert sequence) or 'fgumi' 
+(experimental, after alignment).  (accepted: umicollapse, fgumi) [default: umicollapse]  
+  --umi_dedup_strategy                 [string]  How fgumi compares UMIs at the same alignment position. Only used with --umi_dedup_method fgumi 
+(experimental).  (accepted: identity, adjacency, edit) [default: identity]  
+  --umi_extract_tool                   [string]  Tool that extracts the UMI from the reads with --umi_dedup_method fgumi: 'chelae' (default, fast) or 
+'umitools'.  (accepted: umitools, chelae) [default: chelae]  
+  --chelae_read_structure              [string]  Read structure for chelae, applied after adapter trimming, e.g. '+T19S12M' (insert, 19 nt skipped, 
+12 nt UMI). Set by -profile qiaseq.  
   --umitools_bc_pattern                [string]  The UMI barcode pattern for UMI-tools extract, e.g. 'NNNNNN' for a 6 nt UMI at the start of the 
 read. Set by -profile qiaseq.  
   --save_umi_intermeds                 [boolean] Save the reads after UMI extraction and after UMI deduplication to the results directory. 

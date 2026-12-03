@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-02T00:17:29.980288383Z
+- Generated: 2026-12-03T00:20:57.745940036Z
 - Nextflow version: 26.11.0-edge
 - Summary: 89 warnings
 
@@ -160,7 +160,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/custom/orfnormalise/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/custom/orfnormalise/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

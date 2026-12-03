@@ -1,6 +1,6 @@
 # Workflow outputs migration: airrflow
 
-- Generated: 2026-12-01T00:16:17.858982+00:00
+- Generated: 2026-12-03T00:16:34.695408+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -12,6 +12,6 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 ## Legacy `publishDir` references
 
-Found 86 `publishDir` references across 1 file that should be migrated to the workflow `output {}` block:
+Found 87 `publishDir` references across 1 file that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/airrflow/blob/aab7ef1fa51b6a11fee650200d53dc131c0c989f/conf/modules.config#L15) — 86 references
+- [`conf/modules.config`](https://github.com/nf-core/airrflow/blob/8d061288a361088b708140971d3a6bb9807ef8b1/conf/modules.config#L15) — 87 references
