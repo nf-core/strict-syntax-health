@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [astonishing_waddington] revision: 4ed1859d45
+Launching `./main.nf` [cranky_magritte] revision: adf77337d9
 
 Parameter `input` is required but no value was provided
 

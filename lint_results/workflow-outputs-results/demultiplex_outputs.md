@@ -1,6 +1,6 @@
 # Workflow outputs migration: demultiplex
 
-- Generated: 2026-11-27T00:12:14.953894+00:00
+- Generated: 2026-12-04T00:16:02.460880+00:00
 - Status: :white_check_mark: **pass** — uses only the new `output {}` syntax
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -9,7 +9,7 @@ This report tracks migration from the legacy `publishDir` directive to the new [
 
 Found 1 top-level `output {}` block:
 
-- [`main.nf:130`](https://github.com/nf-core/demultiplex/blob/b4b1b6df8852449936c3b03459f286bcccce935e/main.nf#L130)
+- [`main.nf:130`](https://github.com/nf-core/demultiplex/blob/3b513fb767da142ffe33cfa5bcb6fd4219a2d3ac/main.nf#L130)
 
 ## Legacy `publishDir` references
 

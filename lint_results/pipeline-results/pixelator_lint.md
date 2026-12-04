@@ -1,12 +1,12 @@
 # Nextflow lint results
 
-- Generated: 2026-11-26T00:15:37.973374671Z
+- Generated: 2026-12-04T00:17:43.471384698Z
 - Nextflow version: 26.11.0-edge
 - Summary: 12 warnings
 
 ## :warning: Warnings
 
-- Warning: `modules/local/experiment_summary/main.nf:31:51`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `modules/local/experiment_summary/main.nf:32:51`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       def stageArray = result_stages.collect { "\"${it}\"" }.join(' ')
@@ -69,21 +69,21 @@
       ^^^^
   ```
 
-- Warning: `subworkflows/local/utils_nfcore_pixelator_pipeline/main.nf:261:20`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/utils_nfcore_pixelator_pipeline/main.nf:252:20`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           .flatMap { it }
                      ^^
   ```
 
-- Warning: `subworkflows/local/utils_nfcore_pixelator_pipeline/main.nf:272:51`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/utils_nfcore_pixelator_pipeline/main.nf:263:51`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               tuple([id: 'all'], filtered.collect { it[0] }, filtered.collect { it[1] })
                                                     ^^
   ```
 
-- Warning: `subworkflows/local/utils_nfcore_pixelator_pipeline/main.nf:272:79`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/utils_nfcore_pixelator_pipeline/main.nf:263:79`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               tuple([id: 'all'], filtered.collect { it[0] }, filtered.collect { it[1] })

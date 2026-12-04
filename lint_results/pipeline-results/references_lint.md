@@ -1,12 +1,19 @@
 # Nextflow lint results
 
-- Generated: 2026-11-21T00:13:45.089706798Z
+- Generated: 2026-12-04T00:18:00.342374382Z
 - Nextflow version: 26.11.0-edge
-- Summary: 24 warnings
+- Summary: 25 warnings
 
 ## :warning: Warnings
 
 - Warning: `modules/local/ncbidatasetscli/datasets/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bismark/genomepreparation/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

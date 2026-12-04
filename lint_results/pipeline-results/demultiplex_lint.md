@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-11-27T00:12:14.873188390Z
+- Generated: 2026-12-04T00:16:02.359553580Z
 - Nextflow version: 26.11.0-edge
-- Summary: 21 warnings
+- Summary: 19 warnings
 
 ## :warning: Warnings
 
@@ -137,18 +137,4 @@
   ```nextflow
       when:
       ^^^^
-  ```
-
-- Warning: `workflows/demultiplex.nf:69:43`: Implicit closure parameter is deprecated, declare an explicit parameter instead
-
-  ```nextflow
-          skip_tools = skip_tools.collect { it == "samshee" ? "samplesheetparser" : it }
-                                            ^^
-  ```
-
-- Warning: `workflows/demultiplex.nf:69:83`: Implicit closure parameter is deprecated, declare an explicit parameter instead
-
-  ```nextflow
-          skip_tools = skip_tools.collect { it == "samshee" ? "samplesheetparser" : it }
-                                                                                    ^^
   ```

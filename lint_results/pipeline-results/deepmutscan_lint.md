@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-11-26T00:12:54.367669660Z
+- Generated: 2026-12-04T00:15:38.055580774Z
 - Nextflow version: 26.11.0-edge
 - Summary: 64 warnings
 
@@ -41,7 +41,7 @@
       ^^^^
   ```
 
-- Warning: `modules/local/merge_align_count/main.nf:33:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/local/merge_align_count/main.nf:34:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -55,7 +55,7 @@
       ^^^^
   ```
 
-- Warning: `modules/local/raw_data_qc/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/local/raw_data_qc/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -125,329 +125,329 @@
                     ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:54:23`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:55:23`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def ch_versions = Channel.empty()
                         ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:55:28`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:56:28`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def ch_multiqc_files = Channel.empty()
                              ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:69:9`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:70:9`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
           Channel.value(tuple([id: 'ref'], file(params.fasta, checkIfExists: true)))
           ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:80:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:81:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def reading_frame_ch        = Channel.value(params.reading_frame)
                                     ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:81:65`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:82:65`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def custom_codon_library_ch = params.custom_codon_library ? Channel.value(file(params.custom_codon_library, checkIfExists: true)) : Channel.value([])
                                                                   ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:81:137`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:82:137`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def custom_codon_library_ch = params.custom_codon_library ? Channel.value(file(params.custom_codon_library, checkIfExists: true)) : Channel.value([])
                                                                                                                                           ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:82:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:83:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def mutagenesis_type_ch     = Channel.value(params.mutagenesis_type)
                                     ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:83:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:84:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def sliding_window_size_ch  = Channel.value(asInt(params.sliding_window_size))
                                     ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:84:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:85:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def aimed_cov_ch            = Channel.value(asInt(params.aimed_cov))
                                     ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:85:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:86:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def base_qual_ch            = Channel.value(asInt(params.base_qual))
                                     ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:86:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:87:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def min_flank_ch            = Channel.value(asInt(params.min_flank))
                                     ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:89:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:90:35`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def ch_samplesheet_csv      = Channel.value(file(params.input, checkIfExists: true))
                                     ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:177:9`: Variable was declared but not used
+- Warning: `workflows/deepmutscan.nf:184:9`: Variable was declared but not used
 
   ```nextflow
       def annotated_variantCounts_ch           = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, a) }
           ^^^^^^^^^^^^^^^^^^^^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:177:126`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:184:126`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       def annotated_variantCounts_ch           = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, a) }
                                                                                                                                ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:177:129`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:184:129`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       def annotated_variantCounts_ch           = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, a) }
                                                                                                                                   ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:177:132`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:184:132`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       def annotated_variantCounts_ch           = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, a) }
                                                                                                                                      ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:178:123`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:185:123`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       def variantCounts_filtered_by_library_ch = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, b) }
                                                                                                                             ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:178:129`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:185:129`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       def variantCounts_filtered_by_library_ch = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, b) }
                                                                                                                                   ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:178:132`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:185:132`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       def variantCounts_filtered_by_library_ch = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, b) }
                                                                                                                                      ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:179:123`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:186:123`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       def library_completed_variantCounts_ch   = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, c) }
                                                                                                                             ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:179:126`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:186:126`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       def library_completed_variantCounts_ch   = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, c) }
                                                                                                                                ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:179:132`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:186:132`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       def library_completed_variantCounts_ch   = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, c) }
                                                                                                                                      ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:180:123`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:187:123`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       def variantCounts_for_heatmaps_ch        = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, d) }
                                                                                                                             ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:180:126`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:187:126`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       def variantCounts_for_heatmaps_ch        = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, d) }
                                                                                                                                ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:180:129`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:187:129`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       def variantCounts_for_heatmaps_ch        = DMSANALYSIS_PROCESS_VARIANT_COUNTS.out.processed_variantCounts.map { meta, a, b, c, d -> tuple(meta, d) }
                                                                                                                                   ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:271:48`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:278:48`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
         def wt_ch     = filt_comp.filter { meta, f, c -> meta.type == 'wildtype' }.map { meta, f, c -> tuple(meta.sample, f) }
                                                  ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:271:51`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:278:51`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
         def wt_ch     = filt_comp.filter { meta, f, c -> meta.type == 'wildtype' }.map { meta, f, c -> tuple(meta.sample, f) }
                                                     ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:271:97`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:278:97`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
         def wt_ch     = filt_comp.filter { meta, f, c -> meta.type == 'wildtype' }.map { meta, f, c -> tuple(meta.sample, f) }
                                                                                                   ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:272:48`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:279:48`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
         def tgt_ch    = filt_comp.filter { meta, f, c -> meta.type != 'wildtype' }.map { meta, f, c -> tuple(meta.sample, meta, f, c) }
                                                  ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:272:51`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:279:51`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
         def tgt_ch    = filt_comp.filter { meta, f, c -> meta.type != 'wildtype' }.map { meta, f, c -> tuple(meta.sample, meta, f, c) }
                                                     ^
   ```
 
-- Warning: `workflows/deepmutscan.nf:276:116`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:283:116`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
         variantCounts_filtered_by_library_ch = DMSANALYSIS_ERROR_CORRECTION_WILDTYPE.out.corrected.map { meta, filt, heat, comp -> tuple(meta, filt) }
                                                                                                                      ^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:276:122`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:283:122`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
         variantCounts_filtered_by_library_ch = DMSANALYSIS_ERROR_CORRECTION_WILDTYPE.out.corrected.map { meta, filt, heat, comp -> tuple(meta, filt) }
                                                                                                                            ^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:277:110`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:284:110`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
         variantCounts_for_heatmaps_ch        = DMSANALYSIS_ERROR_CORRECTION_WILDTYPE.out.corrected.map { meta, filt, heat, comp -> tuple(meta, heat) }
                                                                                                                ^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:277:122`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:284:122`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
         variantCounts_for_heatmaps_ch        = DMSANALYSIS_ERROR_CORRECTION_WILDTYPE.out.corrected.map { meta, filt, heat, comp -> tuple(meta, heat) }
                                                                                                                            ^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:278:110`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:285:110`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
         library_completed_variantCounts_ch   = DMSANALYSIS_ERROR_CORRECTION_WILDTYPE.out.corrected.map { meta, filt, heat, comp -> tuple(meta, comp) }
                                                                                                                ^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:278:116`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/deepmutscan.nf:285:116`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
         library_completed_variantCounts_ch   = DMSANALYSIS_ERROR_CORRECTION_WILDTYPE.out.corrected.map { meta, filt, heat, comp -> tuple(meta, comp) }
                                                                                                                      ^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:284:28`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:291:28`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def ch_report_assets = Channel.empty()
                              ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:296:79`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/deepmutscan.nf:303:79`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_ec.map { rows -> groovy.json.JsonOutput.toJson(rows.collect { [id: it[0].id, type: it[0].type, replicate: it[0].replicate] }).bytes.encodeBase64().toString() },
                                                                                 ^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:296:95`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/deepmutscan.nf:303:95`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_ec.map { rows -> groovy.json.JsonOutput.toJson(rows.collect { [id: it[0].id, type: it[0].type, replicate: it[0].replicate] }).bytes.encodeBase64().toString() },
                                                                                                 ^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:296:118`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/deepmutscan.nf:303:118`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_ec.map { rows -> groovy.json.JsonOutput.toJson(rows.collect { [id: it[0].id, type: it[0].type, replicate: it[0].replicate] }).bytes.encodeBase64().toString() },
                                                                                                                        ^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:297:44`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/deepmutscan.nf:304:44`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           ch_ec.map { rows -> rows.collect { it[1] } },
                                              ^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:376:68`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/deepmutscan.nf:383:68`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
             .mix(CALCULATE_FITNESS.out.dimsum_dir.flatten().filter { it.name == 'report.html' }.map { f -> [['report', 'dimsum', 'DiMSum'], f] })
                                                                      ^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:384:32`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `workflows/deepmutscan.nf:391:32`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
               def ch_structure = Channel
                                  ^^^^^^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:482:50`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/deepmutscan.nf:489:50`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               def manifest = rows.collect { [kind: it[0][0], group: it[0][1], name: it[0][2]] }
                                                    ^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:482:67`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/deepmutscan.nf:489:67`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               def manifest = rows.collect { [kind: it[0][0], group: it[0][1], name: it[0][2]] }
                                                                     ^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:482:83`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/deepmutscan.nf:489:83`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               def manifest = rows.collect { [kind: it[0][0], group: it[0][1], name: it[0][2]] }
                                                                                     ^^
   ```
 
-- Warning: `workflows/deepmutscan.nf:485:32`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/deepmutscan.nf:492:32`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                   rows.collect { it[1] },

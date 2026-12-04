@@ -1,12 +1,12 @@
 $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 
- N E X T F L O W   ~  version 26.10.6
+ N E X T F L O W   ~  version 26.11.0-edge
 
+Downloading plugin nf-core-utils@0.4.0
 Downloading plugin nf-fgbio@1.0.0
 Downloading plugin nf-prov@1.7.0
-Downloading plugin nf-schema@2.7.2
-Launching `./main.nf` [distraught_leibniz] revision: 910d58d3b3
+Launching `./main.nf` [infallible_celsius] revision: 910d58d3b3
 
 
 ------------------------------------------------------
@@ -123,6 +123,7 @@ Tumor-only mode is also supported.
   --sentieon_dnascope_emit_mode       [string]  Option for selecting output and emit-mode of Sentieon's Dnascope. [default: variant] 
   --sentieon_dnascope_pcr_indel_model [string]  Option for selecting the PCR indel model used by Sentieon Dnascope. [default: CONSERVATIVE] 
   --gatk_pcr_indel_model              [string]  [default: CONSERVATIVE] 
+  --deepsomatic_ffpe                  [boolean] Enable when tumor samples are FFPE (DeepSomatic only). 
 
 Post variant calling
   --filter_vcfs                       [boolean] Enable filtering of VCFs with bcftools view 

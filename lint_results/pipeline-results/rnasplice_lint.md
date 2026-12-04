@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-03T00:22:24.331329283Z
+- Generated: 2026-12-04T00:18:26.566368979Z
 - Nextflow version: 26.11.0-edge
-- Summary: 78 warnings
+- Summary: 79 warnings
 
 ## :warning: Warnings
 
@@ -189,6 +189,13 @@
   ```
 
 - Warning: `modules/local/subread/flattengtf/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/suppa2qc/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
