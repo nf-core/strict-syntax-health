@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [elegant_goodall] revision: 8ff52459c0
+Launching `./main.nf` [stupefied_shaw] revision: 8ff52459c0
 
 
 ------------------------------------------------------
@@ -82,7 +82,7 @@ Mapping options
   --bbmap_ambiguous             [string]  Select how BBmap should treat ambiguous mapping  (accepted: best, all, random, toss) [default: 
 best]  
   --bbmap_save_bam              [boolean] Save bam output file 
-  --bbmap_save_index            [boolean] Save ref folder containing the reference index 
+  --bbmap_save_index            [boolean] Save ref folder containing the reference index. Only with --genomeset_mode joint. 
   --save_concatenated_genomes   [boolean] Save genomes concatenated file 
 
 FeatureCounts option

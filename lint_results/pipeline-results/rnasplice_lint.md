@@ -1,40 +1,40 @@
 # Nextflow lint results
 
-- Generated: 2026-12-04T00:18:26.566368979Z
+- Generated: 2026-12-05T00:15:25.843787378Z
 - Nextflow version: 26.11.0-edge
 - Summary: 79 warnings
 
 ## :warning: Warnings
 
-- Warning: `conf/modules.config:383:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:390:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:392:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:399:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:401:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:408:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:410:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:417:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:432:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:439:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
@@ -342,7 +342,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/regtools/junctionsextract/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/regtools/junctionsextract/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

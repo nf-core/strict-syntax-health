@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [zen_kalman] revision: af83a4c6ae
+Launching `./main.nf` [maniac_leakey] revision: af83a4c6ae
 
 
 ------------------------------------------------------

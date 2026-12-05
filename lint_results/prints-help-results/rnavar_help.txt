@@ -1,10 +1,10 @@
 $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 
- N E X T F L O W   ~  version 26.10.5
+ N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-core-utils@0.4.0
-Launching `./main.nf` [awesome_cantor] revision: 2159631da4
+Launching `./main.nf` [special_gautier] revision: 2159631da4
 
 
 ------------------------------------------------------

@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-04T00:16:47.315842664Z
+- Generated: 2026-12-05T00:14:10.881703790Z
 - Nextflow version: 26.11.0-edge
 - Summary: 82 warnings
 
@@ -76,7 +76,7 @@
       ^^^^
   ```
 
-- Warning: `modules/local/select_region_pairs/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/local/select_region_pairs/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -531,7 +531,7 @@
                                          ^^^^^^
   ```
 
-- Warning: `subworkflows/local/utils_nfcore_methylseq_pipeline/main.nf:869:9`: Variable was declared but not used
+- Warning: `subworkflows/local/utils_nfcore_methylseq_pipeline/main.nf:871:9`: Variable was declared but not used
 
   ```nextflow
       def citation_text = ["Tools used in the workflow included:", "FastQC (Andrews 2010),", "Trim Galore! (Krueger)", "Bismark (Krueger 2011)", "bwa-meth (Pedersen 2014)", picardRuns() ? "Picard (Broad Institute 2019)" : "", params.with_umi ? "fgumi (Fulcrum Genomics)," : "", dupblasterDedup() ? "dupblaster and mako (Fulcrum Genomics)," : "", "Qualimap (Okonechnikov 2015)", "Preseq (Daley 2013)", params.run_methurator ? "methurator (VIB TOBI lab)" : "", "MultiQC (Ewels et al. 2016)", "."].findAll { citation -> citation }.join(' ').trim()

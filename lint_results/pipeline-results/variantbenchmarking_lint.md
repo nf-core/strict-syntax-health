@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-04T00:20:20.530598687Z
+- Generated: 2026-12-05T00:17:09.638184340Z
 - Nextflow version: 26.11.0-edge
 - Summary: 56 warnings
 
@@ -384,14 +384,14 @@
       ^^^^^
   ```
 
-- Warning: `workflows/variantbenchmarking.nf:230:21`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/variantbenchmarking.nf:228:21`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           def _meta = it[0]
                       ^^
   ```
 
-- Warning: `workflows/variantbenchmarking.nf:231:28`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/variantbenchmarking.nf:229:28`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           def regions_file = it[2]

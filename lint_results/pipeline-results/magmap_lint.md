@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-03T00:19:00.534055437Z
+- Generated: 2026-12-05T00:13:36.149684701Z
 - Nextflow version: 26.11.0-edge
 - Summary: 65 warnings
 
@@ -450,13 +450,13 @@
 - Warning: `workflows/magmap.nf:345:66`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
-                  .map { pairs -> [ [ id: 'all' ], pairs.collect { it[0] }, pairs.collect { it[1] } ] }
+                  .map { pairs -> [ [ id: 'all' ], pairs.collect { it[0] }, pairs.collect { it[1] } ] },
                                                                    ^^
   ```
 
 - Warning: `workflows/magmap.nf:345:91`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
-                  .map { pairs -> [ [ id: 'all' ], pairs.collect { it[0] }, pairs.collect { it[1] } ] }
+                  .map { pairs -> [ [ id: 'all' ], pairs.collect { it[0] }, pairs.collect { it[1] } ] },
                                                                                             ^^
   ```

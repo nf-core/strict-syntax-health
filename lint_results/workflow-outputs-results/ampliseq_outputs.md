@@ -1,6 +1,6 @@
 # Workflow outputs migration: ampliseq
 
-- Generated: 2026-12-03T00:17:07.236436+00:00
+- Generated: 2026-12-05T00:11:54.575303+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -14,4 +14,4 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 Found 106 `publishDir` references across 1 file that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/ampliseq/blob/1fd135124ab8eab6e81ff71742fa246d46cdee45/conf/modules.config#L19) — 106 references
+- [`conf/modules.config`](https://github.com/nf-core/ampliseq/blob/50232cb2f93cb77649d8d022a4c26f3a38107529/conf/modules.config#L19) — 106 references

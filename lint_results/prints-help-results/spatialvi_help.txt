@@ -1,9 +1,9 @@
 $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 
- N E X T F L O W   ~  version 26.09.2-edge
+ N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [high_cajal] revision: dbc24d81d4
+Launching `./main.nf` [drunk_ritchie] revision: dbc24d81d4
 
 
 ------------------------------------------------------

@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 WARN: Cannot read project manifest -- Cause:  Cannot get property 'ENA_WEBIN' on null object
-Launching `./main.nf` [nasty_torricelli] revision: 63f254ac5b
+Launching `./main.nf` [festering_wescoff] revision: 63f254ac5b
 
 
 ------------------------------------------------------

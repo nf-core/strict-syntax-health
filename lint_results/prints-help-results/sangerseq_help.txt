@@ -1,0 +1,8 @@
+$ NXF_SYNTAX_PARSER=v2 nextflow run . --help
+
+
+ N E X T F L O W   ~  version 26.11.0-edge
+
+Launching `./main.nf` [fabulous_shannon] revision: 3e69a609b9
+
+Required parameter --outdir was not provided

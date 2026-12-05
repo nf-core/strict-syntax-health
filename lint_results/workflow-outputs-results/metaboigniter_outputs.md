@@ -1,6 +1,6 @@
 # Workflow outputs migration: metaboigniter
 
-- Generated: 2026-12-02T00:16:06.868739+00:00
+- Generated: 2026-12-05T00:13:51.235968+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -14,4 +14,4 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 Found 33 `publishDir` references across 1 file that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/metaboigniter/blob/216a2f02f3dbee1ec0343a169085227f1609ba9f/conf/modules.config#L15) — 33 references
+- [`conf/modules.config`](https://github.com/nf-core/metaboigniter/blob/9ee5bd1e6e85fac42a7808aedbf52ddcb18f92bb/conf/modules.config#L15) — 33 references
