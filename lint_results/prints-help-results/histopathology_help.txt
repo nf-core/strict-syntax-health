@@ -1,0 +1,94 @@
+$ NXF_SYNTAX_PARSER=v2 nextflow run . --help
+
+
+ N E X T F L O W   ~  version 26.11.0-edge
+
+Downloading plugin nf-schema@2.7.3
+Launching `./main.nf` [amazing_wilson] revision: 434c808fa8
+
+
+------------------------------------------------------
+                                        ,--./,-.
+        ___     __   __   __   ___     /,-._.--~'
+  |\ | |__  __ /  ` /  \ |__) |__         }  {
+  | \| |       \__, \__/ |  \ |___     \`-._,-`-,
+                                        `._,._,'
+  nf-core/histopathology 1.0.0dev
+------------------------------------------------------
+Typical pipeline command:
+
+  nextflow run nf-core/histopathology -profile <docker/singularity/.../institute> --input samplesheet.csv --outdir <OUTDIR>
+
+help message of that parameter will be printed.  
+or `--helpFull`.  
+
+Input/output options
+  --input                          [string]  Path to the CSV samplesheet listing slides to convert. 
+  --outdir                         [string]  The output directory where the results will be saved. You have to use absolute paths to storage on 
+Cloud infrastructure.  
+  --save_intermediates             [boolean] Publish intermediate slide, tissue mask, tile, quality control, and tile embedding stores to the 
+output directory. [default: false]  
+  --export_qupath                  [boolean] Export a native QuPath project with whole-slide images and preloaded analysis objects. [default: 
+false]  
+  --email                          [string]  Email address for completion summary. 
+  --multiqc_title                  [string]  MultiQC report title. Printed as page header, used for filename if not otherwise specified. 
+
+Stain normalization options
+  --stain_normalization            [string] Stain normalization method used when a stain reference is supplied.  (accepted: macenko, 
+reinhard, vahadane) [default: reinhard]  
+  --stain_reference                [string] Samplesheet sample ID used to fit the stain reference. Omit to skip stain normalization. 
+
+Segmentation options
+  --segmentation_model             [string]  Comma-separated models for instance segmentation: instanseg, cellpose, classpose, nulite, or 
+histoplus. Use none to skip segmentation. [default: none]  
+  --segmentation_mpp               [number]  Segmentation tile resolution in microns per pixel. Applies to all selected segmentation models. 
+[default: 0.5]  
+  --cytoformer_organ               [string]  Enable CytoFormer cell typing with the selected organ head. Requires a segmentation model and 
+Hugging Face model access.  (accepted: bone, bone_marrow, brain, breast, cervix, colon, heart, 
+kidney, liver, lung, lymph_node, ovary, ...)  
+  --annotate_segmentations         [string]  Comma-separated subset of --segmentation_model to classify with CytoFormer. Requires 
+--cytoformer_organ. By default, CytoFormer classifies detections from all selected segmentation 
+models.  
+  --cell_neighborhood_radius_um    [number]  Enable cell-type neighborhood enrichment. Connect classified instances whose centroids are within 
+this distance in microns.  
+  --cell_neighborhood_permutations [integer] Number of label permutations for neighborhood enrichment. [default: 1000] 
+  --cell_niche_radius_um           [number]  Enable spatial cell niche maps. Connect classified instances whose centroids are within this 
+distance in microns.  
+  --cell_niche_resolution          [number]  Leiden clustering resolution for spatial cell niches. [default: 0.5] 
+  --cell_features                  [boolean] Measure cell or nucleus morphology from segmentation polygons. [default: false] 
+  --cell_region_domain_model       [string]  Use this tile encoder's tissue domain map to produce tissue regions and assign segmented instances 
+to regions.  
+
+Tile embedding options
+  --embedding_model                [string]  Comma-separated tile encoders from the LazySlide model registry or resnet50. Use none to skip 
+embedding extraction. [default: none]  
+  --embedding_batch_size           [integer] Number of tiles per inference batch. [default: 16] 
+  --slide_embedding_method         [string]  Comma-separated slide embedding methods. Pooling uses the selected tile embeddings. Learned methods 
+automatically select their paired tile encoders. [default: none]  
+  --tissue_domain_resolution       [number]  Enable tissue domain maps for each slide and tile encoder at this Leiden clustering resolution. 
+ 
+
+Tiling and quality control
+  --tissue_segmentation_method     [string]  Comma-separated tissue segmentation methods. The first mask is used for downstream analysis. 
+[default: otsu]  
+  --tile_px                        [integer] Width and height of each square tile in pixels. [default: 256] 
+  --tile_mpp                       [number]  Tile resolution in microns per pixel. Defaults to each slide's native resolution. 
+  --tile_overlap                   [number]  Fractional overlap between adjacent tiles. [default: 0] 
+  --tile_background_fraction       [number]  Maximum fraction of a tile that may fall outside the tissue mask. [default: 0.3] 
+  --grandqc_variant                [string]  GrandQC magnification variant.  (accepted: 5x, 7x, 10x) [default: 7x] 
+
+Generic options
+  --multiqc_methods_description    [string]          Custom MultiQC yaml file containing HTML including a methods description. 
+  --help                           [boolean, string] Display the help message. 
+  --help_full                      [boolean]         Display the full detailed help message. 
+  --show_hidden                    [boolean]         Display hidden parameters in the help message (only works when --help or --help_full are provided). 
+ 
+ !! Hiding 17 param(s), use the `--showHidden` parameter to show them !!
+------------------------------------------------------
+
+* The nf-core framework
+    https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+    https://github.com/nf-core/histopathology/blob/master/CITATIONS.md
+

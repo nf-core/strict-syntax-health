@@ -11,20 +11,20 @@ The goal is for all nf-core pipelines to run without errors using strict syntax.
 > See the [nf-core blog post](https://nf-co.re/blog/2025/nextflow_syntax_nf-core_roadmap) for details on the migration timeline.
 > **Fixing all errors from `nextflow lint` will be a requirement by early spring 2026.**
 
-- **Last updated:** 2026-12-05 00:18:27 UTC
+- **Last updated:** 2026-12-06 00:14:58 UTC
 - **Nextflow version:** 26.11.0-edge
 
 ## Pipelines
 
-- **Total:** 0 parse errors, 1304 errors, 8502 warnings across 149 pipelines
-- **Zero errors:** 106 pipelines (71.1%)
+- **Total:** 0 parse errors, 1304 errors, 8523 warnings across 150 pipelines
+- **Zero errors:** 107 pipelines (71.3%)
 
 |                    Errors                    |                     Warnings                     |
 | :------------------------------------------: | :----------------------------------------------: |
 | ![Errors](lint_results/pipelines_errors.png) | ![Warnings](lint_results/pipelines_warnings.png) |
 
 <details>
-<summary>Pipeline Results (149 pipelines)</summary>
+<summary>Pipeline Results (150 pipelines)</summary>
 
 | Pipeline                                                                                       | Parse Error | Errors | Warnings | Prints Help |                               Lint Output                               |                               Help Output                                |
 | ---------------------------------------------------------------------------------------------- | :---------: | -----: | -------: | :---------: | :---------------------------------------------------------------------: | :----------------------------------------------------------------------: |
@@ -142,6 +142,7 @@ The goal is for all nf-core pipelines to run without errors using strict syntax.
 | :white_check_mark: [drugresponseeval](https://github.com/nf-core/drugresponseeval)             |     No      |      0 |       22 |     Yes     |     [View](lint_results/pipeline-results/drugresponseeval_lint.md)      |    [View](lint_results/prints-help-results/drugresponseeval_help.txt)    |
 | :white_check_mark: [phyloplace](https://github.com/nf-core/phyloplace)                         |     No      |      0 |       22 |     Yes     |        [View](lint_results/pipeline-results/phyloplace_lint.md)         |       [View](lint_results/prints-help-results/phyloplace_help.txt)       |
 | :x: [rarevariantburden](https://github.com/nf-core/rarevariantburden)                          |     No      |      0 |       22 |     No      |     [View](lint_results/pipeline-results/rarevariantburden_lint.md)     |   [View](lint_results/prints-help-results/rarevariantburden_help.txt)    |
+| :white_check_mark: [histopathology](https://github.com/nf-core/histopathology)                 |     No      |      0 |       21 |     Yes     |      [View](lint_results/pipeline-results/histopathology_lint.md)       |     [View](lint_results/prints-help-results/histopathology_help.txt)     |
 | :white_check_mark: [plasmodiumdrugres](https://github.com/nf-core/plasmodiumdrugres)           |     No      |      0 |       21 |     Yes     |     [View](lint_results/pipeline-results/plasmodiumdrugres_lint.md)     |   [View](lint_results/prints-help-results/plasmodiumdrugres_help.txt)    |
 | :x: [alleleexpression](https://github.com/nf-core/alleleexpression)                            |     No      |      0 |       20 |     No      |     [View](lint_results/pipeline-results/alleleexpression_lint.md)      |    [View](lint_results/prints-help-results/alleleexpression_help.txt)    |
 | :white_check_mark: [genephylo](https://github.com/nf-core/genephylo)                           |     No      |      0 |       20 |     Yes     |         [View](lint_results/pipeline-results/genephylo_lint.md)         |       [View](lint_results/prints-help-results/genephylo_help.txt)        |
@@ -185,13 +186,13 @@ The goal is for all nf-core pipelines to run without errors using strict syntax.
 Adoption of the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax (a top-level `output {}` block) and migration away from the legacy `publishDir` directive. This is a separate dataset from the lint errors and warnings above.
 
 - **Uses `output {}`:** 16 pipelines (10.7%)
-- **Still uses `publishDir`:** 140 pipelines (94.0%)
+- **Still uses `publishDir`:** 141 pipelines (94.0%)
 - **Fully migrated** (`output {}`, no `publishDir`): 9 pipelines (6.0%)
 
 ![Workflow outputs migration](lint_results/pipelines_workflow_outputs.png)
 
 <details>
-<summary>Workflow Outputs Migration (149 pipelines)</summary>
+<summary>Workflow Outputs Migration (150 pipelines)</summary>
 
 The status emoji next to each pipeline shows its migration state: :white_check_mark: fully migrated (only `output {}`), :warning: in progress (`output {}` and `publishDir`), :x: not started (only `publishDir`).
 
@@ -267,6 +268,7 @@ The status emoji next to each pipeline shows its migration state: :white_check_m
 | :x: [hgtseq](https://github.com/nf-core/hgtseq)                                       |     No      |   Yes (50)   |          [View](lint_results/workflow-outputs-results/hgtseq_outputs.md)           |
 | :x: [hic](https://github.com/nf-core/hic)                                             |     No      |   Yes (45)   |            [View](lint_results/workflow-outputs-results/hic_outputs.md)            |
 | :x: [hicar](https://github.com/nf-core/hicar)                                         |     No      |  Yes (156)   |           [View](lint_results/workflow-outputs-results/hicar_outputs.md)           |
+| :x: [histopathology](https://github.com/nf-core/histopathology)                       |     No      |   Yes (22)   |      [View](lint_results/workflow-outputs-results/histopathology_outputs.md)       |
 | :x: [hlatyping](https://github.com/nf-core/hlatyping)                                 |     No      |   Yes (20)   |         [View](lint_results/workflow-outputs-results/hlatyping_outputs.md)         |
 | :x: [imcyto](https://github.com/nf-core/imcyto)                                       |     No      |   Yes (7)    |          [View](lint_results/workflow-outputs-results/imcyto_outputs.md)           |
 | :x: [isoseq](https://github.com/nf-core/isoseq)                                       |     No      |   Yes (15)   |          [View](lint_results/workflow-outputs-results/isoseq_outputs.md)           |
