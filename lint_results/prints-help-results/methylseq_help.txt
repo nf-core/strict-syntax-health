@@ -3,7 +3,8 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [kickass_brazil] revision: 84a6ef805e
+Downloading plugin nf-schema@2.7.3
+Launching `./main.nf` [chaotic_ramanujan] revision: 84a6ef805e
 
 
 ------------------------------------------------------
@@ -12,7 +13,7 @@ Launching `./main.nf` [kickass_brazil] revision: 84a6ef805e
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/methylseq 5.0.0dev
+  nf-core/methylseq 5.0.0
 ------------------------------------------------------
 Typical pipeline command:
 

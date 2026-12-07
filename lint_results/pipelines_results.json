@@ -254,7 +254,7 @@
   "cutandrun": {
     "full_name": "nf-core/cutandrun",
     "html_url": "https://github.com/nf-core/cutandrun",
-    "commit": "5c77a7a6ea0399963692e25821cb3cd870e8a9e9",
+    "commit": "a816cb8f402664ef86c8a3d3ad912ed199c0d0c3",
     "errors": 0,
     "warnings": 205,
     "parse_error": false,
@@ -914,7 +914,7 @@
   "methylseq": {
     "full_name": "nf-core/methylseq",
     "html_url": "https://github.com/nf-core/methylseq",
-    "commit": "ab5dac335adb894de9866b8f626e17e6471f8d89",
+    "commit": "94edf0d00361b41bea7c41d100be7130cc7c62c9",
     "errors": 0,
     "warnings": 82,
     "parse_error": false,
@@ -1382,14 +1382,14 @@
   "riboseq": {
     "full_name": "nf-core/riboseq",
     "html_url": "https://github.com/nf-core/riboseq",
-    "commit": "7dbbd6dcb8ba1a36390b431e57d09a44533fc056",
+    "commit": "5f740fc5e8247a1246f2ad1e3e082c9a0eec7c8b",
     "errors": 0,
     "warnings": 89,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": false,
     "publishdir": true,
-    "publishdir_count": 140
+    "publishdir_count": 109
   },
   "rnadnavar": {
     "full_name": "nf-core/rnadnavar",
