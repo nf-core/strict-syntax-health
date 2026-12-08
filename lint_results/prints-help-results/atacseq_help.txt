@@ -1,9 +1,10 @@
 $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 
- N E X T F L O W   ~  version 26.10.0
+ N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [loving_becquerel] revision: 44bc6c8574
+Downloading plugin nf-schema@2.5.1
+Launching `./main.nf` [loquacious_church] revision: 44bc6c8574
 
 WARN: Unrecognized config option 'validation.defaultIgnoreParams'
 WARN: Unrecognized config option 'validation.monochromeLogs'
@@ -62,8 +63,8 @@ Adapter trimming options
 performed.  
   --three_prime_clip_r2          [integer] Instructs Trim Galore to remove bp from the 3' end of read 2 AFTER adapter/quality trimming has been 
 performed.  
-  --trim_nextseq                 [integer] Instructs Trim Galore to apply the --nextseq=X option, to trim based on quality after removing 
-poly-G tails.  
+  --trim_nextseq                 [integer] Instructs Trim Galore to apply the `--nextseq=X` option, a quality trim that treats G bases at the 
+3' end as low quality.  
   --min_trimmed_reads            [integer] Minimum number of trimmed reads below which samples are removed from further processing. Some 
 downstream steps in the pipeline will fail if this threshold is too low. [default: 10000]  
   --skip_trimming                [boolean] Skip the adapter trimming step. 

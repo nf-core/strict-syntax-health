@@ -1,7 +1,7 @@
 # Nextflow lint results
 
-- Generated: 2026-10-28T00:15:12.799475170Z
-- Nextflow version: 26.10.4
+- Generated: 2026-12-08T00:12:40.325838713Z
+- Nextflow version: 26.11.0-edge
 - Summary: 34 warnings
 
 ## :warning: Warnings
@@ -188,56 +188,56 @@
                                                 ^^
   ```
 
-- Warning: `workflows/detaxizer.nf:83:21`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/detaxizer.nf:84:21`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           shortReads: it[1]
                       ^^
   ```
 
-- Warning: `workflows/detaxizer.nf:85:57`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/detaxizer.nf:86:57`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           meta, short_reads_fastq_1, short_reads_fastq_2, long_reads_fastq_1 ->
                                                           ^^^^^^^^^^^^^^^^^^
   ```
 
-- Warning: `workflows/detaxizer.nf:94:20`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/detaxizer.nf:95:20`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           longReads: it[3]
                      ^^
   ```
 
-- Warning: `workflows/detaxizer.nf:96:15`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/detaxizer.nf:97:15`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           meta, short_reads_fastq_1, short_reads_fastq_2, long_reads_fastq_1 ->
                 ^^^^^^^^^^^^^^^^^^^
   ```
 
-- Warning: `workflows/detaxizer.nf:96:36`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/detaxizer.nf:97:36`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           meta, short_reads_fastq_1, short_reads_fastq_2, long_reads_fastq_1 ->
                                      ^^^^^^^^^^^^^^^^^^^
   ```
 
-- Warning: `workflows/detaxizer.nf:185:75`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/detaxizer.nf:189:75`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ch_parsed_kraken2_report = PARSE_KRAKEN2REPORT.out.to_filter.map {meta, path -> path}
                                                                             ^^^^
   ```
 
-- Warning: `workflows/detaxizer.nf:274:13`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/detaxizer.nf:278:13`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               meta, path -> [path]
               ^^^^
   ```
 
-- Warning: `workflows/detaxizer.nf:389:17`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/detaxizer.nf:393:17`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
                   meta, path -> [path]

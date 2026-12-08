@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-schema@2.8.0
-Launching `./main.nf` [golden_jones] revision: dbe69b1ed8
+Launching `./main.nf` [soggy_shockley] revision: c9ccca6200
 
 WARN: Incorrect value detected for `validation.monochromeLogs`, a boolean is expected. Defaulting to `false`
 WARN: Incorrect value detected for `validation.monochromeLogs`, a boolean is expected. Defaulting to `false`
@@ -32,6 +32,8 @@ phylogenetic searches to perform.
   --phylosearch_targets         [string]  Comma-separated list of targets to use from the `--phylosearch_input` files. 
   --search_fasta                [string]  Fasta file with sequences to be searched with HMM profiles. 
   --save_domtblout              [boolean] Save the per-domain hit table (`--domtblout`) from hmmsearch. 
+  --domain_max_overlap          [number]  Fraction of the shorter of two domain hits they may overlap and still both be reported. 
+[default: 0.2]  
   --id                          [string]  Name of analysis [default: placement] 
   --alignmethod                 [string]  Method used to align query sequences with.  (accepted: hmmer, clustalo, mafft) [default: 
 clustalo]  

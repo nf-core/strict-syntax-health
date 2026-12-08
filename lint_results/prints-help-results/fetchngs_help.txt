@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-core-utils@0.5.0
-Launching `./main.nf` [happy_bose] revision: 67f2ef1bd5
+Launching `./main.nf` [spontaneous_kilby] revision: 67f2ef1bd5
 
 
 ------------------------------------------------------
@@ -34,12 +34,13 @@ experiment_accession,run_accession,sample_accession,experiment_alias,run_alias,s
   --sample_names                [string]  CSV/TSV with the columns 'accession', 'name' and optionally 'sample', used to name the downloaded 
 FastQ files and the samplesheet samples.  
   --nf_core_pipeline            [string]  Name of supported nf-core pipeline e.g. 'rnaseq'. A samplesheet for direct use with the pipeline 
-will be created with the appropriate columns.  (accepted: ampliseq, atacseq, mag, metatdenovo, 
-rnaseq, sarek, taxprofiler, viralrecon)  
+will be created with the appropriate columns.  (accepted: ampliseq, atacseq, detaxizer, mag, 
+metatdenovo, rnaseq, sarek, taxprofiler, viralmetagenome, ...)  
   --nf_core_rnaseq_strandedness [string]  Value for 'strandedness' entry added to samplesheet created when using '--nf_core_pipeline rnaseq'. 
 [default: auto]  
-  --download_method             [string]  Method to download FastQ files. Available options are 'aspera', 'fastq-dl', 'ftp' or 'sratools'. 
-Default is 'ftp'.  (accepted: aspera, fastq-dl, ftp, sratools) [default: ftp]  
+  --download_method             [string]  Method to download FastQ files. Available options are 'aspera', 'aws', 'fastq-dl', 'ftp' or 
+'sratools'. Default is 'ftp'.  (accepted: aspera, aws, fastq-dl, ftp, sratools) [default: ftp] 
+ 
   --skip_fastq_download         [boolean] Only download metadata for public data database ids and don't download the FastQ files. 
   --proteomics_file_categories  [string]  Comma-separated list of file categories to download for proteomics ids, e.g. 'RAW,PEAK'. 
 [default: RAW]  

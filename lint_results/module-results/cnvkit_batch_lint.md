@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-07T00:14:57.410193+00:00
+- Generated: 2026-12-08T00:18:12.176982+00:00
 - Nextflow version: 26.11.0-edge
-- Summary: 1 warning
+- Summary: 2 warnings
 
 ## :warning: Warnings
 
@@ -11,4 +11,11 @@
   ```nextflow
       when:
       ^^^^^
+  ```
+
+- Warning: `modules/nf-core/cnvkit/batch/main.nf:109:95`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+      def coverage_samples = ([sample] + (reference_exists ? [] : normals)).findAll().collect { it.BaseName }.unique()
+                                                                                                ^^^^^^^^^^
   ```

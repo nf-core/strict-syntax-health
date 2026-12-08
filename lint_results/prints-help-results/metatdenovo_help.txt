@@ -1,9 +1,9 @@
 $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 
- N E X T F L O W   ~  version 26.10.6
+ N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [thirsty_joliot] revision: b2336a01a2
+Launching `./main.nf` [modest_ekeblad] revision: b2336a01a2
 
 
 ------------------------------------------------------
@@ -12,7 +12,7 @@ Launching `./main.nf` [thirsty_joliot] revision: b2336a01a2
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/metatdenovo 2.1.0dev
+  nf-core/metatdenovo 2.1.0
 ------------------------------------------------------
 Typical pipeline command:
 

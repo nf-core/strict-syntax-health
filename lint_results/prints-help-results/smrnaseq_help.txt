@@ -6,7 +6,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 Downloading plugin nf-co2footprint@1.4.1
 nf-co2footprint plugin  ~  version 1.4.1
 Downloading plugin nf-prov@1.8.0
-Launching `./main.nf` [nauseous_pasteur] revision: 970dec36c7
+Launching `./main.nf` [elegant_borg] revision: 970dec36c7
 
 [37mINFO - [nf-co2footprint] 🔕 Repeated task-specific messages (🔁) are only logged once in the console. Further occurrences are logged at DEBUG level, appearing only in the `.nextflow.log` file.[0;39m
 [33mWARN - [nf-co2footprint] Target zone null not found. Attempting to retrieve carbon intensity for fallback zone GLOBAL.[0;39m
@@ -22,7 +22,7 @@ Launching `./main.nf` [nauseous_pasteur] revision: 970dec36c7
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/smrnaseq 3.0.0
+  nf-core/smrnaseq 3.0.1dev
 ------------------------------------------------------
 Typical pipeline command:
 

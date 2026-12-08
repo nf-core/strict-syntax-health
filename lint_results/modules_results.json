@@ -1,5 +1,5 @@
 {
-  "_repo_commit": "30efc8f211043dee7b3c3ebc6c87cac00b44ffc4",
+  "_repo_commit": "4cb805963cc84ad6c8cfddbb64c35f639ec81713",
   "aardvark_compare": {
     "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/aardvark/compare",
     "errors": 0,
@@ -1458,6 +1458,12 @@
     "warnings": 1,
     "parse_error": false
   },
+  "bullseye_glm": {
+    "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/bullseye/glm",
+    "errors": 0,
+    "warnings": 2,
+    "parse_error": false
+  },
   "bullseye_parsebam": {
     "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/bullseye/parsebam",
     "errors": 0,
@@ -2109,7 +2115,7 @@
   "cnvkit_batch": {
     "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/cnvkit/batch",
     "errors": 0,
-    "warnings": 1,
+    "warnings": 2,
     "parse_error": false
   },
   "cnvkit_call": {

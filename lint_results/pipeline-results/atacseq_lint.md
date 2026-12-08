@@ -1,7 +1,7 @@
 # Nextflow lint results
 
-- Generated: 2026-10-14T00:18:47.966049054Z
-- Nextflow version: 26.10.0
+- Generated: 2026-12-08T00:11:53.813037190Z
+- Nextflow version: 26.11.0-edge
 - Summary: 54 warnings
 
 ## :warning: Warnings
@@ -356,7 +356,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/trimgalore/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/trimgalore/main.nf:25:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

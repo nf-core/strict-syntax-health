@@ -1,6 +1,6 @@
 # Workflow outputs migration: riboseq
 
-- Generated: 2026-12-07T00:13:46.964564+00:00
+- Generated: 2026-12-08T00:15:14.659442+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -14,9 +14,9 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 Found 109 `publishDir` references across 6 files that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/riboseq/blob/5f740fc5e8247a1246f2ad1e3e082c9a0eec7c8b/conf/modules.config#L18) — 103 references
-- [`subworkflows/nf-core/fastq_qc_trim_filter_setstrandedness/tests/nextflow.config`](https://github.com/nf-core/riboseq/blob/5f740fc5e8247a1246f2ad1e3e082c9a0eec7c8b/subworkflows/nf-core/fastq_qc_trim_filter_setstrandedness/tests/nextflow.config#L22) — 2 references
-- [`modules/nf-core/umitools/extract/tests/nextflow.config`](https://github.com/nf-core/riboseq/blob/5f740fc5e8247a1246f2ad1e3e082c9a0eec7c8b/modules/nf-core/umitools/extract/tests/nextflow.config#L3) — 1 reference
-- [`subworkflows/nf-core/fastq_align_star/tests/nextflow.config`](https://github.com/nf-core/riboseq/blob/5f740fc5e8247a1246f2ad1e3e082c9a0eec7c8b/subworkflows/nf-core/fastq_align_star/tests/nextflow.config#L3) — 1 reference
-- [`subworkflows/nf-core/fastq_align_star/tests/with_transcripts.config`](https://github.com/nf-core/riboseq/blob/5f740fc5e8247a1246f2ad1e3e082c9a0eec7c8b/subworkflows/nf-core/fastq_align_star/tests/with_transcripts.config#L3) — 1 reference
-- [`subworkflows/nf-core/fastq_subsample_fq_salmon/tests/nextflow.config`](https://github.com/nf-core/riboseq/blob/5f740fc5e8247a1246f2ad1e3e082c9a0eec7c8b/subworkflows/nf-core/fastq_subsample_fq_salmon/tests/nextflow.config#L3) — 1 reference
+- [`conf/modules.config`](https://github.com/nf-core/riboseq/blob/405e3f472d085bbbb3cfb032df7a06bef02ddea2/conf/modules.config#L18) — 103 references
+- [`subworkflows/nf-core/fastq_qc_trim_filter_setstrandedness/tests/nextflow.config`](https://github.com/nf-core/riboseq/blob/405e3f472d085bbbb3cfb032df7a06bef02ddea2/subworkflows/nf-core/fastq_qc_trim_filter_setstrandedness/tests/nextflow.config#L22) — 2 references
+- [`modules/nf-core/umitools/extract/tests/nextflow.config`](https://github.com/nf-core/riboseq/blob/405e3f472d085bbbb3cfb032df7a06bef02ddea2/modules/nf-core/umitools/extract/tests/nextflow.config#L3) — 1 reference
+- [`subworkflows/nf-core/fastq_align_star/tests/nextflow.config`](https://github.com/nf-core/riboseq/blob/405e3f472d085bbbb3cfb032df7a06bef02ddea2/subworkflows/nf-core/fastq_align_star/tests/nextflow.config#L3) — 1 reference
+- [`subworkflows/nf-core/fastq_align_star/tests/with_transcripts.config`](https://github.com/nf-core/riboseq/blob/405e3f472d085bbbb3cfb032df7a06bef02ddea2/subworkflows/nf-core/fastq_align_star/tests/with_transcripts.config#L3) — 1 reference
+- [`subworkflows/nf-core/fastq_subsample_fq_salmon/tests/nextflow.config`](https://github.com/nf-core/riboseq/blob/405e3f472d085bbbb3cfb032df7a06bef02ddea2/subworkflows/nf-core/fastq_subsample_fq_salmon/tests/nextflow.config#L3) — 1 reference

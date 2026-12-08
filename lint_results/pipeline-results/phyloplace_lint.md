@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-11-27T00:13:48.392605762Z
+- Generated: 2026-12-08T00:14:41.546645562Z
 - Nextflow version: 26.11.0-edge
-- Summary: 22 warnings
+- Summary: 23 warnings
 
 ## :warning: Warnings
 
@@ -11,6 +11,13 @@
   ```nextflow
               ].findAll { it }.join(' ')
                           ^^
+  ```
+
+- Warning: `modules/local/hmmer/hmmdomains/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
   ```
 
 - Warning: `modules/local/hmmer/hmmextract/main.nf:19:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
