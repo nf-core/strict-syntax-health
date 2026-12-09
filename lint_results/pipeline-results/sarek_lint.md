@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-04T00:19:08.775660147Z
+- Generated: 2026-12-09T00:16:20.818180945Z
 - Nextflow version: 26.11.0-edge
-- Summary: 135 warnings
+- Summary: 138 warnings
 
 ## :warning: Warnings
 
@@ -910,6 +910,27 @@
   ```
 
 - Warning: `modules/nf-core/varlociraptor/preprocess/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/varnet/filter/main.nf:26:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/varnet/getref/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/varnet/predict/main.nf:25:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 WARN: Cannot read project manifest -- Cause:  Cannot get property 'ENA_WEBIN' on null object
-Launching `./main.nf` [festering_wescoff] revision: 63f254ac5b
+Launching `./main.nf` [insane_brattain] revision: 4fa89534c9
 
 
 ------------------------------------------------------
@@ -36,11 +36,27 @@ rRNA and tRNA detection options
   --trna_limit                   [number] Minimum number of tRNA genes detected to count tRNA as present. This value is defined by the 
 MISAG/MIMAG standard and must not be modified. [default: 18]  
 
-Assigning NCBI taxonomy with CAT_pack
-  --cat_db                        Path to local CAT_pack DB 
+Assigning NCBI taxonomy
+  --taxonomy_tool                [string] Tool used to assign NCBI taxonomy to MAGs/bins without NCBI_lineage: `catpack` or `gtdbtk`. Use 
+`gtdbtk` only if you do not expect eukaryotes in your MAGs/bins.  (accepted: catpack, gtdbtk) 
+[default: catpack]  
+  --gtdbtk_db                    [string] GTDB-Tk reference database as an uncompressed folder or a `.tar.gz`/`.tgz` archive (local path, URLs 
+are not supported). Required with `--taxonomy_tool gtdbtk`.  
+  --gtdbtk_ar53_metadata         [string] GTDB archaeal metadata table (`ar53_metadata_r*.tsv.gz`, local path or URL) used to convert GTDB 
+taxonomy to NCBI. Must match the GTDB-Tk database release. File can be found 
+https://data.gtdb.aau.ecogenomic.org/releases/releaseXXX/*/ar53_metadata_rXXX.tsv.gz. [default: 
+https://data.gtdb.aau.ecogenomic.org/releases/release232/232.0/ar53_metadata_r232.tsv.gz]  
+  --gtdbtk_bac120_metadata       [string] GTDB bacterial metadata table (`bac120_metadata_r*.tsv.gz`, local path or URL) used to convert GTDB 
+taxonomy to NCBI. Must match the GTDB-Tk database release. File can be found 
+https://data.gtdb.aau.ecogenomic.org/releases/releaseXXX/*/bac120_metadata_rXXX.tsv.gz. 
+[default: 
+https://data.gtdb.aau.ecogenomic.org/releases/release232/232.0/bac120_metadata_r232.tsv.gz]  
+  --cat_db                       [string] CAT_pack database as an uncompressed folder or a `.tar.gz` archive (local path or URL). Used only 
+with `--taxonomy_tool catpack`. If omitted, the database is downloaded and built during the run. 
+ 
 
 Prokaryotic genome evaluation options
-  --checkm2_db                             Path to pre-downloaded CheckM2 database. If omitted, downloads the version set by 
+  --checkm2_db                   [string]  Path to pre-downloaded CheckM2 database file (`*.dmnd`). If omitted, downloads the version set by 
 `--checkm2_db_download_id`  
   --checkm2_db_download_id       [integer] Zenodo ID for CheckM2 database download [default: 14897628] 
 

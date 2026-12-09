@@ -1,5 +1,5 @@
 {
-  "_repo_commit": "4cb805963cc84ad6c8cfddbb64c35f639ec81713",
+  "_repo_commit": "80480e3b12671f42e9ad3ed07e27e7e51f46027f",
   "aardvark_compare": {
     "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/aardvark/compare",
     "errors": 0,
@@ -2516,6 +2516,12 @@
   },
   "csvtk_concat": {
     "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/csvtk/concat",
+    "errors": 0,
+    "warnings": 1,
+    "parse_error": false
+  },
+  "csvtk_cut": {
+    "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/csvtk/cut",
     "errors": 0,
     "warnings": 1,
     "parse_error": false

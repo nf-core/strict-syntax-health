@@ -5,7 +5,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 Downloading plugin nf-slack@0.5.1
 Downloading plugin nf-core-utils@0.7.0
-Launching `./main.nf` [ecstatic_fourier] revision: 4f3ff0c9b3
+Launching `./main.nf` [magical_lovelace] revision: 4f3ff0c9b3
 
 WARN: Unrecognized config option 'slack.enabled'
 WARN: Unrecognized config option 'slack.webhook.url'
@@ -16,7 +16,7 @@ WARN: Unrecognized config option 'slack.webhook.url'
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/pixelator 7.1.0
+  nf-core/pixelator 7.2.0dev
 ------------------------------------------------------
 Typical pipeline command:
 

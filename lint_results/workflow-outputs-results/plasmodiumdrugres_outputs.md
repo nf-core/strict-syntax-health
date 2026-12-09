@@ -1,6 +1,6 @@
 # Workflow outputs migration: plasmodiumdrugres
 
-- Generated: 2026-12-03T00:20:21.843595+00:00
+- Generated: 2026-12-09T00:13:58.903585+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -12,6 +12,6 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 ## Legacy `publishDir` references
 
-Found 4 `publishDir` references across 1 file that should be migrated to the workflow `output {}` block:
+Found 5 `publishDir` references across 1 file that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/plasmodiumdrugres/blob/4a46266c435694672c854222946a1c4bddebf300/conf/modules.config#L16) — 4 references
+- [`conf/modules.config`](https://github.com/nf-core/plasmodiumdrugres/blob/9f2a3f89e6fad16507c4802917d2e937428688db/conf/modules.config#L16) — 5 references

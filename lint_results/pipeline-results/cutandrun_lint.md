@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-08T00:12:22.357813026Z
+- Generated: 2026-12-09T00:12:45.204082459Z
 - Nextflow version: 26.11.0-edge
 - Summary: 194 warnings
 
@@ -104,7 +104,7 @@
       ^^^^
   ```
 
-- Warning: `modules/local/python/frag_len_hist.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/local/python/frag_len_hist.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

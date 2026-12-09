@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-03T00:20:21.747049012Z
+- Generated: 2026-12-09T00:13:58.823372344Z
 - Nextflow version: 26.11.0-edge
 - Summary: 21 warnings
 
@@ -20,7 +20,7 @@
       ^^^^
   ```
 
-- Warning: `modules/local/concat_tables/main.nf:26:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/local/concat_tables/main.nf:27:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -83,7 +83,7 @@
       ^^^^
   ```
 
-- Warning: `modules/local/fem_wrapper/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/local/fem_wrapper/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

@@ -3,8 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Downloading plugin nf-schema@3.0.0
-Launching `./main.nf` [dreamy_shockley] revision: 287eaf9b47
+Launching `./main.nf` [hopeful_ochoa] revision: 287eaf9b47
 
 
 ------------------------------------------------------
@@ -13,7 +12,7 @@ Launching `./main.nf` [dreamy_shockley] revision: 287eaf9b47
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/bamtofastq 2.3.0dev
+  nf-core/bamtofastq 2.3.0
 ------------------------------------------------------
 
 Typical pipeline command:

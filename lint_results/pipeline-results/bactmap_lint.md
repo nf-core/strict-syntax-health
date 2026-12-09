@@ -1,129 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-10-08T00:21:16.869370626Z
-- Nextflow version: 26.09.2-edge
-- Summary: 17 errors, 31 warnings
-
-## :x: Errors
-
-- Error: `main.nf:18:1`: Included name 'BACTMAP' is not defined in module '/home/runner/work/strict-syntax-health/strict-syntax-health/pipelines/bactmap/workflows/bactmap.nf'
-
-  ```nextflow
-  include { BACTMAP                 } from './workflows/bactmap'
-  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  ```
-
-- Error: `main.nf:59:5`: `BACTMAP` is not defined
-
-  ```nextflow
-      BACTMAP (
-      ^^^^^^^
-  ```
-
-- Error: `main.nf:64:22`: `BACTMAP` is not defined
-
-  ```nextflow
-      multiqc_report = BACTMAP.out.multiqc_report // channel: /path/to/multiqc_report.html
-                       ^^^^^^^
-  ```
-
-- Error: `modules/local/alignpseudogenomes/main.nf:14:15`: `NUM_ALIGNMENT_GENOMES` is not defined
-
-  ```nextflow
-      tuple env(NUM_ALIGNMENT_GENOMES), path("aligned_pseudogenomes.fas"), emit: aligned_pseudogenomes
-                ^^^^^^^^^^^^^^^^^^^^^
-  ```
-
-- Error: `modules/local/read_stats/main.nf:11:39`: `json` is already declared
-
-  ```nextflow
-      tuple val(meta), path(json), path(json)
-                                        ^^^^
-  ```
-
-- Error: `modules/nf-core/snpsites/main.nf:16:11`: `CONSTANT_SITES` is not defined
-
-  ```nextflow
-      env   CONSTANT_SITES, emit: constant_sites_string
-            ^^^^^^^^^^^^^^
-  ```
-
-- Error: `subworkflows/local/longread_adapterremoval/main.nf:17:9`: Incorrect number of call arguments, expected 2 but received 1
-
-  ```nextflow
-          PORECHOP_ABI(reads)
-          ^^^^^^^^^^^^^^^^^^^
-  ```
-
-- Error: `subworkflows/local/shortread_fastp/main.nf:23:22`: `reads` is already declared
-
-  ```nextflow
-          .map { meta, reads -> [meta, reads, [] ] }
-                       ^^^^^
-  ```
-
-- Error: `subworkflows/local/shortread_fastp/main.nf:25:22`: `reads` is already declared
-
-  ```nextflow
-          .map { meta, reads -> [meta, reads, [] ] }
-                       ^^^^^
-  ```
-
-- Error: `workflows/bactmap.nf:12:1`: Statements cannot be mixed with script declarations -- move statements into a process, workflow, or function
-
-  ```nextflow
-  def checkPathParamList = [ params.input, params.fasta, params.multiqc_config,
-  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  ```
-
-- Error: `workflows/bactmap.nf:16:1`: `for` loops are no longer supported
-
-  ```nextflow
-  for (param in checkPathParamList) { if (param) { file(param, checkIfExists: true) } }
-  ^^^
-  ```
-
-- Error: `workflows/bactmap.nf:16:1`: Statements cannot be mixed with script declarations -- move statements into a process, workflow, or function
-
-  ```nextflow
-  for (param in checkPathParamList) { if (param) { file(param, checkIfExists: true) } }
-  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  ```
-
-- Error: `workflows/bactmap.nf:16:6`: `param` is not defined
-
-  ```nextflow
-  for (param in checkPathParamList) { if (param) { file(param, checkIfExists: true) } }
-       ^^^^^
-  ```
-
-- Error: `workflows/bactmap.nf:16:40`: `param` is not defined
-
-  ```nextflow
-  for (param in checkPathParamList) { if (param) { file(param, checkIfExists: true) } }
-                                         ^^^^^^^
-  ```
-
-- Error: `workflows/bactmap.nf:16:55`: `param` is not defined
-
-  ```nextflow
-  for (param in checkPathParamList) { if (param) { file(param, checkIfExists: true) } }
-                                                        ^^^^^
-  ```
-
-- Error: `workflows/bactmap.nf:19:1`: Statements cannot be mixed with script declarations -- move statements into a process, workflow, or function
-
-  ```nextflow
-  if ( params.input ) {
-  ^
-  ```
-
-- Error: `workflows/bactmap.nf:85:9`: Unexpected input: ':'
-
-  ```nextflow
-      take:
-          ^
-  ```
+- Generated: 2026-12-09T00:12:09.863674520Z
+- Nextflow version: 26.11.0-edge
+- Summary: 75 warnings
 
 ## :warning: Warnings
 
@@ -190,25 +69,18 @@
                                                                                                                                                                                                                                                                            ^^
   ```
 
-- Warning: `main.nf:50:20`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `modules/local/bcftools/consensus/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-          ch_fasta = Channel.fromPath(params.fasta, checkIfExists: true).collect()
-                     ^^^^^^^
+      when:
+      ^^^^
   ```
 
-- Warning: `modules/local/bcftools/consensus/main.nf:46:9`: Variable was declared but not used
+- Warning: `modules/local/bedtools/genomecov/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      def args = task.ext.args ?: ''
-          ^^^^
-  ```
-
-- Warning: `modules/local/bcftools/consensus/main.nf:48:9`: Variable was declared but not used
-
-  ```nextflow
-      def masking = mask ? "-m $mask" : ""
-          ^^^^^^^
+      when:
+      ^^^^
   ```
 
 - Warning: `modules/local/bedtools/genomecov/main.nf:30:9`: Variable was declared but not used
@@ -218,77 +90,329 @@
           ^^^^^^
   ```
 
-- Warning: `modules/local/clair3/main.nf:57:9`: Variable was declared but not used
+- Warning: `modules/local/concatenate_fasta/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      def args = task.ext.args ?: ''
-          ^^^^
+      when:
+      ^^^^
   ```
 
-- Warning: `modules/local/read_stats/main.nf:11:27`: Variable was declared but not used
+- Warning: `modules/local/fasta_rename/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      tuple val(meta), path(json), path(json)
-                            ^^^^
+      when:
+      ^^^^
   ```
 
-- Warning: `modules/nf-core/minimap2/align/main.nf:67:9`: Variable was declared but not used
+- Warning: `modules/local/get_genome_size/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      def target = reference ?: (bam_input ? error("BAM input requires reference") : reads)
-          ^^^^^^
+      when:
+      ^^^^
   ```
 
-- Warning: `modules/nf-core/nanoq/main.nf:38:9`: Variable was declared but not used
+- Warning: `modules/local/read_stats_parse/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      def args = task.ext.args ?: ''
-          ^^^^
+      when:
+      ^^^^
   ```
 
-- Warning: `modules/nf-core/porechop/abi/main.nf:44:9`: Variable was declared but not used
+- Warning: `modules/local/seqtk_parse/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      def args = task.ext.args ?: ''
-          ^^^^
+      when:
+      ^^^^
   ```
 
-- Warning: `modules/nf-core/porechop/abi/main.nf:46:9`: Variable was declared but not used
+- Warning: `modules/nf-core/adapterremoval/main.nf:28:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      def adapters_list = custom_adapters ? "--custom_adapters ${custom_adapters}" : ""
-          ^^^^^^^^^^^^^
+      when:
+      ^^^^
   ```
 
-- Warning: `modules/nf-core/seqtk/comp/main.nf:32:9`: Variable was declared but not used
+- Warning: `modules/nf-core/bcftools/filter/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      def args = task.ext.args ?: ''
-          ^^^^
+      when:
+      ^^^^
   ```
 
-- Warning: `subworkflows/local/bam_variant_calling_sort_freebayes_bcftools/main.nf:19:58`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `modules/nf-core/bcftools/index/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bcftools/norm/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bcftools/pluginfilltags/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bcftools/query/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bcftools/sort/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bcftools/stats/main.nf:25:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bcftools/view/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bedtools/subtract/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bowtie2/align/main.nf:32:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bowtie2/build/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bwamem2/index/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bwamem2/mem/main.nf:28:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/cat/fastq/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/clair3/main.nf:28:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/falco/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/fastp/main.nf:28:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/fastqc/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/fastqscan/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/filtlong/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/freebayes/main.nf:26:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/gunzip/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/minimap2/align/main.nf:28:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/minimap2/index/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/multiqc/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/nanoq/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/porechop/abi/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/porechop/porechop/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/rasusa/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/samtools/faidx/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/samtools/flagstat/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/samtools/idxstats/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/samtools/index/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/samtools/sort/main.nf:25:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/samtools/stats/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/seqtk/comp/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/snpsites/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `subworkflows/local/bam_variant_calling_sort_freebayes_bcftools/main.nf:17:58`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       FREEBAYES ( ch_input, ch_fasta_fai.map{ meta, fasta, fai -> [ meta, fasta ] }, ch_fasta_fai.map{ meta, fasta, fai -> [ meta, fai ] }, ch_samples, ch_populations, ch_cnv )
                                                            ^^^
   ```
 
-- Warning: `subworkflows/local/bam_variant_calling_sort_freebayes_bcftools/main.nf:19:108`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/bam_variant_calling_sort_freebayes_bcftools/main.nf:17:108`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       FREEBAYES ( ch_input, ch_fasta_fai.map{ meta, fasta, fai -> [ meta, fasta ] }, ch_fasta_fai.map{ meta, fasta, fai -> [ meta, fai ] }, ch_samples, ch_populations, ch_cnv )
                                                                                                              ^^^^^
   ```
 
-- Warning: `subworkflows/local/shortread_adapterremoval/main.nf:19:17`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/shortread_adapterremoval/main.nf:18:17`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           single: it[0].single_end
                   ^^
   ```
 
-- Warning: `subworkflows/local/shortread_adapterremoval/main.nf:20:18`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/shortread_adapterremoval/main.nf:19:18`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           paired: !it[0].single_end
@@ -298,48 +422,111 @@
 - Warning: `subworkflows/local/shortread_fastp/main.nf:11:5`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
-      adapterlist
-      ^^^^^^^^^^^
+      ch_adapterlist
+      ^^^^^^^^^^^^^^
   ```
 
-- Warning: `subworkflows/local/shortread_fastp/main.nf:18:17`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/shortread_fastp/main.nf:17:17`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           single: it[0]['single_end'] == true
                   ^^
   ```
 
-- Warning: `subworkflows/local/shortread_fastp/main.nf:19:17`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/shortread_fastp/main.nf:18:17`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           paired: it[0]['single_end'] == false
                   ^^
   ```
 
-- Warning: `subworkflows/local/utils_nfcore_bactmap_pipeline/main.nf:32:5`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/utils_nfcore_bactmap_pipeline/main.nf:31:5`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       monochrome_logs   // boolean: Do not use coloured log outputs
       ^^^^^^^^^^^^^^^
   ```
 
-- Warning: `subworkflows/local/utils_nfcore_bactmap_pipeline/main.nf:35:5`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/utils_nfcore_bactmap_pipeline/main.nf:34:5`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
-      input             //  string: Path to input samplesheet
+      input             // string: Path to input samplesheet
       ^^^^^
   ```
 
-- Warning: `subworkflows/nf-core/fastq_align_bowtie2/main.nf:18:19`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `subworkflows/local/utils_nfcore_bactmap_pipeline/main.nf:146:5`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
-      ch_versions = Channel.empty()
-                    ^^^^^^^
+      hook_url        //  string: hook URL for notifications
+      ^^^^^^^^
   ```
 
-- Warning: `workflows/bactmap.nf:20:5`: Variable was declared but not used
+- Warning: `subworkflows/nf-core/utils_nfschema_plugin/main.nf:15:5`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
-      ch_input = file(params.input, checkIfExists: true)
-      ^^^^^^^^
+      input_workflow      // workflow: the workflow object used by nf-schema to get metadata from the workflow
+      ^^^^^^^^^^^^^^
+  ```
+
+- Warning: `workflows/bactmap.nf:152:16`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+          .map { it[1] }
+                 ^^
+  ```
+
+- Warning: `workflows/bactmap.nf:206:16`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+          .map { it[1] }
+                 ^^
+  ```
+
+- Warning: `workflows/bactmap.nf:228:16`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+          .map { it[1] }
+                 ^^
+  ```
+
+- Warning: `workflows/bactmap.nf:287:25`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+          .branch { meta, reads ->
+                          ^^^^^
+  ```
+
+- Warning: `workflows/bactmap.nf:406:78`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+              ch_multiqc_files = ch_multiqc_files.mix(FASTQC.out.zip.collect { it[1] }.ifEmpty([]))
+                                                                               ^^
+  ```
+
+- Warning: `workflows/bactmap.nf:411:90`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+          ch_multiqc_files = ch_multiqc_files.mix( SHORTREAD_PREPROCESSING.out.mqc.collect{it[1]}.ifEmpty([]) )
+                                                                                           ^^
+  ```
+
+- Warning: `workflows/bactmap.nf:415:89`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+          ch_multiqc_files = ch_multiqc_files.mix( LONGREAD_PREPROCESSING.out.mqc.collect{it[1]}.ifEmpty([]) )
+                                                                                          ^^
+  ```
+
+- Warning: `workflows/bactmap.nf:418:79`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+      ch_multiqc_files = ch_multiqc_files.mix(SHORTREAD_MAPPING.out.mqc.collect{it[1]}.ifEmpty([]))
+                                                                                ^^
+  ```
+
+- Warning: `workflows/bactmap.nf:420:78`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+      ch_multiqc_files = ch_multiqc_files.mix(LONGREAD_MAPPING.out.mqc.collect{it[1]}.ifEmpty([]))
+                                                                               ^^
   ```

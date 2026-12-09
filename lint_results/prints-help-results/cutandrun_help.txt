@@ -3,8 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Downloading plugin nf-schema@2.7.3
-Launching `./main.nf` [lethal_edison] revision: 8e4870a3c3
+Launching `./main.nf` [sharp_nobel] revision: 8e4870a3c3
 
 --help                          [boolean, string] Show the help message for all top level parameters. When a parameter is given to `--help`, the full 
 help message of that parameter will be printed.  

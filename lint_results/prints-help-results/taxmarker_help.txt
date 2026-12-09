@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [golden_pareto] revision: 8c7ab20c78
+Launching `./main.nf` [goofy_faraday] revision: 8c7ab20c78
 
 
 ------------------------------------------------------
@@ -12,7 +12,7 @@ Launching `./main.nf` [golden_pareto] revision: 8c7ab20c78
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/taxmarker 1.1.0
+  nf-core/taxmarker 1.2.0dev
 ------------------------------------------------------
 Typical pipeline command:
 

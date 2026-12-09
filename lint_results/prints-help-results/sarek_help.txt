@@ -6,7 +6,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 Downloading plugin nf-core-utils@0.4.0
 Downloading plugin nf-fgbio@1.0.0
 Downloading plugin nf-prov@1.7.0
-Launching `./main.nf` [infallible_celsius] revision: 910d58d3b3
+Launching `./main.nf` [sharp_banach] revision: 156a825cd5
 
 
 ------------------------------------------------------
@@ -234,6 +234,7 @@ iGenomes, this has already been set for you appropriately.
   --msisensorpro_scan                 [string]  Path to scan file used with MSIsensorPro. 
   --ngscheckmate_bed                  [string]  Path to SNP bed file for sample checking with NGSCheckMate 
   --sentieon_dnascope_model           [string]  Machine learning model for Sentieon Dnascope. 
+  --varnet_resources                  [string]  Path to the folder with the VarNet germline resources. 
   --snpeff_cache                      [string]  Path to snpEff cache. [default: s3://annotation-cache/snpeff_cache/] 
   --snpeff_db                         [string]  snpEff DB version. 
   --vep_cache                         [string]  Path to VEP cache. [default: s3://annotation-cache/vep_cache/] 
