@@ -1,12 +1,12 @@
 # Nextflow lint results
 
-- Generated: 2026-12-09T00:18:07.180151+00:00
+- Generated: 2026-12-10T00:17:30.032749+00:00
 - Nextflow version: 26.11.0-edge
 - Summary: 1 warning
 
 ## :warning: Warnings
 
-- Warning: `modules/nf-core/bwamem2/mem/main.nf:28:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/bwamem2/mem/main.nf:29:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

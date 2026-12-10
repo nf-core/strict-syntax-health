@@ -1,12 +1,12 @@
 # Nextflow lint results
 
-- Generated: 2026-12-09T00:18:07.543494+00:00
+- Generated: 2026-12-10T00:17:30.503238+00:00
 - Nextflow version: 26.11.0-edge
 - Summary: 1 warning
 
 ## :warning: Warnings
 
-- Warning: `modules/nf-core/sentieon/rsempreparereference/main.nf:25:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/sentieon/rsempreparereference/main.nf:26:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

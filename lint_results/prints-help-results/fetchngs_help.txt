@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-core-utils@0.5.0
-Launching `./main.nf` [spontaneous_kilby] revision: 67f2ef1bd5
+Launching `./main.nf` [adoring_coulomb] revision: 4c5328ad63
 
 
 ------------------------------------------------------
@@ -41,7 +41,7 @@ metatdenovo, rnaseq, sarek, taxprofiler, viralmetagenome, ...)
   --download_method             [string]  Method to download FastQ files. Available options are 'aspera', 'aws', 'fastq-dl', 'ftp' or 
 'sratools'. Default is 'ftp'.  (accepted: aspera, aws, fastq-dl, ftp, sratools) [default: ftp] 
  
-  --skip_fastq_download         [boolean] Only download metadata for public data database ids and don't download the FastQ files. 
+  --skip_download               [boolean] Only download metadata for public data database ids and don't download any data files. 
   --proteomics_file_categories  [string]  Comma-separated list of file categories to download for proteomics ids, e.g. 'RAW,PEAK'. 
 [default: RAW]  
   --dbgap_key                   [string]  dbGaP repository key. 
@@ -54,7 +54,7 @@ Deprecated options
   --help_full                   [boolean]         Display the full detailed help message. 
   --show_hidden                 [boolean]         Display hidden parameters in the help message (only works when --help or --help_full are provided). 
  
- !! Hiding 16 param(s), use the `--showHidden` parameter to show them !!
+ !! Hiding 17 param(s), use the `--showHidden` parameter to show them !!
 ------------------------------------------------------
 
 * The pipeline

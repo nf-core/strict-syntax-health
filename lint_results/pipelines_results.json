@@ -14,7 +14,7 @@
   "airrflow": {
     "full_name": "nf-core/airrflow",
     "html_url": "https://github.com/nf-core/airrflow",
-    "commit": "dede4807ac096dac7299e5ab9f556ba5c7bb19e5",
+    "commit": "4b612b0cb2baf1d20cc7c0c284fe2ab21b61dd3e",
     "errors": 0,
     "warnings": 46,
     "parse_error": false,
@@ -38,7 +38,7 @@
   "ampliseq": {
     "full_name": "nf-core/ampliseq",
     "html_url": "https://github.com/nf-core/ampliseq",
-    "commit": "50232cb2f93cb77649d8d022a4c26f3a38107529",
+    "commit": "71a2ae51b5a487c8abc163531176cabde345bc20",
     "errors": 0,
     "warnings": 67,
     "parse_error": false,
@@ -50,7 +50,7 @@
   "atacseq": {
     "full_name": "nf-core/atacseq",
     "html_url": "https://github.com/nf-core/atacseq",
-    "commit": "911f1667f4f6d88d2f5c8f4629052f3a4fb4f7ba",
+    "commit": "3db66a59fd47cf6623fdc33b7a1f633fcf61cf87",
     "errors": 0,
     "warnings": 54,
     "parse_error": false,
@@ -182,7 +182,7 @@
   "circrna": {
     "full_name": "nf-core/circrna",
     "html_url": "https://github.com/nf-core/circrna",
-    "commit": "f1992be276888571efde7aadfdb4cf540484eaa6",
+    "commit": "f8bc52f03800ccd97acae7bd05972d34246be794",
     "errors": 0,
     "warnings": 113,
     "parse_error": false,
@@ -290,14 +290,14 @@
   "datasync": {
     "full_name": "nf-core/datasync",
     "html_url": "https://github.com/nf-core/datasync",
-    "commit": "ca420a98e951849897451ea3b8e322fa7f719eb6",
+    "commit": "8b9738e52f2be13933baedffda46c47c28063446",
     "errors": 0,
-    "warnings": 3,
+    "warnings": 5,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": false,
     "publishdir": true,
-    "publishdir_count": 5
+    "publishdir_count": 7
   },
   "deepmodeloptim": {
     "full_name": "nf-core/deepmodeloptim",
@@ -518,7 +518,7 @@
   "fetchngs": {
     "full_name": "nf-core/fetchngs",
     "html_url": "https://github.com/nf-core/fetchngs",
-    "commit": "b160065c0758f79b0b35ca13303406a6ff342529",
+    "commit": "145fd601fde14a8439cdad26f2ffeb3507066e7e",
     "errors": 0,
     "warnings": 6,
     "parse_error": false,
@@ -590,14 +590,14 @@
   "genomeassembler": {
     "full_name": "nf-core/genomeassembler",
     "html_url": "https://github.com/nf-core/genomeassembler",
-    "commit": "1d8e56596726ac9b848c29d5148e662f1bb00151",
+    "commit": "46e88838311ddcb18b1d0f69812a1430fff83dea",
     "errors": 0,
-    "warnings": 46,
+    "warnings": 48,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": false,
     "publishdir": true,
-    "publishdir_count": 97
+    "publishdir_count": 99
   },
   "genomeqc": {
     "full_name": "nf-core/genomeqc",
@@ -914,7 +914,7 @@
   "methylseq": {
     "full_name": "nf-core/methylseq",
     "html_url": "https://github.com/nf-core/methylseq",
-    "commit": "3100bf10541bdaaaa35c2406ebfe4c153d4e8113",
+    "commit": "737aa8b6ada0aeb5e0ce243e5542c8d4766dbfe3",
     "errors": 0,
     "warnings": 82,
     "parse_error": false,
@@ -1142,14 +1142,14 @@
   "pathogenepidemiology": {
     "full_name": "nf-core/pathogenepidemiology",
     "html_url": "https://github.com/nf-core/pathogenepidemiology",
-    "commit": "1193e10838dace8f0589118e29209b301a5ed26e",
+    "commit": "d7a2363c09d66abd6e1af162b3fda8e58257f28e",
     "errors": 0,
-    "warnings": 64,
+    "warnings": 66,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": false,
     "publishdir": true,
-    "publishdir_count": 29
+    "publishdir_count": 33
   },
   "pathogensurveillance": {
     "full_name": "nf-core/pathogensurveillance",
@@ -1358,9 +1358,9 @@
   "references": {
     "full_name": "nf-core/references",
     "html_url": "https://github.com/nf-core/references",
-    "commit": "2db3c0cb2f57d09feedb663875935609f7dc8dd3",
+    "commit": "414ba21044ffbffbc0ce9c0eb7df71c4201d607c",
     "errors": 0,
-    "warnings": 26,
+    "warnings": 27,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": true,
@@ -1418,7 +1418,7 @@
   "rnafusion": {
     "full_name": "nf-core/rnafusion",
     "html_url": "https://github.com/nf-core/rnafusion",
-    "commit": "ff0f30777cfb61909694d8d977e7fb964e8acb1c",
+    "commit": "2f01f37c2a907959327dd490992480a00496ce46",
     "errors": 0,
     "warnings": 44,
     "parse_error": false,
@@ -1442,7 +1442,7 @@
   "rnasplice": {
     "full_name": "nf-core/rnasplice",
     "html_url": "https://github.com/nf-core/rnasplice",
-    "commit": "e4a43439e964b20119cdb2d6ea4397de5daf3b98",
+    "commit": "d4378648558aa1274c451fbf3b9a8646df4f7634",
     "errors": 0,
     "warnings": 79,
     "parse_error": false,
@@ -1622,14 +1622,14 @@
   "spatialvi": {
     "full_name": "nf-core/spatialvi",
     "html_url": "https://github.com/nf-core/spatialvi",
-    "commit": "a00dedfd575637dced61039e1a44c888897a9f78",
+    "commit": "50ce522657ac5230b22950bf395e04755d1d6710",
     "errors": 0,
-    "warnings": 27,
+    "warnings": 31,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": false,
     "publishdir": true,
-    "publishdir_count": 13
+    "publishdir_count": 4
   },
   "spinningjenny": {
     "full_name": "nf-core/spinningjenny",

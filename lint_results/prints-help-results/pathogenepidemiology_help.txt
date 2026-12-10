@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [maniac_visvesvaraya] revision: 0c1f356ff8
+Launching `./main.nf` [scruffy_miescher] revision: 0c1f356ff8
 
 
 ------------------------------------------------------
@@ -26,6 +26,12 @@ Pipeline input options
 core filtering and short-read coverage, and split by GATK into one calling BED per contig. Defaults 
 to projectDir/assets/Pf3D7_core.bed; basename must be shell-safe.  
   --skip_phylogeny              [boolean] Skip phylogenetic analysis. [default: false] 
+  --skip_annotation             [boolean] Skip variant annotation. [default: false] 
+  --annotator                   [string]  Annotator used for the final cohort BCF. bcftools annotates each BCF record independently; fastvep 
+requires amd64 and annotates an uncompressed VCF before returning to BCF.  (accepted: bcftools, 
+fastvep) [default: bcftools]  
+  --gff                         [string]  Local .gff or .gff3 annotation resource matching the query reference. Defaults to the bundled P. 
+falciparum GFF. Ignored when annotation is skipped. Basename must be shell-safe.  
   --query_fasta                 [string]  Local query reference FASTA (.fa, .fasta or .fna, optionally gzipped), overriding queryurl. Reuses 
 exact adjacent FASTA, dictionary and complete BWA-MEM3 indexes; builds missing classes only. 
 Basename must be shell-safe.  

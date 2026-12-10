@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-05T00:16:40.645510606Z
+- Generated: 2026-12-10T00:16:48.996462562Z
 - Nextflow version: 26.11.0-edge
-- Summary: 27 warnings
+- Summary: 31 warnings
 
 ## :warning: Warnings
 
@@ -14,6 +14,13 @@
   ```
 
 - Warning: `modules/local/adata/merge/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/image/downscale/main.nf:15:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -104,6 +111,13 @@
       ^^^^
   ```
 
+- Warning: `modules/local/sdata/bin_to_cell/main.nf:15:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
 - Warning: `modules/local/sdata/merge/main.nf:13:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
@@ -132,6 +146,13 @@
       ^^^^
   ```
 
+- Warning: `modules/local/segmentation/mask_to_geojson/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
 - Warning: `modules/local/squidpy/interaction_matrix/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
@@ -153,7 +174,14 @@
       ^^^^
   ```
 
-- Warning: `modules/local/squidpy/spatial_neighbors/main.nf:19:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/local/squidpy/spatial_neighbors/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/cellpose/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -174,7 +202,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/quarto/notebook/main.nf:35:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/quarto/notebook/main.nf:38:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

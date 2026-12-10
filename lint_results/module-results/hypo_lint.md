@@ -1,5 +1,5 @@
 # Nextflow lint results
 
-- Generated: 2026-12-09T00:18:07.358411+00:00
+- Generated: 2026-12-10T00:17:30.348832+00:00
 - Nextflow version: 26.11.0-edge
 - Summary: No issues found

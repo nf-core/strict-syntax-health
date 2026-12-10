@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [drunk_ritchie] revision: dbc24d81d4
+Launching `./main.nf` [chaotic_curran] revision: 0f969932d8
 
 
 ------------------------------------------------------
@@ -22,88 +22,98 @@ help message of that parameter will be printed.
 or `--helpFull`.  
 
 Input/output options
-  --input                          [string] Path to comma-separated file containing information about the samples in the experiment. 
-  --outdir                         [string] The output directory where the results will be saved. You have to use absolute paths to storage on 
+  --input                           [string] Path to comma-separated file containing information about the samples in the experiment. 
+  --outdir                          [string] The output directory where the results will be saved. You have to use absolute paths to storage on 
 Cloud infrastructure.  
-  --email                          [string] Email address for completion summary. 
-  --multiqc_title                  [string] MultiQC report title. Printed as page header, used for filename if not otherwise specified. 
+  --email                           [string] Email address for completion summary. 
+  --multiqc_title                   [string] MultiQC report title. Printed as page header, used for filename if not otherwise specified. 
 
 Space Ranger options
-  --spaceranger_probeset           [string] Location of Space Ranger probeset file. 
-  --spaceranger_reference          [string] Location of Space Ranger reference directory. May be packed as `tar.gz` file. [default: 
+  --spaceranger_probeset            [string] Location of Space Ranger probeset file. 
+  --spaceranger_reference           [string] Location of Space Ranger reference directory. May be packed as `tar.gz` file. [default: 
 https://cf.10xgenomics.com/supp/spatial-exp/refdata-gex-GRCh38-2020-A.tar.gz]  
 
 Visium HD options
-  --hd_bin_size                    [integer] Bin size for Visium HD data. Allowed values: 2, 8, 16.  (accepted: 2, 8, 16) [default: 8] 
+  --hd_bin_size                     [integer] Bin size for Visium HD data. Allowed values: 2, 8, 16.  (accepted: 2, 8, 16) [default: 8] 
+
+Segmentation options
+  --segmentation_method             [string]  Cell segmentation method for Visium HD: Space Ranger's own nucleus segmentation (`spaceranger`), or 
+`cellpose` on the tissue image. Cannot be combined with a `segmentation_file` in the samplesheet. 
+ (accepted: spaceranger, cellpose)  
+  --segmentation_downscale          [integer] Downscale factor of the tissue image before running cellpose. The default of 1 segments at full 
+resolution; larger values are faster but detect far fewer cells. [default: 1]  
+  --segmentation_expansion_distance [number]  Distance in microns by which Space Ranger expands nuclei into cells, for a nucleus 
+`segmentation_file`. Not applied to `cellpose`, which segments whole cells. On the bin2cell path 
+nuclei are expanded with bin2cell defaults. [default: 5]  
 
 Filtering options
-  --qc_min_counts                  [integer] The minimum number of UMIs needed in a spot for that spot to pass the filtering. [default: 500] 
+  --qc_min_counts                   [integer] The minimum number of UMIs needed in a spot for that spot to pass the filtering. [default: 500] 
  
-  --qc_min_genes                   [integer] The minimum number of expressed genes in a spot needed for that spot to pass the filtering. 
+  --qc_min_genes                    [integer] The minimum number of expressed genes in a spot needed for that spot to pass the filtering. 
 [default: 250]  
-  --qc_min_spots                   [integer] The minimum number of spots in which a gene is expressed for that gene to pass the filtering. 
+  --qc_min_spots                    [integer] The minimum number of spots in which a gene is expressed for that gene to pass the filtering. 
 [default: 1]  
-  --qc_mito_threshold              [number]  The maximum proportion of mitochondrial content that a spot is allowed to have to pass the 
+  --qc_mito_threshold               [number]  The maximum proportion of mitochondrial content that a spot is allowed to have to pass the 
 filtering. [default: 20]  
-  --qc_ribo_threshold              [number]  The minimum percentage of ribosomal content that a spot needs to have to pass the filtering (no 
+  --qc_ribo_threshold               [number]  The minimum percentage of ribosomal content that a spot needs to have to pass the filtering (no 
 filtering is done by default). [default: 0]  
-  --qc_hb_threshold                [number]  The maximum proportion of haemoglobin content that a spot is allowed to have to pass the filtering 
+  --qc_hb_threshold                 [number]  The maximum proportion of haemoglobin content that a spot is allowed to have to pass the filtering 
 (no filtering is done by default). [default: 100]  
 
 Normalization options
-  --normalize_target_sum           [integer] Target sum for normalization of counts per cell. [default: 0] 
+  --normalize_target_sum            [integer] Target sum for normalization of counts per cell. [default: 0] 
 
 Highly variable genes options
-  --n_highly_variable_genes        [integer] The number of top highly variable genes to use for the analyses. [default: 2000] 
-  --hvg_flavor                     [string]  The method for identifying highly variable genes  (accepted: seurat, cell_ranger) [default: 
+  --n_highly_variable_genes         [integer] The number of top highly variable genes to use for the analyses. [default: 2000] 
+  --hvg_flavor                      [string]  The method for identifying highly variable genes  (accepted: seurat, cell_ranger) [default: 
 seurat]  
 
 Principal component analysis options
-  --n_principal_components         [integer] The number of principal components to use for downstream analyses. [default: 50] 
-  --pca_use_highly_variable        [boolean] Whether to use highly variable genes only for principal component analyses. 
+  --n_principal_components          [integer] The number of principal components to use for downstream analyses. [default: 50] 
+  --pca_use_highly_variable         [boolean] Whether to use highly variable genes only for principal component analyses. 
 
 Nearest neighbors options
-  --n_neighbors                    [integer] The number of nearest neighbors to use for the neighborhood graph calculation. [default: 15] 
+  --n_neighbors                     [integer] The number of nearest neighbors to use for the neighborhood graph calculation. [default: 15] 
  
-  --neighbors_n_pcs                [integer] The number of principal components to use for the nearest neighbors calculation. [default: 50] 
+  --neighbors_n_pcs                 [integer] The number of principal components to use for the nearest neighbors calculation. [default: 50] 
  
 
 Dimensionality reduction options
-  --umap_min_dist                  [number] Minimium distance between points in the UMAP embedding, where lower values produces tigher clusters. 
+  --umap_min_dist                   [number] Minimium distance between points in the UMAP embedding, where lower values produces tigher clusters. 
 [default: 0.5]  
-  --umap_spread                    [number] Scale of the UMAP embedding, where larger values spread points further away from each other. 
+  --umap_spread                     [number] Scale of the UMAP embedding, where larger values spread points further away from each other. 
 [default: 1.0]  
 
 Clustering options
-  --cluster_resolution             [number] The resolution for the clustering of the spots. [default: 1] 
+  --cluster_resolution              [number] The resolution for the clustering of the spots. [default: 1] 
 
 Rank genes groups options
-  --rank_genes_method              [string] Statistical method to use for differential expression testing.  (accepted: logreg, t-test, 
+  --rank_genes_method               [string] Statistical method to use for differential expression testing.  (accepted: logreg, t-test, 
 t-test_overestim_var, wilcoxon) [default: wilcoxon]  
 
 Spatial analysis options
-  --spatial_coord_type             [string]  The coordinate type to use for spatial neighborhood enrichment.  (accepted: generic, grid) 
+  --spatial_coord_type              [string]  The coordinate type to use for spatial neighborhood enrichment.  (accepted: generic, grid) 
 [default: grid]  
-  --spatial_n_neighbors            [integer] Number of neighborhoods to use for spatial neighborhood enrichment. [default: 6] 
-  --svg_autocorr_method            [string]  The method to use for spatially variable gene autocorrelation.  (accepted: moran, geary) 
+  --spatial_n_neighbors             [integer] Number of neighborhoods to use for spatial neighborhood enrichment. [default: 6] 
+  --svg_autocorr_method             [string]  The method to use for spatially variable gene autocorrelation.  (accepted: moran, geary) 
 [default: moran]  
-  --n_top_svgs                     [integer] The number of top spatially variable genes to plot. [default: 15] 
+  --n_top_svgs                      [integer] The number of top spatially variable genes to plot. [default: 15] 
 
 Integration options
-  --skip_integration               [boolean] Skip integration of per-sample objects into one and the associated report. 
-  --integration_method             [string]  The integration method to use  (accepted: harmony, scanorama) [default: harmony] 
-  --integration_cluster_resolution [number]  The resolution for the clustering of the spots after integration of samples. [default: 1] 
+  --skip_integration                [boolean] Skip integration of per-sample objects into one and the associated report. 
+  --integration_method              [string]  The integration method to use  (accepted: harmony, scanorama) [default: harmony] 
+  --integration_cluster_resolution  [number]  The resolution for the clustering of the spots after integration of samples. [default: 1] 
 
 Optional outputs
-  --spaceranger_save_reference     [boolean] Save the extracted tar archive of the Space Ranger reference. 
-  --save_untar_output              [boolean] Save extracted tar archives of input data. 
-  --skip_downstream                [boolean] Skip downstream analyses. 
+  --spaceranger_save_reference      [boolean] Save the extracted tar archive of the Space Ranger reference. 
+  --save_untar_output               [boolean] Save extracted tar archives of input data. 
+  --skip_downstream                 [boolean] Skip downstream analyses. 
 
 Generic options
-  --multiqc_methods_description    [string]          Custom MultiQC yaml file containing HTML including a methods description. 
-  --help                           [boolean, string] Display the help message. 
-  --help_full                      [boolean]         Display the full detailed help message. 
-  --show_hidden                    [boolean]         Display hidden parameters in the help message (only works when --help or --help_full are provided). 
+  --multiqc_methods_description     [string]          Custom MultiQC yaml file containing HTML including a methods description. 
+  --help                            [boolean, string] Display the help message. 
+  --help_full                       [boolean]         Display the full detailed help message. 
+  --show_hidden                     [boolean]         Display hidden parameters in the help message (only works when --help or --help_full are provided). 
  
  !! Hiding 17 param(s), use the `--showHidden` parameter to show them !!
 ------------------------------------------------------

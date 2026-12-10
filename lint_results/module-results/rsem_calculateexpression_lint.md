@@ -1,12 +1,12 @@
 # Nextflow lint results
 
-- Generated: 2026-12-09T00:18:07.515146+00:00
+- Generated: 2026-12-10T00:17:30.480934+00:00
 - Nextflow version: 26.11.0-edge
 - Summary: 1 warning
 
 ## :warning: Warnings
 
-- Warning: `modules/nf-core/rsem/calculateexpression/main.nf:29:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/rsem/calculateexpression/main.nf:30:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

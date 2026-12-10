@@ -1,6 +1,6 @@
 # Workflow outputs migration: atacseq
 
-- Generated: 2026-12-08T00:11:53.978778+00:00
+- Generated: 2026-12-10T00:13:46.572666+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -14,6 +14,6 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 Found 81 `publishDir` references across 3 files that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/atacseq/blob/911f1667f4f6d88d2f5c8f4629052f3a4fb4f7ba/conf/modules.config#L18) — 79 references
-- [`modules/nf-core/subread/featurecounts/tests/nextflow.config`](https://github.com/nf-core/atacseq/blob/911f1667f4f6d88d2f5c8f4629052f3a4fb4f7ba/modules/nf-core/subread/featurecounts/tests/nextflow.config#L3) — 1 reference
-- [`modules/nf-core/umitools/extract/tests/nextflow.config`](https://github.com/nf-core/atacseq/blob/911f1667f4f6d88d2f5c8f4629052f3a4fb4f7ba/modules/nf-core/umitools/extract/tests/nextflow.config#L3) — 1 reference
+- [`conf/modules.config`](https://github.com/nf-core/atacseq/blob/3db66a59fd47cf6623fdc33b7a1f633fcf61cf87/conf/modules.config#L18) — 79 references
+- [`modules/nf-core/subread/featurecounts/tests/nextflow.config`](https://github.com/nf-core/atacseq/blob/3db66a59fd47cf6623fdc33b7a1f633fcf61cf87/modules/nf-core/subread/featurecounts/tests/nextflow.config#L3) — 1 reference
+- [`modules/nf-core/umitools/extract/tests/nextflow.config`](https://github.com/nf-core/atacseq/blob/3db66a59fd47cf6623fdc33b7a1f633fcf61cf87/modules/nf-core/umitools/extract/tests/nextflow.config#L3) — 1 reference

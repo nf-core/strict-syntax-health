@@ -1,6 +1,6 @@
 # Workflow outputs migration: fetchngs
 
-- Generated: 2026-12-08T00:12:57.501648+00:00
+- Generated: 2026-12-10T00:14:36.860372+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -14,4 +14,4 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 Found 13 `publishDir` references across 1 file that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/fetchngs/blob/b160065c0758f79b0b35ca13303406a6ff342529/conf/modules.config#L15) — 13 references
+- [`conf/modules.config`](https://github.com/nf-core/fetchngs/blob/145fd601fde14a8439cdad26f2ffeb3507066e7e/conf/modules.config#L15) — 13 references

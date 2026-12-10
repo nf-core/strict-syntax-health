@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-09T00:14:17.349793429Z
+- Generated: 2026-12-10T00:15:55.278333245Z
 - Nextflow version: 26.11.0-edge
-- Summary: 26 warnings
+- Summary: 27 warnings
 
 ## :warning: Warnings
 
@@ -41,7 +41,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/bwamem2/index/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/bwamem2/index/main.nf:25:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -49,6 +49,13 @@
   ```
 
 - Warning: `modules/nf-core/bwamem3/index/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bwameth/index/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -139,7 +146,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/rsem/preparereference/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/rsem/preparereference/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

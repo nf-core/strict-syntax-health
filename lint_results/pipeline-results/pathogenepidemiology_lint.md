@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-04T00:17:28.429359947Z
+- Generated: 2026-12-10T00:15:38.934064507Z
 - Nextflow version: 26.11.0-edge
-- Summary: 64 warnings
+- Summary: 66 warnings
 
 ## :warning: Warnings
 
@@ -49,6 +49,13 @@
   ```
 
 - Warning: `modules/nf-core/bcftools/consensus/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/bcftools/csq/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -119,6 +126,13 @@
   ```
 
 - Warning: `modules/nf-core/fastqc/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/fastvep/annotate/main.nf:29:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -391,63 +405,63 @@
                                                                                                                         ^^
   ```
 
-- Warning: `subworkflows/local/prepare_references/main.nf:54:67`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/prepare_references/main.nf:105:67`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               file(reference.resolveSibling("${referenceFilename}.${it}"), checkIfExists: false, glob: false)
                                                                     ^^
   ```
 
-- Warning: `subworkflows/local/prepare_references/main.nf:63:42`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/prepare_references/main.nf:114:42`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           auxiliaryFiles.bwa = bwa.every { it.exists() } ? bwa : null
                                            ^^
   ```
 
-- Warning: `subworkflows/local/prepare_references/main.nf:74:84`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/prepare_references/main.nf:125:84`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           hostfasta = (host_gzip ? GUNZIP_HOSTFASTA(ch_host).gunzip : ch_host).map { meta, fasta -> fasta }
                                                                                      ^^^^
   ```
 
-- Warning: `subworkflows/local/prepare_references/main.nf:80:85`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/prepare_references/main.nf:131:85`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       queryfasta = (query_gzip ? GUNZIP_QUERYFASTA(ch_query).gunzip : ch_query).map { meta, fasta -> tuple([id: fasta.baseName], fasta) }
                                                                                       ^^^^
   ```
 
-- Warning: `subworkflows/local/prepare_references/main.nf:82:34`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/prepare_references/main.nf:133:34`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ? queryfasta.map { meta, fasta -> tuple(meta, auxiliaryFiles.fai) }
                                    ^^^^^
   ```
 
-- Warning: `subworkflows/local/prepare_references/main.nf:85:34`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/prepare_references/main.nf:142:34`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ? queryfasta.map { meta, fasta -> tuple(meta, auxiliaryFiles.dict) }
                                    ^^^^^
   ```
 
-- Warning: `subworkflows/local/prepare_references/main.nf:109:34`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/prepare_references/main.nf:166:34`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ? queryfasta.map { meta, fasta -> tuple(meta, auxiliaryFiles.bwa) }
                                    ^^^^^
   ```
 
-- Warning: `workflows/pathogenepidemiology.nf:160:16`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/pathogenepidemiology.nf:176:16`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           .map { cohort_meta, bcf, csi, sample_meta, fasta ->
                  ^^^^^^^^^^^
   ```
 
-- Warning: `workflows/pathogenepidemiology.nf:164:13`: Variable was declared but not used
+- Warning: `workflows/pathogenepidemiology.nf:180:13`: Variable was declared but not used
 
   ```nextflow
           def phylogeny_s = PHYLOGENY(ch_consensus_input, ch_queryfai)
