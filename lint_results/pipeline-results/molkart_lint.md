@@ -1,23 +1,100 @@
 # Nextflow lint results
 
-- Generated: 2026-07-25T00:34:17.710405611Z
-- Nextflow version: 26.07.0-edge
-- Summary: 43 warnings
+- Generated: 2026-12-11T00:17:42.343255255Z
+- Nextflow version: 26.11.0-edge
+- Summary: 61 warnings
 
 ## :warning: Warnings
 
-- Warning: `conf/modules.config:187:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:186:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> "${meta.id}_stardist_mask.tif" }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:222:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:221:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> "${meta.id}_cellpose_mask.tif" }
                         ^^^^^^^^
+  ```
+
+- Warning: `modules/local/clahe/main.nf:14:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/createanndata/main.nf:14:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/createstack/main.nf:14:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/crophdf5/main.nf:15:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/croptiff/main.nf:15:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/maskfilter/main.nf:15:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/molkartqc/main.nf:14:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/molkartqcpng/main.nf:13:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/spot2cell/main.nf:15:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/tiffh5convert/main.nf:14:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/cellpose/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
   ```
 
 - Warning: `modules/nf-core/cellpose/main.nf:25:9`: Variable was declared but not used
@@ -34,6 +111,55 @@
           ^^^^^^
   ```
 
+- Warning: `modules/nf-core/deepcell/mesmer/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/ilastik/multicut/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/ilastik/pixelclassification/main.nf:15:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/mindagap/duplicatefinder/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/mindagap/mindagap/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/multiqc/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/stardist/main.nf:15:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
 - Warning: `modules/nf-core/stardist/main.nf:20:9`: Variable was declared but not used
 
   ```nextflow
@@ -48,14 +174,14 @@
           ^^^^
   ```
 
-- Warning: `subworkflows/local/utils_nfcore_molkart_pipeline/main.nf:188:10`: Variable was declared but not used
+- Warning: `subworkflows/local/utils_nfcore_molkart_pipeline/main.nf:189:10`: Variable was declared but not used
 
   ```nextflow
       def (meta, files) = input
            ^^^^
   ```
 
-- Warning: `subworkflows/local/utils_nfcore_molkart_pipeline/main.nf:188:16`: Variable was declared but not used
+- Warning: `subworkflows/local/utils_nfcore_molkart_pipeline/main.nf:189:16`: Variable was declared but not used
 
   ```nextflow
       def (meta, files) = input

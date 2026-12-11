@@ -1,26 +1,26 @@
 # Nextflow lint results
 
-- Generated: 2026-12-09T00:12:45.204082459Z
+- Generated: 2026-12-11T00:15:00.149606404Z
 - Nextflow version: 26.11.0-edge
 - Summary: 194 warnings
 
 ## :warning: Warnings
 
-- Warning: `main.nf:49:74`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `main.nf:171:74`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       callers = params.peakcaller ? params.peakcaller.split(',').collect { it.trim().toLowerCase() } : ['seacr']
                                                                            ^^
   ```
 
-- Warning: `main.nf:59:29`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `main.nf:181:29`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
           params.blacklist ? (Channel.from(file(params.blacklist, checkIfExists: true))) : Channel.empty(),
                               ^^^^^^^
   ```
 
-- Warning: `main.nf:59:90`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `main.nf:181:90`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
           params.blacklist ? (Channel.from(file(params.blacklist, checkIfExists: true))) : Channel.empty(),

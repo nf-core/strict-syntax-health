@@ -1,6 +1,6 @@
 # Workflow outputs migration: pacvar
 
-- Generated: 2026-12-04T00:17:10.766599+00:00
+- Generated: 2026-12-11T00:17:55.798493+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -14,7 +14,7 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 Found 14 `publishDir` references across 4 files that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/pacvar/blob/69f4ca9f1e5919d42eb87b71af4135439f9228bc/conf/modules.config#L14) — 8 references
-- [`conf/modules/ensemblvep.config`](https://github.com/nf-core/pacvar/blob/69f4ca9f1e5919d42eb87b71af4135439f9228bc/conf/modules/ensemblvep.config#L18) — 4 references
-- [`conf/modules/fibertools.config`](https://github.com/nf-core/pacvar/blob/69f4ca9f1e5919d42eb87b71af4135439f9228bc/conf/modules/fibertools.config#L3) — 1 reference
-- [`modules/nf-core/lima/tests/nextflow.config`](https://github.com/nf-core/pacvar/blob/69f4ca9f1e5919d42eb87b71af4135439f9228bc/modules/nf-core/lima/tests/nextflow.config#L3) — 1 reference
+- [`conf/modules.config`](https://github.com/nf-core/pacvar/blob/f2da76942d755e0ea1f6a75ae74c9e25c5c6fc11/conf/modules.config#L14) — 8 references
+- [`conf/modules/ensemblvep.config`](https://github.com/nf-core/pacvar/blob/f2da76942d755e0ea1f6a75ae74c9e25c5c6fc11/conf/modules/ensemblvep.config#L18) — 4 references
+- [`conf/modules/fibertools.config`](https://github.com/nf-core/pacvar/blob/f2da76942d755e0ea1f6a75ae74c9e25c5c6fc11/conf/modules/fibertools.config#L3) — 1 reference
+- [`modules/nf-core/lima/tests/nextflow.config`](https://github.com/nf-core/pacvar/blob/f2da76942d755e0ea1f6a75ae74c9e25c5c6fc11/modules/nf-core/lima/tests/nextflow.config#L3) — 1 reference

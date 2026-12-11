@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-03T00:18:33.234260626Z
+- Generated: 2026-12-11T00:16:37.000219524Z
 - Nextflow version: 26.11.0-edge
 - Summary: 101 warnings
 
@@ -125,7 +125,7 @@
           ^^^^
   ```
 
-- Warning: `modules/nf-core/busco/busco/main.nf:41:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/busco/busco/main.nf:45:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

@@ -1,77 +1,84 @@
 # Nextflow lint results
 
-- Generated: 2026-11-27T00:13:09.102099527Z
+- Generated: 2026-12-11T00:17:32.683250688Z
 - Nextflow version: 26.11.0-edge
-- Summary: 10 warnings
+- Summary: 11 warnings
 
 ## :warning: Warnings
 
-- Warning: `subworkflows/local/run_md/main.nf:37:63`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `modules/local/gromacs/editconf/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      md_tpr    = RUN_PRODUCTION.out.production_out.map { tuple(it[0], it[1]) }
-                                                                ^^
+      when:
+      ^^^^
   ```
 
-- Warning: `subworkflows/local/run_md/main.nf:37:70`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `modules/local/gromacs/genion/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      md_tpr    = RUN_PRODUCTION.out.production_out.map { tuple(it[0], it[1]) }
-                                                                       ^^
+      when:
+      ^^^^
   ```
 
-- Warning: `subworkflows/local/run_md/main.nf:38:63`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `modules/local/gromacs/grompp/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      md_gro    = RUN_PRODUCTION.out.production_out.map { tuple(it[0], it[2]) }
-                                                                ^^
+      when:
+      ^^^^
   ```
 
-- Warning: `subworkflows/local/run_md/main.nf:38:70`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `modules/local/gromacs/mdrun/main.nf:19:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      md_gro    = RUN_PRODUCTION.out.production_out.map { tuple(it[0], it[2]) }
-                                                                       ^^
+      when:
+      ^^^^
   ```
 
-- Warning: `subworkflows/local/run_md/main.nf:39:63`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `modules/local/gromacs/pdb2gmx/main.nf:19:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      md_xtc    = RUN_PRODUCTION.out.production_out.map { tuple(it[0], it[3]) }
-                                                                ^^
+      when:
+      ^^^^
   ```
 
-- Warning: `subworkflows/local/run_md/main.nf:39:70`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `modules/local/gromacs/reportmethods/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      md_xtc    = RUN_PRODUCTION.out.production_out.map { tuple(it[0], it[3]) }
-                                                                       ^^
+      when:
+      ^^^^
   ```
 
-- Warning: `workflows/moleculardynamics.nf:41:47`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `modules/local/gromacs/rms/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      ch_inputs.view { "📦 Parsed sample inputs: $it" }
-                                                ^^
+      when:
+      ^^^^
   ```
 
-- Warning: `workflows/moleculardynamics.nf:48:65`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `modules/local/gromacs/solvate/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      PRE_PROCESSING.out.cleaned_pdb.view { "✅ Cleaned PDB ready: $it" }
-                                                                  ^^
+      when:
+      ^^^^
   ```
 
-- Warning: `workflows/moleculardynamics.nf:56:5`: Variable was declared but not used
+- Warning: `modules/local/gromacs/trjconv/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      ch_md_gro = RUN_MD_SIMULATION.out.md_gro    // tuple(sample, gro)
-      ^^^^^^^^^
+      when:
+      ^^^^
   ```
 
-- Warning: `workflows/moleculardynamics.nf:72:67`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `modules/local/pdb/checkmissing/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
-      ANALYSIS_RMSD.out.rmsd_xvg.view { "✅ RMSD analysis completed: $it" }
-                                                                    ^^
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/pdb/clean/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
   ```

@@ -1,40 +1,40 @@
 # Nextflow lint results
 
-- Generated: 2026-12-10T00:16:29.220807930Z
+- Generated: 2026-12-11T00:19:11.820427285Z
 - Nextflow version: 26.11.0-edge
 - Summary: 79 warnings
 
 ## :warning: Warnings
 
-- Warning: `conf/modules.config:390:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:393:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:399:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:402:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:408:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:411:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:417:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:420:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }
                         ^^^^^^^^
   ```
 
-- Warning: `conf/modules.config:439:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `conf/modules.config:442:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               saveAs: { filename -> null }

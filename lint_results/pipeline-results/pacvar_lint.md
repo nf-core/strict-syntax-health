@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-04T00:17:10.599288536Z
+- Generated: 2026-12-11T00:17:55.678140643Z
 - Nextflow version: 26.11.0-edge
-- Summary: 49 warnings
+- Summary: 51 warnings
 
 ## :warning: Warnings
 
@@ -209,6 +209,13 @@
       ^^^^
   ```
 
+- Warning: `modules/nf-core/samtools/stats/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
 - Warning: `modules/nf-core/sawfish/discover/main.nf:39:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
@@ -307,44 +314,51 @@
                          ^^^
   ```
 
-- Warning: `workflows/pacvar.nf:97:59`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/pacvar.nf:99:59`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       pbmm2_input_filter_ch = pbmm2_input_ch.filter { meta, bam ->
                                                             ^^^
   ```
 
-- Warning: `workflows/pacvar.nf:123:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/pacvar.nf:125:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .filter { meta, bams -> bams.size() > 1 }
                         ^^^^
   ```
 
-- Warning: `workflows/pacvar.nf:128:23`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/pacvar.nf:130:23`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .filter { meta, bams -> bams.size() == 1 }
                         ^^^^
   ```
 
-- Warning: `workflows/pacvar.nf:142:40`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/pacvar.nf:144:40`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           .map { meta_fasta, fasta_file, meta_fai, fai_file -> [meta_fasta, fasta_file, fai_file] }
                                          ^^^^^^^^
   ```
 
-- Warning: `workflows/pacvar.nf:150:50`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/pacvar.nf:152:50`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       ordered_bam_ch = bam_bai_ch.map { meta, bam, bai -> [meta, bam] }
                                                    ^^^
   ```
 
-- Warning: `workflows/pacvar.nf:151:45`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/pacvar.nf:153:45`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       ordered_bai_ch = bam_bai_ch.map { meta, bam, bai -> [meta, bai] }
                                               ^^^
+  ```
+
+- Warning: `workflows/pacvar.nf:156:76`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+      ch_multiqc_files = ch_multiqc_files.mix(SAMTOOLS_STATS.out.stats.map { meta, stats -> stats })
+                                                                             ^^^^
   ```

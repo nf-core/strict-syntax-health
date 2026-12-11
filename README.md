@@ -11,12 +11,12 @@ The goal is for all nf-core pipelines to run without errors using strict syntax.
 > See the [nf-core blog post](https://nf-co.re/blog/2025/nextflow_syntax_nf-core_roadmap) for details on the migration timeline.
 > **Fixing all errors from `nextflow lint` will be a requirement by early spring 2026.**
 
-- **Last updated:** 2026-12-10 00:18:01 UTC
+- **Last updated:** 2026-12-11 00:22:12 UTC
 - **Nextflow version:** 26.11.0-edge
 
 ## Pipelines
 
-- **Total:** 0 parse errors, 1291 errors, 8598 warnings across 151 pipelines
+- **Total:** 0 parse errors, 1291 errors, 8606 warnings across 151 pipelines
 - **Zero errors:** 108 pipelines (71.5%)
 
 |                    Errors                    |                     Warnings                     |
@@ -105,19 +105,19 @@ The goal is for all nf-core pipelines to run without errors using strict syntax.
 | :white_check_mark: [magmap](https://github.com/nf-core/magmap)                                 |     No      |      0 |       65 |     Yes     |          [View](lint_results/pipeline-results/magmap_lint.md)           |         [View](lint_results/prints-help-results/magmap_help.txt)         |
 | :white_check_mark: [deepmutscan](https://github.com/nf-core/deepmutscan)                       |     No      |      0 |       64 |     Yes     |        [View](lint_results/pipeline-results/deepmutscan_lint.md)        |      [View](lint_results/prints-help-results/deepmutscan_help.txt)       |
 | :x: [tumourevo](https://github.com/nf-core/tumourevo)                                          |     No      |      0 |       62 |     No      |         [View](lint_results/pipeline-results/tumourevo_lint.md)         |       [View](lint_results/prints-help-results/tumourevo_help.txt)        |
+| :white_check_mark: [molkart](https://github.com/nf-core/molkart)                               |     No      |      0 |       61 |     Yes     |          [View](lint_results/pipeline-results/molkart_lint.md)          |        [View](lint_results/prints-help-results/molkart_help.txt)         |
 | :white_check_mark: [bacass](https://github.com/nf-core/bacass)                                 |     No      |      0 |       60 |     Yes     |          [View](lint_results/pipeline-results/bacass_lint.md)           |         [View](lint_results/prints-help-results/bacass_help.txt)         |
 | :white_check_mark: [hadge](https://github.com/nf-core/hadge)                                   |     No      |      0 |       57 |     Yes     |           [View](lint_results/pipeline-results/hadge_lint.md)           |         [View](lint_results/prints-help-results/hadge_help.txt)          |
-| :white_check_mark: [taxmarker](https://github.com/nf-core/taxmarker)                           |     No      |      0 |       56 |     Yes     |         [View](lint_results/pipeline-results/taxmarker_lint.md)         |       [View](lint_results/prints-help-results/taxmarker_help.txt)        |
 | :white_check_mark: [variantbenchmarking](https://github.com/nf-core/variantbenchmarking)       |     No      |      0 |       56 |     Yes     |    [View](lint_results/pipeline-results/variantbenchmarking_lint.md)    |  [View](lint_results/prints-help-results/variantbenchmarking_help.txt)   |
 | :white_check_mark: [atacseq](https://github.com/nf-core/atacseq)                               |     No      |      0 |       54 |     Yes     |          [View](lint_results/pipeline-results/atacseq_lint.md)          |        [View](lint_results/prints-help-results/atacseq_help.txt)         |
+| :white_check_mark: [pacvar](https://github.com/nf-core/pacvar)                                 |     No      |      0 |       51 |     Yes     |          [View](lint_results/pipeline-results/pacvar_lint.md)           |         [View](lint_results/prints-help-results/pacvar_help.txt)         |
 | :white_check_mark: [hic](https://github.com/nf-core/hic)                                       |     No      |      0 |       50 |     Yes     |            [View](lint_results/pipeline-results/hic_lint.md)            |          [View](lint_results/prints-help-results/hic_help.txt)           |
-| :white_check_mark: [pacvar](https://github.com/nf-core/pacvar)                                 |     No      |      0 |       49 |     Yes     |          [View](lint_results/pipeline-results/pacvar_lint.md)           |         [View](lint_results/prints-help-results/pacvar_help.txt)         |
 | :white_check_mark: [genomeassembler](https://github.com/nf-core/genomeassembler)               |     No      |      0 |       48 |     Yes     |      [View](lint_results/pipeline-results/genomeassembler_lint.md)      |    [View](lint_results/prints-help-results/genomeassembler_help.txt)     |
 | :white_check_mark: [airrflow](https://github.com/nf-core/airrflow)                             |     No      |      0 |       46 |     Yes     |         [View](lint_results/pipeline-results/airrflow_lint.md)          |        [View](lint_results/prints-help-results/airrflow_help.txt)        |
 | :x: [phaseimpute](https://github.com/nf-core/phaseimpute)                                      |     No      |      0 |       45 |     No      |        [View](lint_results/pipeline-results/phaseimpute_lint.md)        |      [View](lint_results/prints-help-results/phaseimpute_help.txt)       |
 | :x: [rnafusion](https://github.com/nf-core/rnafusion)                                          |     No      |      0 |       44 |     No      |         [View](lint_results/pipeline-results/rnafusion_lint.md)         |       [View](lint_results/prints-help-results/rnafusion_help.txt)        |
-| :white_check_mark: [molkart](https://github.com/nf-core/molkart)                               |     No      |      0 |       43 |     Yes     |          [View](lint_results/pipeline-results/molkart_lint.md)          |        [View](lint_results/prints-help-results/molkart_help.txt)         |
 | :white_check_mark: [smrnaseq](https://github.com/nf-core/smrnaseq)                             |     No      |      0 |       43 |     Yes     |         [View](lint_results/pipeline-results/smrnaseq_lint.md)          |        [View](lint_results/prints-help-results/smrnaseq_help.txt)        |
+| :white_check_mark: [taxmarker](https://github.com/nf-core/taxmarker)                           |     No      |      0 |       43 |     Yes     |         [View](lint_results/pipeline-results/taxmarker_lint.md)         |       [View](lint_results/prints-help-results/taxmarker_help.txt)        |
 | :white_check_mark: [genomeqc](https://github.com/nf-core/genomeqc)                             |     No      |      0 |       41 |     Yes     |         [View](lint_results/pipeline-results/genomeqc_lint.md)          |        [View](lint_results/prints-help-results/genomeqc_help.txt)        |
 | :white_check_mark: [proteinfold](https://github.com/nf-core/proteinfold)                       |     No      |      0 |       39 |     Yes     |        [View](lint_results/pipeline-results/proteinfold_lint.md)        |      [View](lint_results/prints-help-results/proteinfold_help.txt)       |
 | :white_check_mark: [rnavar](https://github.com/nf-core/rnavar)                                 |     No      |      0 |       39 |     Yes     |          [View](lint_results/pipeline-results/rnavar_lint.md)           |         [View](lint_results/prints-help-results/rnavar_help.txt)         |
@@ -163,7 +163,7 @@ The goal is for all nf-core pipelines to run without errors using strict syntax.
 | :white_check_mark: [proteinannotator](https://github.com/nf-core/proteinannotator)             |     No      |      0 |       12 |     Yes     |     [View](lint_results/pipeline-results/proteinannotator_lint.md)      |    [View](lint_results/prints-help-results/proteinannotator_help.txt)    |
 | :white_check_mark: [rangeland](https://github.com/nf-core/rangeland)                           |     No      |      0 |       12 |     Yes     |         [View](lint_results/pipeline-results/rangeland_lint.md)         |       [View](lint_results/prints-help-results/rangeland_help.txt)        |
 | :white_check_mark: [stableexpression](https://github.com/nf-core/stableexpression)             |     No      |      0 |       12 |     Yes     |     [View](lint_results/pipeline-results/stableexpression_lint.md)      |    [View](lint_results/prints-help-results/stableexpression_help.txt)    |
-| :white_check_mark: [moleculardynamics](https://github.com/nf-core/moleculardynamics)           |     No      |      0 |       10 |     Yes     |     [View](lint_results/pipeline-results/moleculardynamics_lint.md)     |   [View](lint_results/prints-help-results/moleculardynamics_help.txt)    |
+| :white_check_mark: [moleculardynamics](https://github.com/nf-core/moleculardynamics)           |     No      |      0 |       11 |     Yes     |     [View](lint_results/pipeline-results/moleculardynamics_lint.md)     |   [View](lint_results/prints-help-results/moleculardynamics_help.txt)    |
 | :white_check_mark: [stampseq](https://github.com/nf-core/stampseq)                             |     No      |      0 |       10 |     Yes     |         [View](lint_results/pipeline-results/stampseq_lint.md)          |        [View](lint_results/prints-help-results/stampseq_help.txt)        |
 | :white_check_mark: [nanostring](https://github.com/nf-core/nanostring)                         |     No      |      0 |        8 |     Yes     |        [View](lint_results/pipeline-results/nanostring_lint.md)         |       [View](lint_results/prints-help-results/nanostring_help.txt)       |
 | :white_check_mark: [cellpainting](https://github.com/nf-core/cellpainting)                     |     No      |      0 |        6 |     Yes     |       [View](lint_results/pipeline-results/cellpainting_lint.md)        |      [View](lint_results/prints-help-results/cellpainting_help.txt)      |
@@ -290,7 +290,7 @@ The status emoji next to each pipeline shows its migration state: :white_check_m
 | :x: [mhcquant](https://github.com/nf-core/mhcquant)                                   |     No      |   Yes (46)   |         [View](lint_results/workflow-outputs-results/mhcquant_outputs.md)          |
 | :x: [mitodetect](https://github.com/nf-core/mitodetect)                               |     No      |   Yes (2)    |        [View](lint_results/workflow-outputs-results/mitodetect_outputs.md)         |
 | :x: [mnaseseq](https://github.com/nf-core/mnaseseq)                                   |     No      |   Yes (26)   |         [View](lint_results/workflow-outputs-results/mnaseseq_outputs.md)          |
-| :x: [moleculardynamics](https://github.com/nf-core/moleculardynamics)                 |     No      |   Yes (11)   |     [View](lint_results/workflow-outputs-results/moleculardynamics_outputs.md)     |
+| :x: [moleculardynamics](https://github.com/nf-core/moleculardynamics)                 |     No      |   Yes (15)   |     [View](lint_results/workflow-outputs-results/moleculardynamics_outputs.md)     |
 | :x: [molkart](https://github.com/nf-core/molkart)                                     |     No      |   Yes (18)   |          [View](lint_results/workflow-outputs-results/molkart_outputs.md)          |
 | :x: [mspepid](https://github.com/nf-core/mspepid)                                     |     No      |   Yes (9)    |          [View](lint_results/workflow-outputs-results/mspepid_outputs.md)          |
 | :x: [multiplesequencealign](https://github.com/nf-core/multiplesequencealign)         |     No      |   Yes (17)   |   [View](lint_results/workflow-outputs-results/multiplesequencealign_outputs.md)   |
@@ -325,7 +325,7 @@ The status emoji next to each pipeline shows its migration state: :white_check_m
 | :x: [rnafusion](https://github.com/nf-core/rnafusion)                                 |     No      |   Yes (36)   |         [View](lint_results/workflow-outputs-results/rnafusion_outputs.md)         |
 | :x: [rnaseq](https://github.com/nf-core/rnaseq)                                       |     No      |  Yes (111)   |          [View](lint_results/workflow-outputs-results/rnaseq_outputs.md)           |
 | :x: [rnasplice](https://github.com/nf-core/rnasplice)                                 |     No      |   Yes (98)   |         [View](lint_results/workflow-outputs-results/rnasplice_outputs.md)         |
-| :x: [rnastructurome](https://github.com/nf-core/rnastructurome)                       |     No      |   Yes (54)   |      [View](lint_results/workflow-outputs-results/rnastructurome_outputs.md)       |
+| :x: [rnastructurome](https://github.com/nf-core/rnastructurome)                       |     No      |   Yes (55)   |      [View](lint_results/workflow-outputs-results/rnastructurome_outputs.md)       |
 | :x: [sammyseq](https://github.com/nf-core/sammyseq)                                   |     No      |   Yes (34)   |         [View](lint_results/workflow-outputs-results/sammyseq_outputs.md)          |
 | :x: [sangerseq](https://github.com/nf-core/sangerseq)                                 |     No      |   Yes (8)    |         [View](lint_results/workflow-outputs-results/sangerseq_outputs.md)         |
 | :x: [scdownstream](https://github.com/nf-core/scdownstream)                           |     No      |   Yes (86)   |       [View](lint_results/workflow-outputs-results/scdownstream_outputs.md)        |
@@ -338,7 +338,7 @@ The status emoji next to each pipeline shows its migration state: :white_check_m
 | :x: [spatialvi](https://github.com/nf-core/spatialvi)                                 |     No      |   Yes (4)    |         [View](lint_results/workflow-outputs-results/spatialvi_outputs.md)         |
 | :x: [spinningjenny](https://github.com/nf-core/spinningjenny)                         |     No      |   Yes (6)    |       [View](lint_results/workflow-outputs-results/spinningjenny_outputs.md)       |
 | :x: [stampseq](https://github.com/nf-core/stampseq)                                   |     No      |   Yes (26)   |         [View](lint_results/workflow-outputs-results/stampseq_outputs.md)          |
-| :x: [taxmarker](https://github.com/nf-core/taxmarker)                                 |     No      |   Yes (15)   |         [View](lint_results/workflow-outputs-results/taxmarker_outputs.md)         |
+| :x: [taxmarker](https://github.com/nf-core/taxmarker)                                 |     No      |   Yes (14)   |         [View](lint_results/workflow-outputs-results/taxmarker_outputs.md)         |
 | :x: [taxprofiler](https://github.com/nf-core/taxprofiler)                             |     No      |   Yes (90)   |        [View](lint_results/workflow-outputs-results/taxprofiler_outputs.md)        |
 | :x: [tbanalyzer](https://github.com/nf-core/tbanalyzer)                               |     No      |   Yes (2)    |        [View](lint_results/workflow-outputs-results/tbanalyzer_outputs.md)         |
 | :x: [tfactivity](https://github.com/nf-core/tfactivity)                               |     No      |   Yes (75)   |        [View](lint_results/workflow-outputs-results/tfactivity_outputs.md)         |
@@ -355,8 +355,8 @@ The status emoji next to each pipeline shows its migration state: :white_check_m
 
 ## Modules
 
-- **Total:** 0 parse errors, 0 errors, 1780 warnings across 2177 modules
-- **Zero errors:** 2177 modules (100.0%)
+- **Total:** 0 parse errors, 0 errors, 1781 warnings across 2178 modules
+- **Zero errors:** 2178 modules (100.0%)
 
 |                   Errors                   |                    Warnings                    |
 | :----------------------------------------: | :--------------------------------------------: |
@@ -368,14 +368,14 @@ The status emoji next to each pipeline shows its migration state: :white_check_m
 | Module | Parse Error | Errors | Warnings | Lint Output |
 | ------ | :---------: | -----: | -------: | :---------: |
 
-_Modules with zero errors are not shown above (2177 modules). They may still have warnings. See the [modules results directory](lint_results/module-results/) for all lint outputs._
+_Modules with zero errors are not shown above (2178 modules). They may still have warnings. See the [modules results directory](lint_results/module-results/) for all lint outputs._
 
 </details>
 
 ## Subworkflows
 
-- **Total:** 0 parse errors, 0 errors, 10 warnings across 129 subworkflows
-- **Zero errors:** 129 subworkflows (100.0%)
+- **Total:** 0 parse errors, 0 errors, 10 warnings across 130 subworkflows
+- **Zero errors:** 130 subworkflows (100.0%)
 
 |                     Errors                      |                      Warnings                       |
 | :---------------------------------------------: | :-------------------------------------------------: |
@@ -387,7 +387,7 @@ _Modules with zero errors are not shown above (2177 modules). They may still hav
 | Subworkflow | Parse Error | Errors | Warnings | Lint Output |
 | ----------- | :---------: | -----: | -------: | :---------: |
 
-_Subworkflows with zero errors are not shown above (129 subworkflows). They may still have warnings. See the [subworkflows results directory](lint_results/subworkflow-results/) for all lint outputs._
+_Subworkflows with zero errors are not shown above (130 subworkflows). They may still have warnings. See the [subworkflows results directory](lint_results/subworkflow-results/) for all lint outputs._
 
 </details>
 

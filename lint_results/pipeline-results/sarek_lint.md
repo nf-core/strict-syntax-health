@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-09T00:16:20.818180945Z
+- Generated: 2026-12-11T00:20:07.196334368Z
 - Nextflow version: 26.11.0-edge
 - Summary: 138 warnings
 
@@ -944,7 +944,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/vcftools/main.nf:84:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/vcftools/main.nf:85:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

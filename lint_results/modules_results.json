@@ -1,5 +1,5 @@
 {
-  "_repo_commit": "e9d938d57e8cdc95cbbe66234f91a2353312427f",
+  "_repo_commit": "30bab2371cec2d310a100082e69d002ab6f91108",
   "aardvark_compare": {
     "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/aardvark/compare",
     "errors": 0,
@@ -10862,6 +10862,12 @@
   },
   "seqtk_seq": {
     "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/seqtk/seq",
+    "errors": 0,
+    "warnings": 1,
+    "parse_error": false
+  },
+  "seqtk_size": {
+    "html_url": "https://github.com/nf-core/modules/tree/master/modules/nf-core/seqtk/size",
     "errors": 0,
     "warnings": 1,
     "parse_error": false

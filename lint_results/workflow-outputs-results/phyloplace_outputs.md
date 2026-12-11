@@ -1,6 +1,6 @@
 # Workflow outputs migration: phyloplace
 
-- Generated: 2026-12-08T00:14:41.648863+00:00
+- Generated: 2026-12-11T00:18:09.067985+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -14,4 +14,4 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 Found 5 `publishDir` references across 1 file that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/phyloplace/blob/a6240496a3f9b016f70af1112fe99c81e2982613/conf/modules.config#L15) — 5 references
+- [`conf/modules.config`](https://github.com/nf-core/phyloplace/blob/572ba53882656f3f3e3433372061676acf51e891/conf/modules.config#L15) — 5 references

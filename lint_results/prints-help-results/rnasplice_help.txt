@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-core-utils@0.7.0
-Launching `./main.nf` [jolly_fermat] revision: d30454b342
+Launching `./main.nf` [extravagant_solvay] revision: dc504dcd6b
 
 Parameter `input` is required but no value was provided
 

@@ -1,9 +1,9 @@
 $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 
- N E X T F L O W   ~  version 26.10.4
+ N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [cranky_magritte] revision: 789f81b74f
+Launching `./main.nf` [trusting_waddington] revision: 789f81b74f
 
 
 ------------------------------------------------------
@@ -12,7 +12,7 @@ Launching `./main.nf` [cranky_magritte] revision: 789f81b74f
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/rnastructurome 1.1.0
+  nf-core/rnastructurome 1.2.0dev
 ------------------------------------------------------
 Typical pipeline command:
 
@@ -52,7 +52,7 @@ before cutadapt.
 untreated/denatured controls. By default, a treated group with no exact match falls back to the 
 control whose `sample_group` shares the longest leading substring with it (see the usage docs). With 
 this set, unmatched treated groups proceed without an untreated control (scoring method 2 or 4). 
- 
+[default: false]  
 
 Read trimming options
   --cutadapt_adapter_5p                [string]  Global fallback 5' adapter sequence(s), comma-separated. If omitted and no per-sample adapter is 
@@ -95,21 +95,23 @@ mapping to more loci than this are discarded. Increase when studying repetitive 
   --bowtie2_dpad                       [integer]         Bowtie2 `--dpad` padding around DP table. [default: 15] 
   --bowtie2_rdg                        [string]          Bowtie2 `--rdg` read gap penalties as `open,extend`. [default: 5,3] 
   --bowtie2_rfg                        [string]          Bowtie2 `--rfg` reference gap penalties as `open,extend`. [default: 5,3] 
-  --bowtie2_softclip                   [boolean]         Enable Bowtie2 local alignment mode (`--local`). 
+  --bowtie2_softclip                   [boolean]         Enable Bowtie2 local alignment mode (`--local`). [default: false] 
   --bowtie2_ma                         [integer]         Bowtie2 `--ma` match bonus used with `--local`. [default: 2] 
   --bowtie2_dovetail                   [boolean]         Allow dovetailing mates (`--dovetail`). [default: true] 
   --markdup                            [boolean]         Run SAMtools markdup deduplication on non-UMI libraries. Off by default: position-based duplicate 
 removal is not valid for chemical-probing libraries without UMIs, where reads sharing a 5' start are 
 independent RT events rather than PCR duplicates. UMI libraries are always deduplicated via 
-UMI-tools.  
+UMI-tools. [default: false]  
   --star_map_sjdb_overhang             [integer]         STAR `--sjdbOverhang` for MaP alignment. Ideally `readLength - 1`; default 200 suits 201 bp reads. 
 [default: 200]  
 
 RNAframework options
-  --rfcount_img                        [boolean]          Deprecated: rf-count plot generation (`-g`) is always enabled. [default: false] 
-  --rfcount_strandedness               [string]           Library strandedness fallback for rf-count-genome when RSeQC inference is unavailable (e.g. 
-viral/bacterial references without a usable BED annotation).  (accepted: unstranded, first, 
-second) [default: unstranded]  
+  --rfcount_img                        [boolean]          Generate per-transcript coverage plots with R in rf-count (`-g`). Off by default, as they are slow 
+on large transcriptomes. [default: false]  
+  --rfcount_strandedness               [string]           Library strandedness on the genome route (rf-count-genome, and the MaP sense-strand filter on the 
+default route). 'auto' uses RSeQC infer_experiment per sample, or unstranded where it cannot run; 
+'first' (read 2 sense), 'second' (read 1 sense) or 'unstranded' override the inferred value for 
+every sample.  (accepted: auto, unstranded, first, second) [default: auto]  
   --rfcount_genome_map_quality         [integer]          Minimum MAPQ score for rf-count-genome (`--map-quality`). Useful for filtering multi-mappers; 0 
 keeps all alignments. [default: 0]  
   --rfcount_genome_block_size          [integer]          Block size for per-chromosome memory allocation in rf-count-genome (`-bs`); increase for large 
@@ -133,8 +135,8 @@ II Intron RT (e.g. TGIRT), off for M-MLV; leave unset to use the auto default.
   --rfcount_primary_only               [boolean]          Use only primary alignments in rf-count (`--primary-only`). [default: false] 
   --rfcount_discard_clipped_reads      [boolean]          Discard reads with excessive 5' or 3' end clipping in rf-count / rf-count-genome 
 (`--discard-clipped-reads`). [default: false]  
-  --rfcount_map_max_coverage           [integer]          In mutation mode (`-m`), downsample each transcript above this coverage in rf-count 
-(`--max-coverage`). Unset means off. Ignored with `--count_genome true`.  
+  --rfcount_map_max_coverage           [integer]          In mutation mode (`-m`), downsample reads in rf-count (`--max-coverage`) towards this mean coverage. 
+Unset means off; leave it unset for small RNAs. Ignored with `--count_genome true`.  
   --rfcount_paired_only                [boolean]          For paired-end samples, use only reads with both mates mapped (`--paired-only`). [default: 
 false]  
   --rfcount_properly_paired            [boolean]          For paired-end samples, use only properly paired reads (`--properly-paired`). [default: false] 
@@ -161,9 +163,9 @@ unset to use the auto default.
 is passed to `--norm-window`); set to `false` or `0` to explicitly disable even for DMS (which 
 enables it by default). Leave unset to use the per-method default.  
   --rfnorm_norm_independent            [boolean]          Normalize each reactive base independently (`--norm-independent`). [default: false] 
-  --four_base_dms                      [boolean]          Four-base DMS analysis (Mitchell et al., 2023) for DMS-MaP samples at pH >= 8: rf-count keeps only 
-G->C/G->T mutations on G and drops indels (`-om H2N,G2Y -ncl`), and rf-norm normalises each base 
-separately over the whole transcript (`-4d`). [default: true]  
+  --skip_four_base_dms                 [boolean]          Skip four-base DMS analysis (Mitchell et al., 2023) for DMS-MaP samples at pH >= 8. By default 
+rf-count keeps only G->C/G->T mutations on G (`-om H2N,G2Y -ncl`) and rf-norm normalises each base 
+separately (`-4d`). [default: false]  
   --rfnorm_use_normfactor              [boolean]          Cross-experiment normalization via rf-normfactor (one factor set per reference, fed to rf-norm via 
 `-nf`), putting reactivities on a common scale. Leave unset for auto (enabled only for a reference 
 with more than one treated sample to cross-normalise); set `true` to force on, `false` to force off 
@@ -188,9 +190,11 @@ default.
   --rfnorm_prefilter_min_coverage      [integer]          `--count_genome true` only: after rf-rctools extract, keep transcripts with at least one position at 
 this coverage or higher before rf-norm. Set to 0 to keep the full annotation RC. [default: 1] 
  
-  --rfnorm_img                         [boolean]          Deprecated: rf-norm plot generation (`--img`) is always enabled. [default: false] 
+  --rfnorm_img                         [boolean]          Generate per-transcript reactivity plots with R in rf-norm (`--img`). Off by default, as they are 
+slow on large transcriptomes. [default: false]  
   --rffold_img                         [boolean]          Generate ViennaRNA RNAplot structure diagrams via rf-fold (`-g`). Disabled by default; slow on large 
-transcriptomes. Use `--r2dt` for template-based diagrams instead. [default: false]  
+transcriptomes. R2DT template-based diagrams are drawn unless `--skip_r2dt` is set. [default: 
+false]  
   --jackknife_reference                [string]           Path to a reference `.db` structure file for rf-jackknife normalisation assessment. When provided, 
 rf-jackknife runs between rf-norm and rf-fold and the output CSV reports optimal slope/intercept 
 values. When omitted, rf-fold runs directly using whatever slope/intercept params are set.  
@@ -199,20 +203,23 @@ values. When omitted, rf-fold runs directly using whatever slope/intercept param
  
   --rfjackknife_slope_step             [number]           Step size for slope grid search in rf-jackknife (`-ss`). [default: 0.2] 
   --rfjackknife_intercept_step         [number]           Step size for intercept grid search in rf-jackknife (`-is`). [default: 0.2] 
-  --rfjackknife_mfmi                   [boolean]          Use modified FMI (Lan et al. 2022) instead of standard FMI in rf-jackknife (`-m`). [default: 
-true]  
-  --rfjackknife_relaxed                [boolean]          Use relaxed FMI criteria (Deigan et al. 2009) in rf-jackknife (`-x`). [default: true] 
-  --rfjackknife_keep_lonelypairs       [boolean]          Retain lonely base-pairs (1 bp helices) in the reference structure before comparison (`-kl`). 
-[default: true]  
+  --rfjackknife_standard_fmi           [boolean]          Use the standard FMI in rf-jackknife instead of the modified FMI (Lan et al. 2022; `-m`), which is 
+used by default. [default: false]  
+  --rfjackknife_strict_fmi             [boolean]          Use strict FMI criteria in rf-jackknife instead of the relaxed criteria (Deigan et al. 2009; `-x`), 
+which are used by default. [default: false]  
+  --rfjackknife_drop_lonelypairs       [boolean]          Drop lonely base-pairs (1 bp helices) from the reference structure before comparison in 
+rf-jackknife. By default they are kept (`-kl`). [default: false]  
   --rfjackknife_keep_pseudoknots       [boolean]          Retain pseudoknotted base-pairs in the reference structure during FMI comparison (`-kp`). Disabled 
 by default because rf-fold cannot predict pseudoknots, so including them systematically lowers FMI. 
+[default: false]  
+  --rfjackknife_only_common            [boolean]          Only use transcripts present across all replicates in rf-jackknife (`-oc`). [default: false] 
  
-  --rfjackknife_only_common            [boolean]          Only use transcripts present across all replicates in rf-jackknife (`-oc`). 
-  --rfjackknife_img                    [boolean]          Generate R heatmap of grid-search results in rf-jackknife (`-g`). 
+  --rfjackknife_img                    [boolean]          Generate R heatmap of grid-search results in rf-jackknife (`-g`). [default: false] 
   --rfjackknife_rf_fold_params         [string]           Additional rf-fold parameters passed inside rf-jackknife (`-rp`), e.g. `-md 500`. [default: -md 
 600]  
-  --rfjackknife_pool_all               [boolean]          Pool XMLs from all sample groups into a single rf-jackknife run (output: `jackknife/all_groups/`) 
-instead of running one jackknife per group. Default: true. [default: true]  
+  --skip_rfjackknife_pool_all          [boolean]          Run one rf-jackknife per sample group (output: `jackknife/<group>_jackknife/`) instead of pooling 
+the XMLs of all sample groups into a single run (`jackknife/all_groups_jackknife/`). Only the pooled 
+run sets the rf-fold slope and intercept. [default: false]  
   --stop_after_jackknife               [boolean]          Stop the pipeline after rf-jackknife completes, skipping rf-fold, structure visualisation, browser 
 track generation, and RDAT output. Useful for calibration runs where you only want jackknife 
 statistics. [default: false]  
@@ -227,10 +234,12 @@ chromosome) is scored against a matching windowed XML instead of the diluted ful
 `structure_id` must match an entry in `--rfeval_reference`.  
   --rfeval_reactivity_cutoff           [number]           Cutoff for classifying a base as highly-reactive in rf-eval unpaired-coefficient calculation (`-c`). 
 [default: 0.7]  
-  --rfeval_ignore_terminal             [boolean]          Exclude terminal base-pairs from rf-eval calculations (`-it`). [default: true] 
+  --rfeval_include_terminal            [boolean]          Include terminal base-pairs in rf-eval calculations. By default they are excluded (`-it`). 
+[default: false]  
   --rfeval_terminal_as_unpaired        [boolean]          Treat terminal base-pairs as unpaired in rf-eval (`-tu`). [default: false] 
-  --rfeval_keep_pseudoknots            [boolean]          Retain pseudoknotted base-pairs in rf-eval (`-kp`). [default: true] 
-  --rfeval_keep_lonelypairs            [boolean]          Retain lonely/isolated base-pairs in rf-eval (`-kl`). [default: true] 
+  --rfeval_drop_pseudoknots            [boolean]          Drop pseudoknotted base-pairs in rf-eval. By default they are kept (`-kp`). [default: false] 
+ 
+  --rfeval_drop_lonelypairs            [boolean]          Drop lonely base-pairs in rf-eval. By default they are kept (`-kl`). [default: false] 
   --rfeval_img                         [boolean]          Generate R metric plots in rf-eval (`-g`). [default: false] 
   --structextract                      [boolean]          Run rf-structextract after rf-fold to extract high-confidence, low-reactivity / low-Shannon 
 structural motifs from the folded structures. [default: false]  
@@ -264,11 +273,11 @@ chance (`-ee`). [default: false]
  
   --structextract_dinucl_shuffle       [boolean]          rf-structextract preserves dinucleotide frequencies when shuffling for energy evaluation (`-ds`). 
 [default: false]  
-  --structextract_plot                 [boolean]          Render an SVG diagram per extracted rf-structextract motif via ViennaRNA RNAplot. [default: 
-true]  
-  --correlate_replicates               [boolean]          Run rf-correlate to compute pairwise reactivity-profile correlations between replicates of each 
-sample group (a replicate-reproducibility QC surfaced in MultiQC). Only runs for sample groups with 
-more than one replicate; a no-op otherwise. [default: true]  
+  --skip_structextract_plot            [boolean]          Skip the SVG diagram drawn with ViennaRNA RNAplot for each extracted rf-structextract motif. 
+[default: false]  
+  --skip_correlate_replicates          [boolean]          Skip rf-correlate, which by default computes pairwise reactivity-profile correlations between the 
+replicates of each sample group (when it has more than one) and reports them in MultiQC. 
+[default: false]  
   --rfcorrelate_cap_react              [number]           Cap reactivities to this value before Pearson correlation in rf-correlate (`--cap-react`). Not 
 applied to the Spearman run, which is rank-based. [default: 1.5]  
   --correlate_min_values               [number]           rf-correlate minimum number of values to calculate a correlation (`-m`); a value between 0 and 1 is 
@@ -286,28 +295,30 @@ the whole transcript instead. [default: 1000]
   --rffold_vienna_constrained          [boolean]          Use ViennaRNA hard constraints with rf-fold (`-hc`). [default: false] 
   --rffold_vienna_max_bp_span          [integer]          Maximal base-pair span for ViennaRNA in rf-fold (`-md`). [default: 600] 
   --rffold_only_common                 [integer]          Only fold transcripts covered in at least this number of XML experiments (`-oc`). 
-  --rffold_use_alifold                 [boolean]          Fold a group's replicates together with RNAalifold, constrained by all their reactivity profiles at 
-once, instead of folding each with RNAfold and aggregating base pairs (`-ua`). Applies only to 
-groups with more than one replicate. [default: true]  
+  --skip_rffold_alifold                [boolean]          Fold each replicate on its own instead of folding a group's replicates together with RNAalifold, 
+constrained by all their reactivity profiles (`-ua`). Single-replicate groups always use RNAfold. 
+[default: false]  
   --rffold_fold_constraint_file        [string]           Constraint file for allowed base-pairing positions (`-c`). 
-  --rffold_dotplot                     [boolean]          Generate dot plots from rf-fold (`-dp`). [default: true] 
-  --rffold_shannon_entropy             [boolean]          Compute and report Shannon entropy in rf-fold (`-sh`). [default: true] 
+  --skip_rffold_dotplot                [boolean]          Skip rf-fold's partition-function dot plots (`-dp`) and the base-pair probability outputs made from 
+them. [default: false]  
+  --skip_rffold_shannon_entropy        [boolean]          Skip rf-fold's per-position Shannon entropy (`-sh`) and the Shannon entropy tracks. [default: 
+false]  
   --rffold_slope                       [number]           Slope for reactivity-to-folding-constraint conversion in rf-fold (`-sl`). Auto by `chemical`: DMS 
-4.6, NAI 2.2, 2A3 1, other/unset 1.8. Overridden by jackknife calibration when available.  
+3.0, NAI 2.2, 2A3 1, other/unset 1.8. Overridden by jackknife calibration when available.  
   --rffold_intercept                   [number]           Intercept for reactivity-to-folding-constraint conversion in rf-fold (`-in`). Auto by `chemical`: 
-DMS -2, NAI -0.8, 2A3 -0.4, other/unset -0.6. Overridden by jackknife calibration when available. 
+DMS -0.6, NAI -0.6, 2A3 -0.4, other/unset -0.6. Overridden by jackknife calibration when available. 
  
   --rffold_vienna_rnaplot              [string]           Path to ViennaRNA `RNAplot` binary for the ViennaRNA and rf-structextract SVG structure plots. 
 [default: RNAplot]  
-  --r2dt                               [boolean]          Generate template-based 2D RNA structure diagrams using R2DT, coloured by normalised 
-SHAPE/chemical-probing reactivity. [default: true]  
+  --skip_r2dt                          [boolean]          Skip the template-based 2D structure diagrams drawn with R2DT and coloured by normalised reactivity; 
+ViennaRNA RNAplot diagrams are still drawn. [default: false]  
   --r2dt_templatable_biotypes          [string]           Comma-separated GTF biotypes sent to R2DT. R2DT only has templates for structured ncRNA classes; 
 transcripts of other biotypes (mRNA, lncRNA, ...) are excluded so R2DT never force-fits them to the 
 wrong template, and are drawn by ViennaRNA instead. Matched case-insensitively against 
 transcript/gene biotype. [default: 
 rRNA,Mt_rRNA,tRNA,Mt_tRNA,snoRNA,scaRNA,snRNA,SRP_RNA,RNase_P_RNA,RNase_MRP_RNA,tmRNA]  
-  --rfwiggle_report_zeroes             [boolean]          Report positions with zero reactivity in the WIG/BigWig output (`-z`). Enabled by default so genome 
-browsers receive complete tracks without gaps. [default: true]  
+  --rfwiggle_skip_zeroes               [boolean]          Leave bases without coverage out of the WIG/BigWig tracks. By default they are reported as 0 (`-z`), 
+so genome browsers draw a continuous track. [default: false]  
   --rfwiggle_keep_bases                [string]           Restrict WIG output to specific bases using an IUPAC code or combination (e.g. `AC` for DMS probing) 
 (`-kb`). Default: all bases (`N`).  
   --rnaframework_r_path                [string]           Path to R executable used by rf-count, rf-norm, and rf-fold plotting. [default: /usr/bin/R] 
@@ -323,7 +334,7 @@ Generic options
   --help_full                          [boolean]         Display the full detailed help message. 
   --show_hidden                        [boolean]         Display hidden parameters in the help message (only works when --help or --help_full are provided). 
  
- !! Hiding 23 param(s), use the `--showHidden` parameter to show them !!
+ !! Hiding 21 param(s), use the `--showHidden` parameter to show them !!
 ------------------------------------------------------
 
 * The nf-core framework
