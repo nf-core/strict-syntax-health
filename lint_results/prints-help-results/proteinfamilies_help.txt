@@ -1,9 +1,9 @@
 $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 
- N E X T F L O W   ~  version 26.10.5
+ N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [lonely_hirsch] revision: 12d950a8a0
+Launching `./main.nf` [kickass_roentgen] revision: 12d950a8a0
 
 
 ------------------------------------------------------

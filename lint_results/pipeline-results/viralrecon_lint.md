@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-04T00:20:50.006148262Z
+- Generated: 2026-12-12T00:19:08.292532914Z
 - Nextflow version: 26.11.0-edge
-- Summary: 82 warnings
+- Summary: 91 warnings
 
 ## :warning: Warnings
 
@@ -139,14 +139,14 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/abacas/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/abacas/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
       ^^^^
   ```
 
-- Warning: `modules/nf-core/artic/aligntrim/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/artic/aligntrim/main.nf:31:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -265,7 +265,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/bowtie2/align/main.nf:29:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/bowtie2/align/main.nf:32:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -433,14 +433,14 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/nextclade/datasetget/main.nf:19:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/nextclade/datasetget/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
       ^^^^
   ```
 
-- Warning: `modules/nf-core/nextclade/run/main.nf:27:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/nextclade/run/main.nf:30:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -468,7 +468,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/picard/markduplicates/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/picard/markduplicates/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -503,35 +503,35 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/samtools/flagstat/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/samtools/flagstat/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
       ^^^^
   ```
 
-- Warning: `modules/nf-core/samtools/idxstats/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/samtools/idxstats/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
       ^^^^
   ```
 
-- Warning: `modules/nf-core/samtools/index/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/samtools/index/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
       ^^^^
   ```
 
-- Warning: `modules/nf-core/samtools/sort/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/samtools/sort/main.nf:25:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
       ^^^^
   ```
 
-- Warning: `modules/nf-core/samtools/stats/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/samtools/stats/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -573,9 +573,72 @@
       ^^^^
   ```
 
-- Warning: `workflows/viralrecon.nf:104:5`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/nf-core/utils_nfschema_plugin/main.nf:15:5`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+      input_workflow      // workflow: the workflow object used by nf-schema to get metadata from the workflow
+      ^^^^^^^^^^^^^^
+  ```
+
+- Warning: `workflows/viralrecon.nf:107:5`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
       outdir
       ^^^^^^
+  ```
+
+- Warning: `workflows/viralrecon.nf:319:27`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+                  .filter { meta, _reads, _json, pass -> pass }
+                            ^^^^
+  ```
+
+- Warning: `workflows/viralrecon.nf:326:27`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+                  .filter { meta, _reads, _json, pass -> !pass }
+                            ^^^^
+  ```
+
+- Warning: `workflows/viralrecon.nf:418:35`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+                          .filter { meta, mapped, min_mapped_reads, pass -> !pass }
+                                    ^^^^
+  ```
+
+- Warning: `workflows/viralrecon.nf:418:41`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+                          .filter { meta, mapped, min_mapped_reads, pass -> !pass }
+                                          ^^^^^^
+  ```
+
+- Warning: `workflows/viralrecon.nf:418:49`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+                          .filter { meta, mapped, min_mapped_reads, pass -> !pass }
+                                                  ^^^^^^^^^^^^^^^^
+  ```
+
+- Warning: `workflows/viralrecon.nf:1163:27`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+                  .filter { meta, mapped_reads, min_mapped_reads, pass -> !pass }
+                            ^^^^
+  ```
+
+- Warning: `workflows/viralrecon.nf:1163:33`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+                  .filter { meta, mapped_reads, min_mapped_reads, pass -> !pass }
+                                  ^^^^^^^^^^^^
+  ```
+
+- Warning: `workflows/viralrecon.nf:1163:47`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+                  .filter { meta, mapped_reads, min_mapped_reads, pass -> !pass }
+                                                ^^^^^^^^^^^^^^^^
   ```

@@ -1,24 +1,10 @@
 # Nextflow lint results
 
-- Generated: 2026-12-11T00:20:38.387421227Z
+- Generated: 2026-12-12T00:18:47.594119973Z
 - Nextflow version: 26.11.0-edge
-- Summary: 43 warnings
+- Summary: 39 warnings
 
 ## :warning: Warnings
-
-- Warning: `modules/local/checkaligned/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
-
-  ```nextflow
-      when:
-      ^^^^
-  ```
-
-- Warning: `modules/local/checknameconsistency/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
-
-  ```nextflow
-      when:
-      ^^^^
-  ```
 
 - Warning: `modules/local/clusterselect/main.nf:19:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
@@ -42,6 +28,13 @@
   ```
 
 - Warning: `modules/local/gtdbweighttranslate/main.nf:19:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/prepareinput/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -76,13 +69,6 @@
       ^^^^
   ```
 
-- Warning: `modules/local/resolvetaxonomy/main.nf:26:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
-
-  ```nextflow
-      when:
-      ^^^^
-  ```
-
 - Warning: `modules/local/sativaepang/looplace/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
@@ -98,13 +84,6 @@
   ```
 
 - Warning: `modules/local/sativaepang/lootasks/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
-
-  ```nextflow
-      when:
-      ^^^^
-  ```
-
-- Warning: `modules/local/sativaepang/mergefolds/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -147,13 +126,6 @@
   ```
 
 - Warning: `modules/local/weightfilter/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
-
-  ```nextflow
-      when:
-      ^^^^
-  ```
-
-- Warning: `modules/nf-core/emboss/seqret/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
@@ -244,21 +216,21 @@
       ^^^^
   ```
 
-- Warning: `subworkflows/local/ensure_aligned/main.nf:95:37`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/ensure_aligned/main.nf:107:37`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               .map { [ [ id: 'hmm' ], it ] }
                                       ^^
   ```
 
-- Warning: `subworkflows/local/sativa/main.nf:78:34`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/sativa/main.nf:77:34`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ch_reference_input.map { meta, _alignment, _taxonomy, _taxcode, reftree, _refmodel -> reftree },
                                    ^^^^
   ```
 
-- Warning: `subworkflows/local/sativa/main.nf:79:34`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `subworkflows/local/sativa/main.nf:78:34`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
           ch_reference_input.map { meta, _alignment, _taxonomy, _taxcode, _reftree, refmodel -> refmodel }

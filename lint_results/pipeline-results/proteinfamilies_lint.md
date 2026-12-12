@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-11-13T00:16:38.159293822Z
-- Nextflow version: 26.10.5
-- Summary: 38 warnings
+- Generated: 2026-12-12T00:16:50.926177204Z
+- Nextflow version: 26.11.0-edge
+- Summary: 39 warnings
 
 ## :warning: Warnings
 
@@ -49,6 +49,13 @@
   ```
 
 - Warning: `modules/local/filter_recruited/main.nf:19:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/local/generation_stats/main.nf:18:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

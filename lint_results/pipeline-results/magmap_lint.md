@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-11T00:16:58.765113422Z
+- Generated: 2026-12-12T00:16:09.294016276Z
 - Nextflow version: 26.11.0-edge
 - Summary: 65 warnings
 
@@ -370,28 +370,28 @@
       ^^^^
   ```
 
-- Warning: `subworkflows/local/sourmash/main.nf:131:44`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/sourmash/main.nf:123:44`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                               .splitText() { it.trim() }
                                              ^^
   ```
 
-- Warning: `subworkflows/local/sourmash/main.nf:132:39`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/sourmash/main.nf:124:39`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                               .filter { it }
                                         ^^
   ```
 
-- Warning: `subworkflows/local/sourmash/main.nf:141:44`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/sourmash/main.nf:133:44`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                               .splitText() { it.trim() }
                                              ^^
   ```
 
-- Warning: `subworkflows/local/sourmash/main.nf:142:39`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/sourmash/main.nf:134:39`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                               .filter { it }

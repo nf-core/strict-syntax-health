@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [trusting_waddington] revision: 789f81b74f
+Launching `./main.nf` [zen_pareto] revision: 789f81b74f
 
 
 ------------------------------------------------------
@@ -12,7 +12,7 @@ Launching `./main.nf` [trusting_waddington] revision: 789f81b74f
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/rnastructurome 1.2.0dev
+  nf-core/rnastructurome 1.2.0
 ------------------------------------------------------
 Typical pipeline command:
 
@@ -33,8 +33,12 @@ Reference genome options
   --gtf                                [string] Path to transcript annotation GTF file. 
   --ensembl_base_url                   [string] Ensembl FTP base URL used when auto-resolving transcript FASTA. [default: 
 https://ftp.ensembl.org/pub]  
-  --ensembl_release                    [string] Ensembl release for transcript FASTA auto-resolution (`current`, `latest`, or release number like 
-`114`). [default: current]  
+  --ensembl_release                    [string] Ensembl release for genome, annotation and transcript FASTA auto-resolution (`current`, `latest`, or 
+a release number like `114`). With `current`, organisms with a built-in pin use their pinned 
+genebuild instead; a release number turns the built-in pins off. [default: current]  
+  --ensembl_genome_pin_overrides       [object] Pin chosen organisms to another genebuild, keyed by Ensembl species name (`<assembly 
+accession>/<provider>/<YYYY_MM>`). Merged over the built-in pins, so only the organisms given 
+change; applies whatever `--ensembl_release` is. Set it in a `-params-file`.  
 
 Sample metadata options
   --sample_id                          [string]  Fallback sample ID for rows missing `sample_id`. 
@@ -323,6 +327,26 @@ so genome browsers draw a continuous track. [default: false]
 (`-kb`). Default: all bases (`N`).  
   --rnaframework_r_path                [string]           Path to R executable used by rf-count, rf-norm, and rf-fold plotting. [default: /usr/bin/R] 
 
+QC gate options
+  --qc_gate                            [string]  Run the QC gate and report each check (`warn`), also stop the run at the first failing check 
+(`stop`), or skip the checks (`off`).  (accepted: off, warn, stop) [default: warn]  
+  --qc_fastqc_quality_min_reads_pct    [number]  A post-trim FastQC per-base quality FAIL only counts if at least this % of reads reach its first 
+failing position; otherwise it warns. [default: 5.0]  
+  --qc_min_mapped_pct                  [number]  Minimum % of reads mapped per sample (samtools flagstat, after deduplication). [default: 60.0] 
+ 
+  --qc_min_mean_depth                  [number]  Minimum mean read depth over the reference, checked instead of mapped % for viral genomes (under 1 
+MB, at most 12 records) and with `--qc_gate_on_depth`. [default: 100]  
+  --qc_gate_on_depth                   [boolean] Check mean read depth instead of mapped % on every reference, for references that hold only part of 
+the library (for example ncRNA-only transcriptomes). [default: false]  
+  --qc_min_correlation                 [number]  Minimum pairwise replicate reactivity correlation (rf-correlate, Pearson and Spearman) per sample 
+group. [default: 0.5]  
+  --qc_max_untreated_base_spread       [number]  Largest spread, in percentage points, of the untreated sample's per-base mutation shares before the 
+check warns. [default: 15.0]  
+  --qc_min_treated_mutation_rate       [number]  Minimum % of treated alignments with a mutation (MaP) before the check warns; 0 turns this check 
+off. [default: 0]  
+  --qc_max_untreated_site_rate         [number]  The DMS signal check skips sites mutated in more than this fraction of untreated reads (modified 
+bases, SNPs). [default: 0.1]  
+
 Executor options
   --slurm_queue                        [string] SLURM partition / queue name passed via `--partition`. 
   --slurm_account                      [string] SLURM account / allocation passed via `--account`. 
@@ -334,7 +358,7 @@ Generic options
   --help_full                          [boolean]         Display the full detailed help message. 
   --show_hidden                        [boolean]         Display hidden parameters in the help message (only works when --help or --help_full are provided). 
  
- !! Hiding 21 param(s), use the `--showHidden` parameter to show them !!
+ !! Hiding 23 param(s), use the `--showHidden` parameter to show them !!
 ------------------------------------------------------
 
 * The nf-core framework

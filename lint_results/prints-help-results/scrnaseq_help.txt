@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-schema@2.8.0
-Launching `./main.nf` [tiny_kalman] revision: b292f28dc3
+Launching `./main.nf` [mighty_boyd] revision: b292f28dc3
 
 
 ------------------------------------------------------
@@ -37,8 +37,9 @@ cellranger, cellrangerarc, cellrangermulti) [default: simpleaf]
   --protocol                      [string] The protocol that was used to generate the single cell data, e.g. 10x Genomics v2 Chemistry.
 
  Can 
-be 'auto' (cellranger only), '10XV1', '10XV2', '10XV3', '10XV4', or any other protocol string that 
-will get directly passed the respective aligner. [default: auto]  
+be 'auto' (cellranger only), '10XV1', '10XV2', '10XV3', '10XV4', 'GEXSCOPE-V2' (STARsolo only), or 
+any other protocol string that will get directly passed the respective aligner. [default: auto] 
+ 
 
 Skip Tools
   --skip_multiqc                  [boolean] Skip MultiQC Report 

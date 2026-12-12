@@ -1,17 +1,16 @@
 # Workflow outputs migration: spatialvi
 
-- Generated: 2026-12-10T00:16:49.070018+00:00
-- Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
+- Generated: 2026-12-12T00:18:36.243421+00:00
+- Status: :white_check_mark: **pass** — uses only the new `output {}` syntax
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
 
-## Workflow `output {}` blocks
+## Workflow `output {}` block
 
-No top-level `output {}` block found. See the docs for how to add one:
-https://docs.seqera.io/nextflow/tutorials/workflow-outputs
+Found 1 top-level `output {}` block:
+
+- [`main.nf:269`](https://github.com/nf-core/spatialvi/blob/8413b77f45e9f9d9a00a30218a1ffa59ae243ad2/main.nf#L269)
 
 ## Legacy `publishDir` references
 
-Found 4 `publishDir` references across 1 file that should be migrated to the workflow `output {}` block:
-
-- [`conf/modules.config`](https://github.com/nf-core/spatialvi/blob/50ce522657ac5230b22950bf395e04755d1d6710/conf/modules.config#L23) — 4 references
+No `publishDir` references found. :tada:

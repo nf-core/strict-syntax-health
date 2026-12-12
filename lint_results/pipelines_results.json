@@ -38,7 +38,7 @@
   "ampliseq": {
     "full_name": "nf-core/ampliseq",
     "html_url": "https://github.com/nf-core/ampliseq",
-    "commit": "065e346db914bd26bc3c5d7035816eda389f8dd2",
+    "commit": "7c51c15bac5b866798af9bfe5b5c58ee8effa257",
     "errors": 0,
     "warnings": 67,
     "parse_error": false,
@@ -50,7 +50,7 @@
   "atacseq": {
     "full_name": "nf-core/atacseq",
     "html_url": "https://github.com/nf-core/atacseq",
-    "commit": "3db66a59fd47cf6623fdc33b7a1f633fcf61cf87",
+    "commit": "a84402f1a746e0475d89ba10c8aef07faa0dc0c4",
     "errors": 0,
     "warnings": 54,
     "parse_error": false,
@@ -158,7 +158,7 @@
   "chipseq": {
     "full_name": "nf-core/chipseq",
     "html_url": "https://github.com/nf-core/chipseq",
-    "commit": "fa365ecb616c651435211a39d9c4815468e9021f",
+    "commit": "2c8b2220f766bae4419716f5f1e3b6b5423e173f",
     "errors": 0,
     "warnings": 108,
     "parse_error": false,
@@ -218,7 +218,7 @@
   "createpanelrefs": {
     "full_name": "nf-core/createpanelrefs",
     "html_url": "https://github.com/nf-core/createpanelrefs",
-    "commit": "3d8b63e3b904fa21504ae96fc7a0f8051a5c3b62",
+    "commit": "4c05cfbbcec162be2261dd86018aace382850f2d",
     "errors": 0,
     "warnings": 26,
     "parse_error": false,
@@ -446,19 +446,19 @@
   "eager": {
     "full_name": "nf-core/eager",
     "html_url": "https://github.com/nf-core/eager",
-    "commit": "3b68f5ac223ab39465789e9a6b2ae4bae88f16aa",
+    "commit": "8932963a024160bec0efd39c2d570b6fee06229c",
     "errors": 0,
-    "warnings": 487,
+    "warnings": 425,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": false,
     "publishdir": true,
-    "publishdir_count": 115
+    "publishdir_count": 91
   },
   "epigenomesegmentation": {
     "full_name": "nf-core/epigenomesegmentation",
     "html_url": "https://github.com/nf-core/epigenomesegmentation",
-    "commit": "5227fd5ca30d0b6a89aa3c5743b4c5bea0798cc4",
+    "commit": "4c479ab7d458d19f9798848ebc70154661b87d79",
     "errors": 0,
     "warnings": 76,
     "parse_error": false,
@@ -518,7 +518,7 @@
   "fetchngs": {
     "full_name": "nf-core/fetchngs",
     "html_url": "https://github.com/nf-core/fetchngs",
-    "commit": "98a75e2a27088c28b64b9a4ce37d43ea4b6ac073",
+    "commit": "0a6cc7edd3a15a8defb2b74c61fab58a5b8d5ff8",
     "errors": 0,
     "warnings": 6,
     "parse_error": false,
@@ -806,7 +806,7 @@
   "magmap": {
     "full_name": "nf-core/magmap",
     "html_url": "https://github.com/nf-core/magmap",
-    "commit": "4450f98ba2744ff1ef4ce5fcb1f351ddc8d435b1",
+    "commit": "c28c3ce0e11cae58dc8dc6180857bc3106a83c58",
     "errors": 0,
     "warnings": 65,
     "parse_error": false,
@@ -878,7 +878,7 @@
   "metatdenovo": {
     "full_name": "nf-core/metatdenovo",
     "html_url": "https://github.com/nf-core/metatdenovo",
-    "commit": "ae92ad9f2031f78bee961e51509688c2fa2a1ae7",
+    "commit": "fdefffa0f001bce025fe9263a580887b63d75c57",
     "errors": 0,
     "warnings": 79,
     "parse_error": false,
@@ -1250,14 +1250,14 @@
   "proteinfamilies": {
     "full_name": "nf-core/proteinfamilies",
     "html_url": "https://github.com/nf-core/proteinfamilies",
-    "commit": "6645c6329868614bcf58b3ddad4526b2a152271e",
+    "commit": "0555548f27f4ddce0cbfaaa8a672bec9716341fe",
     "errors": 0,
-    "warnings": 38,
+    "warnings": 39,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": true,
     "publishdir": true,
-    "publishdir_count": 81
+    "publishdir_count": 82
   },
   "proteinfold": {
     "full_name": "nf-core/proteinfold",
@@ -1394,7 +1394,7 @@
   "riboseq": {
     "full_name": "nf-core/riboseq",
     "html_url": "https://github.com/nf-core/riboseq",
-    "commit": "5e283ea0805cac974ecbf9c767dcb472a3964b14",
+    "commit": "09d213c02d809c1266aefb9791a4a2c1b431b768",
     "errors": 0,
     "warnings": 89,
     "parse_error": false,
@@ -1454,19 +1454,19 @@
   "rnastructurome": {
     "full_name": "nf-core/rnastructurome",
     "html_url": "https://github.com/nf-core/rnastructurome",
-    "commit": "d0e0158c417046e14e6749ef8a9994da5894398e",
+    "commit": "5202c5699d986d7000fca2b9d6239747e86022dc",
     "errors": 0,
-    "warnings": 36,
+    "warnings": 37,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": false,
     "publishdir": true,
-    "publishdir_count": 55
+    "publishdir_count": 56
   },
   "rnavar": {
     "full_name": "nf-core/rnavar",
     "html_url": "https://github.com/nf-core/rnavar",
-    "commit": "0cf2e92e044a821f5d05e6d04955c0f802063d8d",
+    "commit": "6f9075158e0310668bd366fa0b091f7ce9d4807d",
     "errors": 0,
     "warnings": 39,
     "parse_error": false,
@@ -1538,7 +1538,7 @@
   "scrnaseq": {
     "full_name": "nf-core/scrnaseq",
     "html_url": "https://github.com/nf-core/scrnaseq",
-    "commit": "6613ce32d3d0a9bcae0e6c24c6ff637ab7e13d06",
+    "commit": "f76bd23dbf6e3bbcd93ac77a27d02b2bee6b22fc",
     "errors": 0,
     "warnings": 29,
     "parse_error": false,
@@ -1550,7 +1550,7 @@
   "seqinspector": {
     "full_name": "nf-core/seqinspector",
     "html_url": "https://github.com/nf-core/seqinspector",
-    "commit": "da71a2bc832e3ad81257b370b6b776eed5b5b715",
+    "commit": "77df1bec8728239bebce82b6128525762bdedda9",
     "errors": 0,
     "warnings": 28,
     "parse_error": false,
@@ -1622,14 +1622,14 @@
   "spatialvi": {
     "full_name": "nf-core/spatialvi",
     "html_url": "https://github.com/nf-core/spatialvi",
-    "commit": "50ce522657ac5230b22950bf395e04755d1d6710",
+    "commit": "8413b77f45e9f9d9a00a30218a1ffa59ae243ad2",
     "errors": 0,
     "warnings": 31,
     "parse_error": false,
     "prints_help": true,
-    "workflow_output": false,
-    "publishdir": true,
-    "publishdir_count": 4
+    "workflow_output": true,
+    "publishdir": false,
+    "publishdir_count": 0
   },
   "spinningjenny": {
     "full_name": "nf-core/spinningjenny",
@@ -1670,14 +1670,14 @@
   "taxmarker": {
     "full_name": "nf-core/taxmarker",
     "html_url": "https://github.com/nf-core/taxmarker",
-    "commit": "68c0bf2dcdd6d8889cf9c7782fc4f3b9cf022d5a",
+    "commit": "ccca24d317de25170ecf002c37771bb86fb6df5b",
     "errors": 0,
-    "warnings": 43,
+    "warnings": 39,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": false,
     "publishdir": true,
-    "publishdir_count": 14
+    "publishdir_count": 12
   },
   "taxprofiler": {
     "full_name": "nf-core/taxprofiler",
@@ -1802,9 +1802,9 @@
   "viralrecon": {
     "full_name": "nf-core/viralrecon",
     "html_url": "https://github.com/nf-core/viralrecon",
-    "commit": "d28df23bd96f790372b60b269c395035a6e4be0a",
+    "commit": "3f91f4e54c5614edf0b0c8441dc42417228c19bf",
     "errors": 0,
-    "warnings": 82,
+    "warnings": 91,
     "parse_error": false,
     "prints_help": true,
     "workflow_output": false,

@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [furious_bose] revision: 765293ef68
+Launching `./main.nf` [tender_albattani] revision: a4d4e2938a
 
 
 ------------------------------------------------------
@@ -14,6 +14,7 @@ Launching `./main.nf` [furious_bose] revision: 765293ef68
                                         `._,._,'
   nf-core/viralrecon 3.1.0dev
 ------------------------------------------------------
+
 Typical pipeline command:
 
   nextflow run nf-core/viralrecon -profile <docker/singularity/.../institute> --input samplesheet.csv --outdir <OUTDIR>
@@ -38,12 +39,12 @@ Reference genome options
   --gff                                           Full path to GFF annotation file. 
   --additional_annotation        [string]         Full path to additional annotation file in GTF or GFF format. 
   --bowtie2_index                [string]         Path to directory or tar.gz archive for pre-built Bowtie2 index. 
-  --primer_bed                   [string]         If the '--protocol amplicon' parameter is provided then iVar is used, when working with Illumina 
-data, to trim primer sequences after read alignment and before variant calling. This BED file will 
-also be used by ARTIC minion for the same purpose (if using --mapper_nanopore artic), in the case of 
-Nanopore data.  
-  --primer_fasta                 [string]         If the '--protocol amplicon' parameter is provided then Cutadapt is used to trim primer sequences 
-from FastQ files before de novo assembly.  
+  --primer_bed                   [string]         When --trim_primers true, iVar uses this BED file to trim primer sequences after Illumina read 
+alignment and before variant calling. For Nanopore data, this BED file is used by ARTIC minion 
+(--mapper_nanopore artic) and by ARTIC align_trim when primer trimming is enabled in the minimap2 
+workflow (--mapper_nanopore minimap2).  
+  --primer_fasta                 [string]         When --trim_primers true, Cutadapt trims primer sequences from Illumina FASTQ files before de novo 
+assembly.  
   --primer_set                   [string]         The primer set to be used for the data analysis. 
   --primer_set_version           [number, string] Version of the primer set e.g. '--primer_set artic --primer_set_version 3' or '--primer_set_version 
 5.3.2'.  
@@ -109,27 +110,27 @@ true]
   --skip_fastqc                  [boolean] Skip FastQC. 
   --skip_kraken2                 [boolean] Skip Kraken2 process for removing host classified reads. 
   --skip_fastp                   [boolean] Skip the initial read trimming step peformed by fastp. 
-  --skip_cutadapt                [boolean] Skip the amplicon trimming step with Cutadapt when using --protocol amplicon. 
+  --skip_cutadapt                [boolean] Skip primer trimming with Cutadapt before de novo assembly when --trim_primers true. 
 
 Illumina variant calling options
-  --variant_caller               [string]  Specify which variant calling algorithm you would like to use. Available options are 'ivar' (default 
-for '--protocol amplicon') and 'bcftools' (default for '--protocol metagenomic').  (accepted: 
-ivar, bcftools)  
-  --consensus_caller             [string]  Specify which consensus calling algorithm you would like to use. Available options are 'bcftools' 
+  --variant_caller               [string]        Specify which variant calling algorithm to use: 'ivar' or 'bcftools'. When unspecified, the workflow 
+selects 'ivar' if --trim_primers true, otherwise 'bcftools'.  (accepted: ivar, bcftools)  
+  --consensus_caller             [string]        Specify which consensus calling algorithm you would like to use. Available options are 'bcftools' 
 and 'ivar' (default: 'bcftools').  (accepted: ivar, bcftools) [default: bcftools]  
-  --min_mapped_reads             [integer] Minimum number of mapped reads below which samples are removed from further processing. Some 
-downstream steps in the pipeline will fail if this threshold is too low. [default: 1000]  
-  --min_depth_variants           [integer] Minimum depth of coverage required to call a variant. Used in the ivar variants subworkflow in the 
+  --min_mapped_reads             [integer, null] Minimum number of mapped reads below which samples are removed from further processing. If unset, an 
+estimate is calculated per sample from the reference length, mean read length, and minimum consensus 
+depth.  
+  --min_depth_variants           [integer]       Minimum depth of coverage required to call a variant. Used in the ivar variants subworkflow in the 
 ivar variants module for the '-m' flag and in the bcftools variants subworkflow in the bcftools 
 mpileup module to filter out variants with depth less than the specified value. [default: 10] 
  
-  --min_depth_consensus          [integer] Minimum depth of coverage required to call a base in the consensus sequence. Used by the ivar 
+  --min_depth_consensus          [integer]       Minimum depth of coverage required to call a base in the consensus sequence. Used by the ivar 
 consensus subworkflow in the ivar consensus module with the '-m' flag and in the bcftools consensus 
 subworkflow in the make bed mask module for samtools mpileup to mask bases with depth less than the 
 specified value. [default: 10]  
-  --min_allele_freq_variants     [number]  Minimum allele frequency required to call a variant. Used in the ivar variants subworkflow in the 
+  --min_allele_freq_variants     [number]        Minimum allele frequency required to call a variant. Used in the ivar variants subworkflow in the 
 ivar variants module for the '-t' flag. [default: 0.25]  
-  --min_allele_freq_consensus    [number]  Minimum allele frequency threshold used for consensus sequence generation with both iVar and 
+  --min_allele_freq_consensus    [number]        Minimum allele frequency threshold used for consensus sequence generation with both iVar and 
 BCFtools. However, these tools handle the minimum allele frequency threshold differently when 
 determining which bases or variants are incorporated into the consensus sequence. This threshold is 
 used in the ivar consensus subworkflow in the ivar consensus module with the '-t' flag: a base that 
@@ -140,20 +141,21 @@ filter out variants with allele frequency less than the specified value. Careful
 documentation of both tools before setting this parameter, as the same threshold value may lead to 
 different consensus calling behaviour depending on the software used. The default value is intended 
 for use with BCFtools and may not be appropriate for iVar. [default: 0.75]  
-  --ivar_trim_noprimer           [boolean] This option unsets the '-e' parameter in 'ivar trim' to discard reads without primers. 
-  --ivar_trim_offset             [integer] This option sets the '-x' parameter in 'ivar trim' so that reads that occur at the specified offset 
+  --ivar_trim_noprimer           [boolean]       This option unsets the '-e' parameter in 'ivar trim' to discard reads without primers. 
+  --ivar_trim_offset             [integer]       This option sets the '-x' parameter in 'ivar trim' so that reads that occur at the specified offset 
 positions relative to primer positions will also be trimmed.  
-  --filter_duplicates            [boolean] Filtered duplicates reads detected by Picard MarkDuplicates from alignments. 
-  --save_unaligned               [boolean] Save unaligned reads in FastQ format from Bowtie 2 to the results directory. 
-  --save_mpileup                 [boolean] Save mpileup files generated when calling variants with iVar variants or iVar consensus. 
-  --pango_database               [string]  Path to pangolin datadir, either a folder or a compressed file with the DB (tar.gz). 
-  --skip_ivar_trim               [boolean] Skip iVar primer trimming step. Not recommended for --protocol amplicon. 
-  --skip_markduplicates          [boolean] Skip picard MarkDuplicates step. [default: true] 
-  --skip_picard_metrics          [boolean] Skip Picard CollectMultipleMetrics steps. 
-  --skip_snpeff                  [boolean] Skip SnpEff and SnpSift annotation of variants. 
-  --skip_consensus_plots         [boolean] Skip creation of consensus base density plots. 
-  --skip_consensus               [boolean] Skip genome consensus creation step and any downstream QC. 
-  --skip_variants                [boolean] Specify this parameter to skip all of the variant calling and mapping steps in the pipeline. 
+  --filter_duplicates            [boolean]       Filtered duplicates reads detected by Picard MarkDuplicates from alignments. 
+  --save_unaligned               [boolean]       Save unaligned reads in FastQ format from Bowtie 2 to the results directory. 
+  --save_mpileup                 [boolean]       Save mpileup files generated when calling variants with iVar variants or iVar consensus. 
+  --pango_database               [string]        Path to pangolin datadir, either a folder or a compressed file with the DB (tar.gz). 
+  --skip_ivar_trim               [boolean]       Skip iVar primer trimming. Not recommended for amplicon reads that still contain primer sequences. 
+ 
+  --skip_markduplicates          [boolean]       Skip picard MarkDuplicates step. [default: true] 
+  --skip_picard_metrics          [boolean]       Skip Picard CollectMultipleMetrics steps. 
+  --skip_snpeff                  [boolean]       Skip SnpEff and SnpSift annotation of variants. 
+  --skip_consensus_plots         [boolean]       Skip creation of consensus base density plots. 
+  --skip_consensus               [boolean]       Skip genome consensus creation step and any downstream QC. 
+  --skip_variants                [boolean]       Specify this parameter to skip all of the variant calling and mapping steps in the pipeline. 
  
 
 Illumina de novo assembly options
@@ -195,7 +197,7 @@ Generic options
   --help_full                    [boolean]         Display the full detailed help message. 
   --show_hidden                  [boolean]         Display hidden parameters in the help message (only works when --help or --help_full are provided). 
  
- !! Hiding 18 param(s), use the `--showHidden` parameter to show them !!
+ !! Hiding 17 param(s), use the `--showHidden` parameter to show them !!
 ------------------------------------------------------
 
 * The pipeline
@@ -206,4 +208,5 @@ Generic options
 
 * Software dependencies
     https://github.com/nf-core/viralrecon/blob/master/CITATIONS.md
+
 

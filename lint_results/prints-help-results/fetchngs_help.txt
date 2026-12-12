@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-core-utils@0.5.0
-Launching `./main.nf` [exotic_pauling] revision: 4c5328ad63
+Launching `./main.nf` [scruffy_brahmagupta] revision: 4c5328ad63
 
 
 ------------------------------------------------------
@@ -13,7 +13,7 @@ Launching `./main.nf` [exotic_pauling] revision: 4c5328ad63
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/fetchngs 1.14.0dev
+  nf-core/fetchngs 2.1.0dev
 ------------------------------------------------------
 Typical pipeline command:
 
@@ -41,6 +41,7 @@ metatdenovo, rnaseq, sarek, taxprofiler, viralmetagenome, ...)
   --download_method             [string]  Method to download FastQ files. Available options are 'aspera', 'aws', 'fastq-dl', 'ftp' or 
 'sratools'. Default is 'ftp'.  (accepted: aspera, aws, fastq-dl, ftp, sratools) [default: ftp] 
  
+  --extra_fastqdl_args          [string]  Additional arguments passed to fastq-dl when '--download_method fastq-dl' is selected. 
   --skip_download               [boolean] Only download metadata for public data database ids and don't download any data files. 
   --proteomics_file_categories  [string]  Comma-separated list of file categories to download for proteomics ids, e.g. 'RAW,PEAK'. 
 [default: RAW]  
