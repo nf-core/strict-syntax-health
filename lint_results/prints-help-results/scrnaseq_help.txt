@@ -3,8 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Downloading plugin nf-schema@2.8.0
-Launching `./main.nf` [mighty_boyd] revision: b292f28dc3
+Launching `./main.nf` [astonishing_torvalds] revision: b292f28dc3
 
 
 ------------------------------------------------------
@@ -70,13 +69,15 @@ parsimony-em, parsimony-gene, parsimony-gene-em) [default: cr-like]
   --qcatch_n_partitions           [integer] Number of partitions (max barcodes) for QCatch's empty_drops step. 
 
 STARSolo Options
-  --star_index                    [string] Specify a path to the precomputed STAR index. 
-  --star_ignore_sjdbgtf           [string] Ignore the SJDB GTF file. 
-  --seq_center                    [string] Name of sequencing center for BAM read group tag. 
-  --star_feature                  [string] Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for 
+  --star_index                    [string]  Specify a path to the precomputed STAR index. 
+  --star_ignore_sjdbgtf           [boolean] Don't pass the GTF to STAR at alignment; use the splice junctions and gene annotation already in the 
+STAR index, which must have been built with a GTF. Not supported with the legacy iGenomes STAR 
+indices.  
+  --seq_center                    [string]  Name of sequencing center for BAM read group tag. 
+  --star_feature                  [string]  Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for 
 single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.  (accepted: 
 Gene, GeneFull, Gene Velocyto) [default: Gene]  
-  --manifest                      [string] Path to a STARsolo read-files manifest for Smart-seq input. 
+  --manifest                      [string]  Path to a STARsolo read-files manifest for Smart-seq input. 
 
 Kallisto/BUS Options
   --kallisto_index                [string] Specify a path to the precomputed Kallisto index. 

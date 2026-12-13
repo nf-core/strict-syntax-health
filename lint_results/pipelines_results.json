@@ -878,7 +878,7 @@
   "metatdenovo": {
     "full_name": "nf-core/metatdenovo",
     "html_url": "https://github.com/nf-core/metatdenovo",
-    "commit": "fdefffa0f001bce025fe9263a580887b63d75c57",
+    "commit": "a02ae9c5ff8482b43babf5cc4698d59319267aba",
     "errors": 0,
     "warnings": 79,
     "parse_error": false,
@@ -1190,7 +1190,7 @@
   "phyloplace": {
     "full_name": "nf-core/phyloplace",
     "html_url": "https://github.com/nf-core/phyloplace",
-    "commit": "572ba53882656f3f3e3433372061676acf51e891",
+    "commit": "507cbadbc9b4b2db5503906bc1055069266f50e5",
     "errors": 0,
     "warnings": 23,
     "parse_error": false,
@@ -1250,7 +1250,7 @@
   "proteinfamilies": {
     "full_name": "nf-core/proteinfamilies",
     "html_url": "https://github.com/nf-core/proteinfamilies",
-    "commit": "0555548f27f4ddce0cbfaaa8a672bec9716341fe",
+    "commit": "1e42b7587dcacee004d9196333a0f16bdd18a482",
     "errors": 0,
     "warnings": 39,
     "parse_error": false,
@@ -1394,7 +1394,7 @@
   "riboseq": {
     "full_name": "nf-core/riboseq",
     "html_url": "https://github.com/nf-core/riboseq",
-    "commit": "09d213c02d809c1266aefb9791a4a2c1b431b768",
+    "commit": "83fb7345b05726e2e905f2c54b9b9e388e1b703b",
     "errors": 0,
     "warnings": 89,
     "parse_error": false,
@@ -1538,7 +1538,7 @@
   "scrnaseq": {
     "full_name": "nf-core/scrnaseq",
     "html_url": "https://github.com/nf-core/scrnaseq",
-    "commit": "f76bd23dbf6e3bbcd93ac77a27d02b2bee6b22fc",
+    "commit": "777fd95fa15fcff77d1f34f45ab5735a58c58d6c",
     "errors": 0,
     "warnings": 29,
     "parse_error": false,
@@ -1670,7 +1670,7 @@
   "taxmarker": {
     "full_name": "nf-core/taxmarker",
     "html_url": "https://github.com/nf-core/taxmarker",
-    "commit": "ccca24d317de25170ecf002c37771bb86fb6df5b",
+    "commit": "802ba8d086f16b2eaef9721d42b3a5fca1f5dcda",
     "errors": 0,
     "warnings": 39,
     "parse_error": false,

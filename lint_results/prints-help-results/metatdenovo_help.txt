@@ -3,7 +3,8 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [shrivelled_ritchie] revision: 794e88f634
+Downloading plugin nf-schema@2.7.3
+Launching `./main.nf` [chaotic_joliot] revision: 794e88f634
 
 
 ------------------------------------------------------
@@ -12,7 +13,7 @@ Launching `./main.nf` [shrivelled_ritchie] revision: 794e88f634
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/metatdenovo 2.1.0
+  nf-core/metatdenovo 2.2.0dev
 ------------------------------------------------------
 Typical pipeline command:
 
@@ -140,7 +141,7 @@ Generic options
   --help_full                   [boolean]         Display the full detailed help message. 
   --show_hidden                 [boolean]         Display hidden parameters in the help message (only works when --help or --help_full are provided). 
  
- !! Hiding 36 param(s), use the `--showHidden` parameter to show them !!
+ !! Hiding 37 param(s), use the `--showHidden` parameter to show them !!
 ------------------------------------------------------
 
 * The pipeline
