@@ -254,7 +254,7 @@
   "cutandrun": {
     "full_name": "nf-core/cutandrun",
     "html_url": "https://github.com/nf-core/cutandrun",
-    "commit": "637961d8afa07dace7d471ca3eab6fd255899193",
+    "commit": "da0a7da84fa250998a3212bf76fbb515e6d2bc8b",
     "errors": 0,
     "warnings": 194,
     "parse_error": false,
@@ -1394,7 +1394,7 @@
   "riboseq": {
     "full_name": "nf-core/riboseq",
     "html_url": "https://github.com/nf-core/riboseq",
-    "commit": "83fb7345b05726e2e905f2c54b9b9e388e1b703b",
+    "commit": "d6d912a4ff94f062f3dd374b394aefdfcb7dc66e",
     "errors": 0,
     "warnings": 89,
     "parse_error": false,
@@ -1514,7 +1514,7 @@
   "scdownstream": {
     "full_name": "nf-core/scdownstream",
     "html_url": "https://github.com/nf-core/scdownstream",
-    "commit": "6c7d6d9395a79ebf519e7485ec41f5bcc69b67c2",
+    "commit": "cc0b76f53787690ba88a9003deedd6f20419613a",
     "errors": 0,
     "warnings": 91,
     "parse_error": false,

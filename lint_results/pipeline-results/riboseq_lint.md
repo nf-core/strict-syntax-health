@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-13T00:16:33.949745864Z
+- Generated: 2026-12-14T00:15:49.340636233Z
 - Nextflow version: 26.11.0-edge
 - Summary: 89 warnings
 
@@ -356,14 +356,14 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/ribotricer/detectorfs/main.nf:27:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/ribotricer/detectorfs/main.nf:30:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
       ^^^^
   ```
 
-- Warning: `modules/nf-core/ribotricer/prepareorfs/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/ribotricer/prepareorfs/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

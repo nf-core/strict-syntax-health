@@ -1,6 +1,6 @@
 # Workflow outputs migration: cutandrun
 
-- Generated: 2026-12-11T00:15:00.336801+00:00
+- Generated: 2026-12-14T00:14:55.626146+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -14,4 +14,4 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 Found 81 `publishDir` references across 1 file that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/cutandrun/blob/637961d8afa07dace7d471ca3eab6fd255899193/conf/modules.config#L20) — 81 references
+- [`conf/modules.config`](https://github.com/nf-core/cutandrun/blob/da0a7da84fa250998a3212bf76fbb515e6d2bc8b/conf/modules.config#L20) — 81 references

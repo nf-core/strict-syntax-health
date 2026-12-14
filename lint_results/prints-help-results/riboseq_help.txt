@@ -3,7 +3,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
  N E X T F L O W   ~  version 26.11.0-edge
 
-Launching `./main.nf` [shrivelled_boyd] revision: 2541bbac9e
+Launching `./main.nf` [cheeky_sax] revision: 2541bbac9e
 
 
 ------------------------------------------------------
@@ -128,7 +128,7 @@ pipeline.
   --extra_ribotricer_prepareorfs_args    [string]  Extra arguments to pass to the ribotricer prepare-orfs command in addition to defaults defined by 
 the pipeline.  
   --extra_ribotricer_detectorfs_args     [string]  Extra arguments to pass to the ribotricer detect-orfs command in addition to defaults defined by the 
-pipeline.  
+pipeline, e.g. `--meta-min-reads 10000` for low-depth samples.  
   --extra_ribocode_gtfupdate_args        [string]  Extra arguments to pass to the RiboCode GTFupdate command in addition to defaults defined by the 
 pipeline.  
   --extra_ribocode_prepare_args          [string]  Extra arguments to pass to the RiboCode prepare_transcripts command in addition to defaults defined 

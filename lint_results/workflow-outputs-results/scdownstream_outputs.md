@@ -1,6 +1,6 @@
 # Workflow outputs migration: scdownstream
 
-- Generated: 2026-12-04T00:19:49.925533+00:00
+- Generated: 2026-12-14T00:16:20.206951+00:00
 - Status: :x: **error** — no `output {}` block found; still relies on the legacy `publishDir` directive
 
 This report tracks migration from the legacy `publishDir` directive to the new [workflow outputs](https://docs.seqera.io/nextflow/tutorials/workflow-outputs) syntax.
@@ -14,4 +14,4 @@ https://docs.seqera.io/nextflow/tutorials/workflow-outputs
 
 Found 86 `publishDir` references across 1 file that should be migrated to the workflow `output {}` block:
 
-- [`conf/modules.config`](https://github.com/nf-core/scdownstream/blob/6c7d6d9395a79ebf519e7485ec41f5bcc69b67c2/conf/modules.config#L18) — 86 references
+- [`conf/modules.config`](https://github.com/nf-core/scdownstream/blob/cc0b76f53787690ba88a9003deedd6f20419613a/conf/modules.config#L18) — 86 references
